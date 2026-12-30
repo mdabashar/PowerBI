@@ -1,0 +1,137 @@
+table cumulative_curves
+	lineageTag: d49da0bf-c9cf-283f-5005-94a4a19cbd02
+
+	/// Average of cum_synergies. Blank unless exactly one stored row is in scope, so strains, scenarios and policies are never blended.
+	measure 'Avg cum_synergies (cumulative_curves)' = IF(COUNTROWS('cumulative_curves') = 1, AVERAGE('cumulative_curves'[cum_synergies]))
+		formatString: 0.00
+		lineageTag: d9cb296a-9043-34b2-5233-674fccd1e29d
+
+	column screen
+		dataType: string
+		lineageTag: 02da6773-03b7-8648-b64d-9686885771c4
+		summarizeBy: none
+		sourceColumn: screen
+
+	column target
+		dataType: string
+		lineageTag: 68f7ed29-f5c5-5d16-96a7-59501e4b8a9e
+		summarizeBy: none
+		sourceColumn: target
+
+	column strain
+		dataType: string
+		lineageTag: a131658a-bdb3-6f08-1d7e-1eb67ed17519
+		summarizeBy: none
+		sourceColumn: strain
+
+	column strain_label
+		dataType: string
+		lineageTag: cd7f031a-c704-f3d3-834f-d37a555508ae
+		summarizeBy: none
+		sourceColumn: strain_label
+		sortByColumn: strain_order
+
+	column species
+		dataType: string
+		lineageTag: 341bbdcc-f7e5-cdfb-386f-11cb3e33e23f
+		summarizeBy: none
+		sourceColumn: species
+
+	column gram_type
+		dataType: string
+		lineageTag: 38e561ff-28ba-4b5c-913f-449e351f9abc
+		summarizeBy: none
+		sourceColumn: gram_type
+
+	column scenario
+		dataType: string
+		lineageTag: e18a5c4f-2cbd-5627-4bbc-d0148712face
+		summarizeBy: none
+		sourceColumn: scenario
+
+	column scenario_label
+		dataType: string
+		lineageTag: f1644443-9bf4-8a7f-4607-bb8a6d6f7c29
+		summarizeBy: none
+		sourceColumn: scenario_label
+		sortByColumn: scenario_order
+
+	column policy
+		dataType: string
+		lineageTag: 195ef2d8-4370-f7ac-6fce-2ddbbcb9a059
+		summarizeBy: none
+		sourceColumn: policy
+		sortByColumn: policy_order
+
+	column policy_key
+		dataType: string
+		lineageTag: e82ecd2e-6807-046c-f3bf-53d0697d8251
+		summarizeBy: none
+		sourceColumn: policy_key
+
+	column policy_class
+		dataType: string
+		lineageTag: 1cdfc05e-4620-8a1a-4451-55966446a9f0
+		summarizeBy: none
+		sourceColumn: policy_class
+		sortByColumn: policy_class_order
+
+	column policy_order
+		dataType: int64
+		lineageTag: e5557772-c8f4-b7e7-d84c-38752c4a2a2c
+		summarizeBy: none
+		sourceColumn: policy_order
+
+	column experiments
+		dataType: int64
+		lineageTag: ca877584-0110-aa47-2524-bb93ce160a6e
+		summarizeBy: none
+		sourceColumn: experiments
+
+	column cum_synergies
+		dataType: double
+		lineageTag: c6915485-f846-9a95-1ccf-1a55b93bbb12
+		summarizeBy: none
+		sourceColumn: cum_synergies
+
+	column seeds
+		dataType: int64
+		lineageTag: 4257202b-ec1f-96a8-9375-887d249a60c5
+		summarizeBy: none
+		sourceColumn: seeds
+
+	column strain_order
+		dataType: int64
+		isHidden
+		lineageTag: 4857f5e1-8111-8b47-4615-5bf80e4401f2
+		summarizeBy: none
+		sourceColumn: strain_order
+
+	column scenario_order
+		dataType: int64
+		isHidden
+		lineageTag: a841497a-973b-35c1-0a57-e5570b88fe5e
+		summarizeBy: none
+		sourceColumn: scenario_order
+
+	column policy_class_order
+		dataType: int64
+		isHidden
+		lineageTag: 0b18a1f4-f136-fd49-0e5d-c2c38fa12fcc
+		summarizeBy: none
+		sourceColumn: policy_class_order
+
+	partition cumulative_curves = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "03_cumulative_curves.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Blanks = Table.ReplaceValue(Promoted, "", null, Replacer.ReplaceValue, Table.ColumnNames(Promoted)),
+				    Typed = Table.TransformColumnTypes(Blanks, {{"screen", type text}, {"target", type text}, {"strain", type text}, {"strain_label", type text}, {"species", type text}, {"gram_type", type text}, {"scenario", type text}, {"scenario_label", type text}, {"policy", type text}, {"policy_key", type text}, {"policy_class", type text}, {"policy_order", Int64.Type}, {"experiments", Int64.Type}, {"cum_synergies", type number}, {"seeds", Int64.Type}}, "en-US"),
+				    Added1 = Table.AddColumn(Typed, "strain_order", each List.PositionOf({"E. coli BW25113", "E. coli iAi1", "P. aeruginosa PA14", "P. aeruginosa PAO1", "S. Typhimurium 14028s", "S. Typhimurium LT2", "B. subtilis 168", "S. aureus DSM 20231", "S. aureus Newman", "S. pneumoniae D39V"}, [strain_label]) + 1, Int64.Type),
+				    Added2 = Table.AddColumn(Added1, "scenario_order", each List.PositionOf({"Standard (other species, same Gram type)", "Within-species (sibling strain)", "Cross-Gram (Gram-positive sources)", "Cross-Gram (Gram-negative sources)", "Cold compounds (10 unseen)", "No compound identity"}, [scenario_label]) + 1, Int64.Type),
+				    Added3 = Table.AddColumn(Added2, "policy_class_order", each List.PositionOf({"Reference", "Mechanism heuristic", "Within-target learning", "Transfer"}, [policy_class]) + 1, Int64.Type)
+				in
+				    Added3
+

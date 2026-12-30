@@ -1,0 +1,11 @@
+screen,target,strain,strain_label,species,gram_type,eligible_pairs,synergy,antagonism,neutral,synergy_prevalence,sources,seeds
+Discovery,EC_BW,BW25113,E. coli BW25113,E. coli,Gram-negative,2883,161,220,2502,0.05584,"ST_LT2, ST_14028, PAO1, PA14",100
+Discovery,EC_iAi1,iAi1,E. coli iAi1,E. coli,Gram-negative,2883,191,225,2467,0.06625,"ST_LT2, ST_14028, PAO1, PA14",100
+Discovery,PA14,PA14,P. aeruginosa PA14,P. aeruginosa,Gram-negative,2759,106,117,2536,0.03842,"EC_BW, EC_iAi1, ST_LT2, ST_14028",100
+Discovery,PAO1,PAO1,P. aeruginosa PAO1,P. aeruginosa,Gram-negative,2759,121,126,2512,0.04386,"EC_BW, EC_iAi1, ST_LT2, ST_14028",100
+Discovery,ST_14028,14028s,S. Typhimurium 14028s,S. Typhimurium,Gram-negative,2883,179,168,2536,0.06209,"EC_BW, EC_iAi1, PAO1, PA14",100
+Discovery,ST_LT2,LT2,S. Typhimurium LT2,S. Typhimurium,Gram-negative,2883,176,161,2546,0.06105,"EC_BW, EC_iAi1, PAO1, PA14",100
+Replication,BS_168,168,B. subtilis 168,B. subtilis,Gram-positive,2015,124,98,1793,0.06154,"SA_Newman, SA_DSM20231, SP_D39V",100
+Replication,SA_DSM20231,DSM 20231,S. aureus DSM 20231,S. aureus,Gram-positive,2070,110,116,1844,0.05314,"BS_168, SP_D39V",100
+Replication,SA_Newman,Newman,S. aureus Newman,S. aureus,Gram-positive,2010,114,122,1774,0.05672,"BS_168, SP_D39V",100
+Replication,SP_D39V,D39V,S. pneumoniae D39V,S. pneumoniae,Gram-positive,1891,127,134,1630,0.06716,"BS_168, SA_Newman, SA_DSM20231",100

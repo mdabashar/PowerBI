@@ -1,0 +1,110 @@
+table prospective_power
+	lineageTag: f78a0689-0e9b-7f2f-6fd2-de1f76485a48
+
+	/// Average of power. Blank unless exactly one stored row is in scope, so strains, scenarios and policies are never blended.
+	measure 'Avg power (prospective_power)' = IF(COUNTROWS('prospective_power') = 1, AVERAGE('prospective_power'[power]))
+		formatString: 0.000
+		lineageTag: e1b5c709-a634-2523-ab79-fedc9f15d453
+
+	/// Average of precision_transfer_lr. Blank unless exactly one stored row is in scope, so strains, scenarios and policies are never blended.
+	measure 'Avg precision_transfer_lr (prospective_power)' = IF(COUNTROWS('prospective_power') = 1, AVERAGE('prospective_power'[precision_transfer_lr]))
+		formatString: 0.000
+		lineageTag: 006f36f9-e059-d0de-3ac9-14648f48c265
+
+	/// Average of precision_comparator. Blank unless exactly one stored row is in scope, so strains, scenarios and policies are never blended.
+	measure 'Avg precision_comparator (prospective_power)' = IF(COUNTROWS('prospective_power') = 1, AVERAGE('prospective_power'[precision_comparator]))
+		formatString: 0.000
+		lineageTag: 3681489e-3bc1-7cdc-5e59-d02709394f13
+
+	column screen
+		dataType: string
+		lineageTag: 852f2bf1-80af-408e-d386-00ebec1141f0
+		summarizeBy: none
+		sourceColumn: screen
+
+	column target
+		dataType: string
+		lineageTag: 68810c15-d0d9-9de8-e269-639c90010ade
+		summarizeBy: none
+		sourceColumn: target
+
+	column strain
+		dataType: string
+		lineageTag: 0c099bf0-acfd-f924-6611-83596d7f6e83
+		summarizeBy: none
+		sourceColumn: strain
+
+	column strain_label
+		dataType: string
+		lineageTag: f45a1f44-0dad-640d-d17a-4819167e01e0
+		summarizeBy: none
+		sourceColumn: strain_label
+		sortByColumn: strain_order
+
+	column species
+		dataType: string
+		lineageTag: 6e7683e5-b6a0-f34e-a293-6f8372daec7a
+		summarizeBy: none
+		sourceColumn: species
+
+	column gram_type
+		dataType: string
+		lineageTag: 7c2e0321-f3d8-35e6-a5ea-2695d1a37a06
+		summarizeBy: none
+		sourceColumn: gram_type
+
+	column n_per_arm
+		dataType: int64
+		lineageTag: 12d4f891-2622-034b-2bf7-d1c146db45df
+		summarizeBy: none
+		sourceColumn: n_per_arm
+
+	column comparator
+		dataType: string
+		lineageTag: 7ab7a3ec-4840-3891-7bb5-99c2f29da73b
+		summarizeBy: none
+		sourceColumn: comparator
+
+	column precision_transfer_lr
+		dataType: double
+		lineageTag: 83f593f0-01e4-3de0-8893-dfb040f3918f
+		summarizeBy: none
+		sourceColumn: precision_transfer_lr
+
+	column precision_comparator
+		dataType: double
+		lineageTag: ff23b966-ba62-c814-4763-460419d7f706
+		summarizeBy: none
+		sourceColumn: precision_comparator
+
+	column power
+		dataType: double
+		lineageTag: f01bdeea-5c5e-e1f2-a4e9-8d1c4e68fd0c
+		summarizeBy: none
+		sourceColumn: power
+
+	column powered_80pct
+		dataType: string
+		lineageTag: 890c5ded-7b77-e96c-4e54-bd31915821e3
+		summarizeBy: none
+		sourceColumn: powered_80pct
+
+	column strain_order
+		dataType: int64
+		isHidden
+		lineageTag: bddb27c4-d307-499f-107e-0f206f3bb765
+		summarizeBy: none
+		sourceColumn: strain_order
+
+	partition prospective_power = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "09_prospective_power.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Blanks = Table.ReplaceValue(Promoted, "", null, Replacer.ReplaceValue, Table.ColumnNames(Promoted)),
+				    Typed = Table.TransformColumnTypes(Blanks, {{"screen", type text}, {"target", type text}, {"strain", type text}, {"strain_label", type text}, {"species", type text}, {"gram_type", type text}, {"n_per_arm", Int64.Type}, {"comparator", type text}, {"precision_transfer_lr", type number}, {"precision_comparator", type number}, {"power", type number}, {"powered_80pct", type text}}, "en-US"),
+				    Added1 = Table.AddColumn(Typed, "strain_order", each List.PositionOf({"E. coli BW25113", "E. coli iAi1", "P. aeruginosa PA14", "P. aeruginosa PAO1", "S. Typhimurium 14028s", "S. Typhimurium LT2", "B. subtilis 168", "S. aureus DSM 20231", "S. aureus Newman", "S. pneumoniae D39V"}, [strain_label]) + 1, Int64.Type)
+				in
+				    Added1
+

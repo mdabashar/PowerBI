@@ -1,0 +1,126 @@
+table label_matrix
+	lineageTag: 569195d3-4f4e-bae3-c6dc-5f65e89a2605
+
+	/// Average of synergy_prevalence. Blank unless exactly one stored row is in scope, so strains, scenarios and policies are never blended.
+	measure 'Avg synergy_prevalence (label_matrix)' = IF(COUNTROWS('label_matrix') = 1, AVERAGE('label_matrix'[synergy_prevalence]))
+		formatString: 0.0000
+		lineageTag: c43fd577-fdc1-f730-5a29-47599e29d709
+
+	/// Average of eligible_pairs. Blank unless exactly one stored row is in scope, so strains, scenarios and policies are never blended.
+	measure 'Avg eligible_pairs (label_matrix)' = IF(COUNTROWS('label_matrix') = 1, AVERAGE('label_matrix'[eligible_pairs]))
+		formatString: #,0
+		lineageTag: aeccbdf7-37c5-95dc-21e4-9d29b45f469f
+
+	/// Average of synergy. Blank unless exactly one stored row is in scope, so strains, scenarios and policies are never blended.
+	measure 'Avg synergy (label_matrix)' = IF(COUNTROWS('label_matrix') = 1, AVERAGE('label_matrix'[synergy]))
+		formatString: #,0
+		lineageTag: ea1b59a9-76a7-7f39-c50d-5b2c99934f13
+
+	/// Average of antagonism. Blank unless exactly one stored row is in scope, so strains, scenarios and policies are never blended.
+	measure 'Avg antagonism (label_matrix)' = IF(COUNTROWS('label_matrix') = 1, AVERAGE('label_matrix'[antagonism]))
+		formatString: #,0
+		lineageTag: 4d617343-b3c6-7f82-fd02-1aecc3628b58
+
+	/// Average of neutral. Blank unless exactly one stored row is in scope, so strains, scenarios and policies are never blended.
+	measure 'Avg neutral (label_matrix)' = IF(COUNTROWS('label_matrix') = 1, AVERAGE('label_matrix'[neutral]))
+		formatString: #,0
+		lineageTag: 4a24f6be-242c-7ba2-444e-cbdeadd4da90
+
+	column screen
+		dataType: string
+		lineageTag: f498cac7-51af-9f6b-e423-8441f9d81cce
+		summarizeBy: none
+		sourceColumn: screen
+
+	column target
+		dataType: string
+		lineageTag: 1fbaf1c2-65ff-8fb5-54d5-13761f7b5f7c
+		summarizeBy: none
+		sourceColumn: target
+
+	column strain
+		dataType: string
+		lineageTag: 82a82311-53f5-9ccf-58e0-1c9a3b3f50a9
+		summarizeBy: none
+		sourceColumn: strain
+
+	column strain_label
+		dataType: string
+		lineageTag: 71cbb95b-a0d5-8396-e4e4-b08906cd80a2
+		summarizeBy: none
+		sourceColumn: strain_label
+		sortByColumn: strain_order
+
+	column species
+		dataType: string
+		lineageTag: a9899329-ccf2-2086-613e-bccf7bceb69b
+		summarizeBy: none
+		sourceColumn: species
+
+	column gram_type
+		dataType: string
+		lineageTag: bb48463d-3eb5-ba24-2f64-46c8b41a9c55
+		summarizeBy: none
+		sourceColumn: gram_type
+
+	column eligible_pairs
+		dataType: int64
+		lineageTag: 84b973f2-a266-1677-8429-b698225aae41
+		summarizeBy: none
+		sourceColumn: eligible_pairs
+
+	column synergy
+		dataType: int64
+		lineageTag: 7e28ab24-1889-5378-25f9-58ce6deb97a9
+		summarizeBy: none
+		sourceColumn: synergy
+
+	column antagonism
+		dataType: int64
+		lineageTag: 297a599a-4528-e017-ee27-e43ee3a5a83e
+		summarizeBy: none
+		sourceColumn: antagonism
+
+	column neutral
+		dataType: int64
+		lineageTag: 7bbb4ab6-3386-c7be-6da2-89bc7b80d24f
+		summarizeBy: none
+		sourceColumn: neutral
+
+	column synergy_prevalence
+		dataType: double
+		lineageTag: 137210cf-af7b-0d37-b908-4032c000cfec
+		summarizeBy: none
+		sourceColumn: synergy_prevalence
+
+	column sources
+		dataType: string
+		lineageTag: d1ee6257-84aa-2303-0bc7-97d77204bd4a
+		summarizeBy: none
+		sourceColumn: sources
+
+	column seeds
+		dataType: int64
+		lineageTag: 2a936787-0455-1c15-75a6-ebcc78c7efd8
+		summarizeBy: none
+		sourceColumn: seeds
+
+	column strain_order
+		dataType: int64
+		isHidden
+		lineageTag: 8c006883-676b-e4f7-c224-4896f3a14d8e
+		summarizeBy: none
+		sourceColumn: strain_order
+
+	partition label_matrix = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "01_label_matrix.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Blanks = Table.ReplaceValue(Promoted, "", null, Replacer.ReplaceValue, Table.ColumnNames(Promoted)),
+				    Typed = Table.TransformColumnTypes(Blanks, {{"screen", type text}, {"target", type text}, {"strain", type text}, {"strain_label", type text}, {"species", type text}, {"gram_type", type text}, {"eligible_pairs", Int64.Type}, {"synergy", Int64.Type}, {"antagonism", Int64.Type}, {"neutral", Int64.Type}, {"synergy_prevalence", type number}, {"sources", type text}, {"seeds", Int64.Type}}, "en-US"),
+				    Added1 = Table.AddColumn(Typed, "strain_order", each List.PositionOf({"E. coli BW25113", "E. coli iAi1", "P. aeruginosa PA14", "P. aeruginosa PAO1", "S. Typhimurium 14028s", "S. Typhimurium LT2", "B. subtilis 168", "S. aureus DSM 20231", "S. aureus Newman", "S. pneumoniae D39V"}, [strain_label]) + 1, Int64.Type)
+				in
+				    Added1
+

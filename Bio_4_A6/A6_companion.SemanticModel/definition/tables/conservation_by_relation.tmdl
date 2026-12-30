@@ -1,0 +1,59 @@
+table conservation_by_relation
+	lineageTag: cc5787dd-64bd-5b7e-1715-f1bc3b125379
+
+	column source_relation
+		dataType: string
+		lineageTag: 4314e66c-7c0c-2c61-230f-163e26de06b7
+		summarizeBy: none
+		sourceColumn: source_relation
+		sortByColumn: source_relation_order
+
+	column n_settings
+		dataType: int64
+		lineageTag: bbb00434-26df-c569-b469-d04e7887bf7b
+		summarizeBy: none
+		sourceColumn: n_settings
+
+	column conservation_r_mean
+		dataType: double
+		lineageTag: 54de4949-d28d-74fb-b931-6a372f82cd67
+		summarizeBy: none
+		sourceColumn: conservation_r_mean
+
+	column gain_mean
+		dataType: double
+		lineageTag: 14339d75-5ed5-bfdb-6cc2-a022b0112afe
+		summarizeBy: none
+		sourceColumn: gain_mean
+
+	column gain_min
+		dataType: double
+		lineageTag: 184d441c-829a-088b-8b38-28632b96fa4c
+		summarizeBy: none
+		sourceColumn: gain_min
+
+	column gain_max
+		dataType: double
+		lineageTag: 05e9560f-f79d-3d7b-ad48-30adf825a99e
+		summarizeBy: none
+		sourceColumn: gain_max
+
+	column source_relation_order
+		dataType: int64
+		isHidden
+		lineageTag: 0e40c428-1881-1530-78d6-88a475aba393
+		summarizeBy: none
+		sourceColumn: source_relation_order
+
+	partition conservation_by_relation = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "06_conservation_by_relation.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Blanks = Table.ReplaceValue(Promoted, "", null, Replacer.ReplaceValue, Table.ColumnNames(Promoted)),
+				    Typed = Table.TransformColumnTypes(Blanks, {{"source_relation", type text}, {"n_settings", Int64.Type}, {"conservation_r_mean", type number}, {"gain_mean", type number}, {"gain_min", type number}, {"gain_max", type number}}, "en-US"),
+				    Added1 = Table.AddColumn(Typed, "source_relation_order", each List.PositionOf({"same species", "other species, same Gram type", "other Gram type"}, [source_relation]) + 1, Int64.Type)
+				in
+				    Added1
+

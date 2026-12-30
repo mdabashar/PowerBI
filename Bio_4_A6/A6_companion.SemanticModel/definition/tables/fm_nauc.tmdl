@@ -1,0 +1,127 @@
+table fm_nauc
+	lineageTag: 58df824a-67e3-54c6-8545-d923c756e6bf
+
+	/// Average of nAUC. Blank unless exactly one stored row is in scope, so strains, scenarios and policies are never blended.
+	measure 'Avg nAUC (fm_nauc)' = IF(COUNTROWS('fm_nauc') = 1, AVERAGE('fm_nauc'[nAUC]))
+		formatString: 0.000
+		lineageTag: 41c71f47-125b-4d6d-4bbe-afcf9e24daea
+
+	/// Average of hits600. Blank unless exactly one stored row is in scope, so strains, scenarios and policies are never blended.
+	measure 'Avg hits600 (fm_nauc)' = IF(COUNTROWS('fm_nauc') = 1, AVERAGE('fm_nauc'[hits600]))
+		formatString: 0.00
+		lineageTag: 7fd2cc65-c1a5-9511-ea49-8950568a77a4
+
+	column screen
+		dataType: string
+		lineageTag: 8291a73e-60e9-b128-c5ee-4fee81abbc68
+		summarizeBy: none
+		sourceColumn: screen
+
+	column target
+		dataType: string
+		lineageTag: ebbe4e43-a0fc-5307-9634-c34df5a45584
+		summarizeBy: none
+		sourceColumn: target
+
+	column strain
+		dataType: string
+		lineageTag: 9f395c37-bbaf-5e3f-bcb2-fdec1e86e883
+		summarizeBy: none
+		sourceColumn: strain
+
+	column strain_label
+		dataType: string
+		lineageTag: 1c53f1d2-5561-8713-cea7-c0b9ca5dd8d0
+		summarizeBy: none
+		sourceColumn: strain_label
+		sortByColumn: strain_order
+
+	column species
+		dataType: string
+		lineageTag: be249804-9465-e6b2-40f0-c2c610fa3a83
+		summarizeBy: none
+		sourceColumn: species
+
+	column gram_type
+		dataType: string
+		lineageTag: ea067510-b01b-1b28-c06b-d7a856bf8f59
+		summarizeBy: none
+		sourceColumn: gram_type
+
+	column policy
+		dataType: string
+		lineageTag: d825aabf-9ee8-f696-69d5-e1116dddf0e5
+		summarizeBy: none
+		sourceColumn: policy
+		sortByColumn: policy_order
+
+	column policy_key
+		dataType: string
+		lineageTag: 23b69316-dd21-dd30-236e-5ed4bf952af0
+		summarizeBy: none
+		sourceColumn: policy_key
+
+	column policy_class
+		dataType: string
+		lineageTag: 422d7158-8c89-59ea-341f-f172073efc7b
+		summarizeBy: none
+		sourceColumn: policy_class
+		sortByColumn: policy_class_order
+
+	column policy_order
+		dataType: int64
+		lineageTag: 0f8b2923-06be-141b-d11c-9cd5a95d07b6
+		summarizeBy: none
+		sourceColumn: policy_order
+
+	column nAUC
+		dataType: double
+		lineageTag: c1e48e7d-aa1d-83c8-dd13-894af6bb9563
+		summarizeBy: none
+		sourceColumn: nAUC
+
+	column nAUC_sd
+		dataType: double
+		lineageTag: a2603c12-e15a-476a-98e8-c666f9f78111
+		summarizeBy: none
+		sourceColumn: nAUC_sd
+
+	column hits600
+		dataType: double
+		lineageTag: da88776c-6bb8-227e-a441-ee6af425ea95
+		summarizeBy: none
+		sourceColumn: hits600
+
+	column auprc_T
+		dataType: double
+		lineageTag: 02401fc1-0886-3b75-6118-5008c1a228f0
+		summarizeBy: none
+		sourceColumn: auprc_T
+
+	column strain_order
+		dataType: int64
+		isHidden
+		lineageTag: 05cb48b9-1a81-7cd9-7076-807b80f1ff7a
+		summarizeBy: none
+		sourceColumn: strain_order
+
+	column policy_class_order
+		dataType: int64
+		isHidden
+		lineageTag: f413e533-6fd9-1964-e680-b71650604054
+		summarizeBy: none
+		sourceColumn: policy_class_order
+
+	partition fm_nauc = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "07_fm_nauc.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Blanks = Table.ReplaceValue(Promoted, "", null, Replacer.ReplaceValue, Table.ColumnNames(Promoted)),
+				    Typed = Table.TransformColumnTypes(Blanks, {{"screen", type text}, {"target", type text}, {"strain", type text}, {"strain_label", type text}, {"species", type text}, {"gram_type", type text}, {"policy", type text}, {"policy_key", type text}, {"policy_class", type text}, {"policy_order", Int64.Type}, {"nAUC", type number}, {"nAUC_sd", type number}, {"hits600", type number}, {"auprc_T", type number}}, "en-US"),
+				    Added1 = Table.AddColumn(Typed, "strain_order", each List.PositionOf({"E. coli BW25113", "E. coli iAi1", "P. aeruginosa PA14", "P. aeruginosa PAO1", "S. Typhimurium 14028s", "S. Typhimurium LT2", "B. subtilis 168", "S. aureus DSM 20231", "S. aureus Newman", "S. pneumoniae D39V"}, [strain_label]) + 1, Int64.Type),
+				    Added2 = Table.AddColumn(Added1, "policy_class_order", each List.PositionOf({"Reference", "Mechanism heuristic", "Within-target learning", "Transfer"}, [policy_class]) + 1, Int64.Type)
+				in
+				    Added2
+

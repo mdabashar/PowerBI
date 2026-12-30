@@ -1,0 +1,53 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.16.0/schema.json",
+  "name": "subtitle",
+  "position": {
+    "width": 1240,
+    "y": 50,
+    "z": 2000,
+    "x": 20,
+    "tabOrder": 2000,
+    "height": 48
+  },
+  "visual": {
+    "drillFilterOtherVisuals": true,
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "textStyle": {
+                      "color": "#404040",
+                      "fontWeight": "normal",
+                      "fontSize": "10pt"
+                    },
+                    "value": "nAUC is the share of the random-to-oracle gap recovered: 0 = random ordering, 1 = perfect oracle. Standard scenario only (sources are other species of the same Gram type); means over 100 replay seeds. Each panel is one strain; the first six are the discovery screen, the last four the replication screen."
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualType": "textbox"
+  }
+}

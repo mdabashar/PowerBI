@@ -1,0 +1,6 @@
+/// Folder holding the ten CSV files, ending in a backslash. Change it here if the project moves.
+expression DataFolder = "C:\A1_PowerBI\Bio_4_A6\data\" meta [IsParameterQuery = true, Type = "Text", IsParameterQueryRequired = true]
+	lineageTag: 0248c6b4-3eac-7ccd-7d24-cfa83b44bd6a
+
+	annotation PBI_ResultType = Text
+

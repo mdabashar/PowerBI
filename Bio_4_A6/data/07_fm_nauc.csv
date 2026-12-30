@@ -1,0 +1,121 @@
+screen,target,strain,strain_label,species,gram_type,policy,policy_key,policy_class,policy_order,nAUC,nAUC_sd,hits600,auprc_T
+Discovery,EC_BW,BW25113,E. coli BW25113,E. coli,Gram-negative,Random,random,Reference,0,0.0008219933248109242,0.03097891319245687,33.64,
+Discovery,EC_BW,BW25113,E. coli BW25113,E. coli,Gram-negative,Process-stratified random,stratified_random,Reference,1,0.004949828899996155,0.026390768617316932,34.36,
+Discovery,EC_BW,BW25113,E. coli BW25113,E. coli,Gram-negative,Same-process heuristic,same_process,Mechanism heuristic,2,0.21104864578830287,0.0198563700003377,58.36,
+Discovery,EC_BW,BW25113,E. coli BW25113,E. coli,Gram-negative,No-transfer LR,notransfer_lr,Within-target learning,3,0.2210234495729667,0.07102940820001923,68.26,0.247900625096875
+Discovery,EC_BW,BW25113,E. coli BW25113,E. coli,Gram-negative,No-transfer GBM,notransfer_gbm,Within-target learning,4,0.20254585968201955,0.06867429623225914,68.94,0.2511233786747375
+Discovery,EC_BW,BW25113,E. coli BW25113,E. coli,Gram-negative,No-transfer FM (post hoc),notransfer_fm,Within-target learning,5,0.21298494613321467,0.07175895075724875,64.7,0.23329702868028085
+Discovery,EC_BW,BW25113,E. coli BW25113,E. coli,Gram-negative,Uncertainty (LR),uncertainty,Within-target learning,6,0.21611900671284373,0.07096791668804166,68.38,0.2493967794462539
+Discovery,EC_BW,BW25113,E. coli BW25113,E. coli,Gram-negative,Transfer zero-shot,transfer_zeroshot,Transfer,7,0.44998630971366765,0.01858751366394936,89.8,
+Discovery,EC_BW,BW25113,E. coli BW25113,E. coli,Gram-negative,Transfer LR,transfer_lr,Transfer,8,0.46424573556501564,0.04138949525814382,95.76,0.3902429488890079
+Discovery,EC_BW,BW25113,E. coli BW25113,E. coli,Gram-negative,Transfer GBM,transfer_gbm,Transfer,9,0.4611856006393586,0.05151261796526742,98.8,0.37808518699482574
+Discovery,EC_BW,BW25113,E. coli BW25113,E. coli,Gram-negative,Batch-diverse,batch_diverse,Transfer,10,0.4639999036911868,0.050263345585016224,95.94,0.3906242921150321
+Discovery,EC_BW,BW25113,E. coli BW25113,E. coli,Gram-negative,Oracle,oracle,Reference,11,1.0,0.0,129.2,
+Discovery,EC_iAi1,iAi1,E. coli iAi1,E. coli,Gram-negative,Random,random,Reference,0,-0.0020305443248044286,0.029050740089684918,39.76,
+Discovery,EC_iAi1,iAi1,E. coli iAi1,E. coli,Gram-negative,Process-stratified random,stratified_random,Reference,1,0.011172509771332257,0.025475831627485897,42.02,
+Discovery,EC_iAi1,iAi1,E. coli iAi1,E. coli,Gram-negative,Same-process heuristic,same_process,Mechanism heuristic,2,0.205956951025569,0.019220643107379767,65.91,
+Discovery,EC_iAi1,iAi1,E. coli iAi1,E. coli,Gram-negative,No-transfer LR,notransfer_lr,Within-target learning,3,0.23382223503343819,0.06798866178014143,81.91,0.31996465110466576
+Discovery,EC_iAi1,iAi1,E. coli iAi1,E. coli,Gram-negative,No-transfer GBM,notransfer_gbm,Within-target learning,4,0.21899280310747415,0.07631682445046893,83.95,0.3323602644995825
+Discovery,EC_iAi1,iAi1,E. coli iAi1,E. coli,Gram-negative,No-transfer FM (post hoc),notransfer_fm,Within-target learning,5,0.23093059234427013,0.06954915287191656,78.71,0.30589238278292064
+Discovery,EC_iAi1,iAi1,E. coli iAi1,E. coli,Gram-negative,Uncertainty (LR),uncertainty,Within-target learning,6,0.22752462061519688,0.07126384131430541,82.01,0.3173004763365773
+Discovery,EC_iAi1,iAi1,E. coli iAi1,E. coli,Gram-negative,Transfer zero-shot,transfer_zeroshot,Transfer,7,0.4873769153856127,0.019755650441145328,108.52,
+Discovery,EC_iAi1,iAi1,E. coli iAi1,E. coli,Gram-negative,Transfer LR,transfer_lr,Transfer,8,0.5227364531386266,0.04024318378668234,119.97,0.4999107028616936
+Discovery,EC_iAi1,iAi1,E. coli iAi1,E. coli,Gram-negative,Transfer GBM,transfer_gbm,Transfer,9,0.5304595290680588,0.04690518581977914,121.58,0.5138341588958449
+Discovery,EC_iAi1,iAi1,E. coli iAi1,E. coli,Gram-negative,Batch-diverse,batch_diverse,Transfer,10,0.5239903846145673,0.041111883737559106,119.59,0.49867188008998153
+Discovery,EC_iAi1,iAi1,E. coli iAi1,E. coli,Gram-negative,Oracle,oracle,Reference,11,1.0,0.0,152.62,
+Discovery,PA14,PA14,P. aeruginosa PA14,P. aeruginosa,Gram-negative,Random,random,Reference,0,0.0036242907347642157,0.032191144375210194,23.43,
+Discovery,PA14,PA14,P. aeruginosa PA14,P. aeruginosa,Gram-negative,Process-stratified random,stratified_random,Reference,1,0.0009221046294231139,0.031398509040658364,24.25,
+Discovery,PA14,PA14,P. aeruginosa PA14,P. aeruginosa,Gram-negative,Same-process heuristic,same_process,Mechanism heuristic,2,0.06574015528486345,0.019077330399373132,27.99,
+Discovery,PA14,PA14,P. aeruginosa PA14,P. aeruginosa,Gram-negative,No-transfer LR,notransfer_lr,Within-target learning,3,0.2724087185774413,0.0720429307335833,55.42,0.22179402718892283
+Discovery,PA14,PA14,P. aeruginosa PA14,P. aeruginosa,Gram-negative,No-transfer GBM,notransfer_gbm,Within-target learning,4,0.22174598594700343,0.06242543754575695,52.33,0.22628170542470102
+Discovery,PA14,PA14,P. aeruginosa PA14,P. aeruginosa,Gram-negative,No-transfer FM (post hoc),notransfer_fm,Within-target learning,5,0.2406589161876659,0.08621405169247037,52.82,0.194494130135898
+Discovery,PA14,PA14,P. aeruginosa PA14,P. aeruginosa,Gram-negative,Uncertainty (LR),uncertainty,Within-target learning,6,0.27485700026492743,0.07323073036349927,55.13,0.2191917959960633
+Discovery,PA14,PA14,P. aeruginosa PA14,P. aeruginosa,Gram-negative,Transfer zero-shot,transfer_zeroshot,Transfer,7,0.40660485405481916,0.027366061608528485,53.75,
+Discovery,PA14,PA14,P. aeruginosa PA14,P. aeruginosa,Gram-negative,Transfer LR,transfer_lr,Transfer,8,0.46036796880458636,0.06615764742887728,66.28,0.34356680045565313
+Discovery,PA14,PA14,P. aeruginosa PA14,P. aeruginosa,Gram-negative,Transfer GBM,transfer_gbm,Transfer,9,0.3850878438825846,0.05997243664086128,59.9,0.33154576324938234
+Discovery,PA14,PA14,P. aeruginosa PA14,P. aeruginosa,Gram-negative,Batch-diverse,batch_diverse,Transfer,10,0.4601968416748001,0.06113106827244889,66.39,0.3435172199204422
+Discovery,PA14,PA14,P. aeruginosa PA14,P. aeruginosa,Gram-negative,Oracle,oracle,Reference,11,1.0,0.0,85.01,
+Discovery,PAO1,PAO1,P. aeruginosa PAO1,P. aeruginosa,Gram-negative,Random,random,Reference,0,0.005305637206884455,0.0358469933620669,26.82,
+Discovery,PAO1,PAO1,P. aeruginosa PAO1,P. aeruginosa,Gram-negative,Process-stratified random,stratified_random,Reference,1,0.012276679946557727,0.032748214546472885,27.3,
+Discovery,PAO1,PAO1,P. aeruginosa PAO1,P. aeruginosa,Gram-negative,Same-process heuristic,same_process,Mechanism heuristic,2,-0.0032742674409477045,0.01848120636894464,26.05,
+Discovery,PAO1,PAO1,P. aeruginosa PAO1,P. aeruginosa,Gram-negative,No-transfer LR,notransfer_lr,Within-target learning,3,0.22136338907722067,0.06884183771839981,57.38,0.2390579109971852
+Discovery,PAO1,PAO1,P. aeruginosa PAO1,P. aeruginosa,Gram-negative,No-transfer GBM,notransfer_gbm,Within-target learning,4,0.20110918517226736,0.05650043142098159,58.65,0.25604902269581814
+Discovery,PAO1,PAO1,P. aeruginosa PAO1,P. aeruginosa,Gram-negative,No-transfer FM (post hoc),notransfer_fm,Within-target learning,5,0.2004256678099187,0.06314124023780537,52.5,0.21335170020665511
+Discovery,PAO1,PAO1,P. aeruginosa PAO1,P. aeruginosa,Gram-negative,Uncertainty (LR),uncertainty,Within-target learning,6,0.23260644134166417,0.055137045565920764,58.94,0.24633172751487695
+Discovery,PAO1,PAO1,P. aeruginosa PAO1,P. aeruginosa,Gram-negative,Transfer zero-shot,transfer_zeroshot,Transfer,7,0.24902949044693318,0.022896188958929933,47.15,
+Discovery,PAO1,PAO1,P. aeruginosa PAO1,P. aeruginosa,Gram-negative,Transfer LR,transfer_lr,Transfer,8,0.41605308868166463,0.05092896466507195,71.76,0.32898327124692045
+Discovery,PAO1,PAO1,P. aeruginosa PAO1,P. aeruginosa,Gram-negative,Transfer GBM,transfer_gbm,Transfer,9,0.3155157435397401,0.05615871021344532,62.96,0.2729874057906995
+Discovery,PAO1,PAO1,P. aeruginosa PAO1,P. aeruginosa,Gram-negative,Batch-diverse,batch_diverse,Transfer,10,0.40662862284035095,0.060926657768529534,71.16,0.33083969475945646
+Discovery,PAO1,PAO1,P. aeruginosa PAO1,P. aeruginosa,Gram-negative,Oracle,oracle,Reference,11,1.0,0.0,96.84,
+Discovery,ST_14028,14028s,S. Typhimurium 14028s,S. Typhimurium,Gram-negative,Random,random,Reference,0,0.0019508947093587116,0.028562671262195125,37.54,
+Discovery,ST_14028,14028s,S. Typhimurium 14028s,S. Typhimurium,Gram-negative,Process-stratified random,stratified_random,Reference,1,0.03412467363569805,0.02842945276348662,44.07,
+Discovery,ST_14028,14028s,S. Typhimurium 14028s,S. Typhimurium,Gram-negative,Same-process heuristic,same_process,Mechanism heuristic,2,0.17228888289885672,0.019557909849878156,60.16,
+Discovery,ST_14028,14028s,S. Typhimurium 14028s,S. Typhimurium,Gram-negative,No-transfer LR,notransfer_lr,Within-target learning,3,0.23338043732524308,0.0800113908091609,78.86,0.29648262654908586
+Discovery,ST_14028,14028s,S. Typhimurium 14028s,S. Typhimurium,Gram-negative,No-transfer GBM,notransfer_gbm,Within-target learning,4,0.2066670715226014,0.07450318254642503,77.41,0.3053562420898898
+Discovery,ST_14028,14028s,S. Typhimurium 14028s,S. Typhimurium,Gram-negative,No-transfer FM (post hoc),notransfer_fm,Within-target learning,5,0.23607874434862716,0.08693656204927745,78.05,0.2899153260597678
+Discovery,ST_14028,14028s,S. Typhimurium 14028s,S. Typhimurium,Gram-negative,Uncertainty (LR),uncertainty,Within-target learning,6,0.2327079743402312,0.08194810294192148,78.48,0.2956250322437116
+Discovery,ST_14028,14028s,S. Typhimurium 14028s,S. Typhimurium,Gram-negative,Transfer zero-shot,transfer_zeroshot,Transfer,7,0.5153354176589153,0.017479689249402613,103.24,
+Discovery,ST_14028,14028s,S. Typhimurium 14028s,S. Typhimurium,Gram-negative,Transfer LR,transfer_lr,Transfer,8,0.5122233992668775,0.047360277625688126,113.84,0.461087143349918
+Discovery,ST_14028,14028s,S. Typhimurium 14028s,S. Typhimurium,Gram-negative,Transfer GBM,transfer_gbm,Transfer,9,0.510643793752567,0.04589081831991483,112.15,0.4447822162542707
+Discovery,ST_14028,14028s,S. Typhimurium 14028s,S. Typhimurium,Gram-negative,Batch-diverse,batch_diverse,Transfer,10,0.5206051019782151,0.03791484666736998,113.99,0.460392197471676
+Discovery,ST_14028,14028s,S. Typhimurium 14028s,S. Typhimurium,Gram-negative,Oracle,oracle,Reference,11,1.0,0.0,142.56,
+Discovery,ST_LT2,LT2,S. Typhimurium LT2,S. Typhimurium,Gram-negative,Random,random,Reference,0,0.0030135486664229732,0.029047095268177496,36.87,
+Discovery,ST_LT2,LT2,S. Typhimurium LT2,S. Typhimurium,Gram-negative,Process-stratified random,stratified_random,Reference,1,0.04794876221837052,0.029713918539659004,46.34,
+Discovery,ST_LT2,LT2,S. Typhimurium LT2,S. Typhimurium,Gram-negative,Same-process heuristic,same_process,Mechanism heuristic,2,0.16025652408482063,0.017328151154208528,58.16,
+Discovery,ST_LT2,LT2,S. Typhimurium LT2,S. Typhimurium,Gram-negative,No-transfer LR,notransfer_lr,Within-target learning,3,0.20694358012351682,0.04996101549225834,74.26,0.2436681136458919
+Discovery,ST_LT2,LT2,S. Typhimurium LT2,S. Typhimurium,Gram-negative,No-transfer GBM,notransfer_gbm,Within-target learning,4,0.17958572944485363,0.0567287941889271,72.77,0.25268314126432373
+Discovery,ST_LT2,LT2,S. Typhimurium LT2,S. Typhimurium,Gram-negative,No-transfer FM (post hoc),notransfer_fm,Within-target learning,5,0.16732109233639886,0.05945352163825151,65.94,0.2274302452877578
+Discovery,ST_LT2,LT2,S. Typhimurium LT2,S. Typhimurium,Gram-negative,Uncertainty (LR),uncertainty,Within-target learning,6,0.20465183937793138,0.04866032594841397,73.79,0.2410760012243161
+Discovery,ST_LT2,LT2,S. Typhimurium LT2,S. Typhimurium,Gram-negative,Transfer zero-shot,transfer_zeroshot,Transfer,7,0.49732293008080775,0.019238372989639305,98.33,
+Discovery,ST_LT2,LT2,S. Typhimurium LT2,S. Typhimurium,Gram-negative,Transfer LR,transfer_lr,Transfer,8,0.5348563024568654,0.049628284587394725,117.05,0.46086100715718353
+Discovery,ST_LT2,LT2,S. Typhimurium LT2,S. Typhimurium,Gram-negative,Transfer GBM,transfer_gbm,Transfer,9,0.51059626635778,0.04348274374372907,112.94,0.422605825457391
+Discovery,ST_LT2,LT2,S. Typhimurium LT2,S. Typhimurium,Gram-negative,Batch-diverse,batch_diverse,Transfer,10,0.5420192988334661,0.04911532667057973,117.31,0.4616603285275795
+Discovery,ST_LT2,LT2,S. Typhimurium LT2,S. Typhimurium,Gram-negative,Oracle,oracle,Reference,11,1.0,0.0,140.71,
+Replication,BS_168,168,B. subtilis 168,B. subtilis,Gram-positive,Random,random,Reference,0,0.0005464109816058923,0.03395341361680709,36.89,
+Replication,BS_168,168,B. subtilis 168,B. subtilis,Gram-positive,Process-stratified random,stratified_random,Reference,1,-0.006626897023753725,0.035864349488277165,38.05,
+Replication,BS_168,168,B. subtilis 168,B. subtilis,Gram-positive,Same-process heuristic,same_process,Mechanism heuristic,2,0.06951012114855862,0.02164548593049237,43.2,
+Replication,BS_168,168,B. subtilis 168,B. subtilis,Gram-positive,No-transfer LR,notransfer_lr,Within-target learning,3,0.15974415023331306,0.04319199990720128,58.56,0.19128977529969016
+Replication,BS_168,168,B. subtilis 168,B. subtilis,Gram-positive,No-transfer GBM,notransfer_gbm,Within-target learning,4,0.1454958504172739,0.04622421760698842,59.96,0.18514912391983124
+Replication,BS_168,168,B. subtilis 168,B. subtilis,Gram-positive,No-transfer FM (post hoc),notransfer_fm,Within-target learning,5,0.12463928505428236,0.03981092695457415,52.15,0.16871889921960787
+Replication,BS_168,168,B. subtilis 168,B. subtilis,Gram-positive,Uncertainty (LR),uncertainty,Within-target learning,6,0.15384511317748847,0.04650507271060147,57.87,0.18623940246691578
+Replication,BS_168,168,B. subtilis 168,B. subtilis,Gram-positive,Transfer zero-shot,transfer_zeroshot,Transfer,7,0.230086472935067,0.02334569623793859,53.9,
+Replication,BS_168,168,B. subtilis 168,B. subtilis,Gram-positive,Transfer LR,transfer_lr,Transfer,8,0.20266485741375356,0.06913252963789761,61.52,0.21302620369838984
+Replication,BS_168,168,B. subtilis 168,B. subtilis,Gram-positive,Transfer GBM,transfer_gbm,Transfer,9,0.21851158185619896,0.07124093849911409,62.32,0.2084758759068398
+Replication,BS_168,168,B. subtilis 168,B. subtilis,Gram-positive,Batch-diverse,batch_diverse,Transfer,10,0.1925342308859357,0.06118797078436938,60.93,0.21431833017498925
+Replication,BS_168,168,B. subtilis 168,B. subtilis,Gram-positive,Oracle,oracle,Reference,11,1.0,0.0,99.74,
+Replication,SA_DSM20231,DSM 20231,S. aureus DSM 20231,S. aureus,Gram-positive,Random,random,Reference,0,0.0009662212373515756,0.03675019999989325,32.08,
+Replication,SA_DSM20231,DSM 20231,S. aureus DSM 20231,S. aureus,Gram-positive,Process-stratified random,stratified_random,Reference,1,-0.04194016091314304,0.032014555165148846,27.09,
+Replication,SA_DSM20231,DSM 20231,S. aureus DSM 20231,S. aureus,Gram-positive,Same-process heuristic,same_process,Mechanism heuristic,2,0.17875723029456267,0.026856981536315876,45.55,
+Replication,SA_DSM20231,DSM 20231,S. aureus DSM 20231,S. aureus,Gram-positive,No-transfer LR,notransfer_lr,Within-target learning,3,0.2479660227619417,0.10691112426473057,53.66,0.24714119729267303
+Replication,SA_DSM20231,DSM 20231,S. aureus DSM 20231,S. aureus,Gram-positive,No-transfer GBM,notransfer_gbm,Within-target learning,4,0.20731123185737477,0.09570798685164889,54.15,0.22600809745929096
+Replication,SA_DSM20231,DSM 20231,S. aureus DSM 20231,S. aureus,Gram-positive,No-transfer FM (post hoc),notransfer_fm,Within-target learning,5,0.23548551022116282,0.09267854198952594,54.36,0.2485775405304665
+Replication,SA_DSM20231,DSM 20231,S. aureus DSM 20231,S. aureus,Gram-positive,Uncertainty (LR),uncertainty,Within-target learning,6,0.24581351527103915,0.10703046020700409,53.58,0.24799156049371643
+Replication,SA_DSM20231,DSM 20231,S. aureus DSM 20231,S. aureus,Gram-positive,Transfer zero-shot,transfer_zeroshot,Transfer,7,0.2305457912232515,0.025180736225379127,49.45,
+Replication,SA_DSM20231,DSM 20231,S. aureus DSM 20231,S. aureus,Gram-positive,Transfer LR,transfer_lr,Transfer,8,0.30423855887103446,0.09090514049549239,59.01,0.2831984316556232
+Replication,SA_DSM20231,DSM 20231,S. aureus DSM 20231,S. aureus,Gram-positive,Transfer GBM,transfer_gbm,Transfer,9,0.26130441933986837,0.055280880365422946,57.77,0.22940807800917226
+Replication,SA_DSM20231,DSM 20231,S. aureus DSM 20231,S. aureus,Gram-positive,Batch-diverse,batch_diverse,Transfer,10,0.2972537014510329,0.08052367759989143,59.27,0.2794544590161149
+Replication,SA_DSM20231,DSM 20231,S. aureus DSM 20231,S. aureus,Gram-positive,Oracle,oracle,Reference,11,1.0,0.0,87.92,
+Replication,SA_Newman,Newman,S. aureus Newman,S. aureus,Gram-positive,Random,random,Reference,0,-0.00333040135850708,0.035890521140987494,33.53,
+Replication,SA_Newman,Newman,S. aureus Newman,S. aureus,Gram-positive,Process-stratified random,stratified_random,Reference,1,-0.02647925324047608,0.03376832593172343,31.41,
+Replication,SA_Newman,Newman,S. aureus Newman,S. aureus,Gram-positive,Same-process heuristic,same_process,Mechanism heuristic,2,0.19574297447465394,0.026925091048910273,49.68,
+Replication,SA_Newman,Newman,S. aureus Newman,S. aureus,Gram-positive,No-transfer LR,notransfer_lr,Within-target learning,3,0.27723314019486867,0.0782233395959002,58.11,0.3515140894470629
+Replication,SA_Newman,Newman,S. aureus Newman,S. aureus,Gram-positive,No-transfer GBM,notransfer_gbm,Within-target learning,4,0.24828911537436452,0.07731798159997227,61.57,0.37113406031724716
+Replication,SA_Newman,Newman,S. aureus Newman,S. aureus,Gram-positive,No-transfer FM (post hoc),notransfer_fm,Within-target learning,5,0.26728423928249956,0.0693657141851396,56.79,0.35438940479710285
+Replication,SA_Newman,Newman,S. aureus Newman,S. aureus,Gram-positive,Uncertainty (LR),uncertainty,Within-target learning,6,0.27426020394501943,0.07519030413033506,57.6,0.34884749900244677
+Replication,SA_Newman,Newman,S. aureus Newman,S. aureus,Gram-positive,Transfer zero-shot,transfer_zeroshot,Transfer,7,0.15722249656216705,0.0226301339219215,45.89,
+Replication,SA_Newman,Newman,S. aureus Newman,S. aureus,Gram-positive,Transfer LR,transfer_lr,Transfer,8,0.3053851647492567,0.0827314341403275,59.55,0.3836183654348361
+Replication,SA_Newman,Newman,S. aureus Newman,S. aureus,Gram-positive,Transfer GBM,transfer_gbm,Transfer,9,0.271903904613959,0.05049352567295938,61.11,0.3253591312648463
+Replication,SA_Newman,Newman,S. aureus Newman,S. aureus,Gram-positive,Batch-diverse,batch_diverse,Transfer,10,0.3145774193333191,0.07872293504074618,59.22,0.3861313821499693
+Replication,SA_Newman,Newman,S. aureus Newman,S. aureus,Gram-positive,Oracle,oracle,Reference,11,1.0,0.0,90.84,
+Replication,SP_D39V,D39V,S. pneumoniae D39V,S. pneumoniae,Gram-positive,Random,random,Reference,0,0.008748973984423633,0.037119134437068275,41.22,
+Replication,SP_D39V,D39V,S. pneumoniae D39V,S. pneumoniae,Gram-positive,Process-stratified random,stratified_random,Reference,1,-0.04037443130875759,0.029338052608376998,35.83,
+Replication,SP_D39V,D39V,S. pneumoniae D39V,S. pneumoniae,Gram-positive,Same-process heuristic,same_process,Mechanism heuristic,2,0.1689316990653586,0.029604741184528938,54.3,
+Replication,SP_D39V,D39V,S. pneumoniae D39V,S. pneumoniae,Gram-positive,No-transfer LR,notransfer_lr,Within-target learning,3,0.1863223169624624,0.07550682131460298,61.88,0.21760750975807927
+Replication,SP_D39V,D39V,S. pneumoniae D39V,S. pneumoniae,Gram-positive,No-transfer GBM,notransfer_gbm,Within-target learning,4,0.1613501090819679,0.07304841465504455,60.85,0.19535813356121562
+Replication,SP_D39V,D39V,S. pneumoniae D39V,S. pneumoniae,Gram-positive,No-transfer FM (post hoc),notransfer_fm,Within-target learning,5,0.20962295838268574,0.08241260813120482,62.52,0.22987076101731108
+Replication,SP_D39V,D39V,S. pneumoniae D39V,S. pneumoniae,Gram-positive,Uncertainty (LR),uncertainty,Within-target learning,6,0.18663890922986215,0.07762432057169023,61.62,0.2181893741865837
+Replication,SP_D39V,D39V,S. pneumoniae D39V,S. pneumoniae,Gram-positive,Transfer zero-shot,transfer_zeroshot,Transfer,7,0.11756028365534966,0.023862050362028882,47.52,
+Replication,SP_D39V,D39V,S. pneumoniae D39V,S. pneumoniae,Gram-positive,Transfer LR,transfer_lr,Transfer,8,0.21180392320348068,0.06760300276871914,65.05,0.22242535222345503
+Replication,SP_D39V,D39V,S. pneumoniae D39V,S. pneumoniae,Gram-positive,Transfer GBM,transfer_gbm,Transfer,9,0.13050575776454867,0.0455049009164172,55.8,0.1655760049483334
+Replication,SP_D39V,D39V,S. pneumoniae D39V,S. pneumoniae,Gram-positive,Batch-diverse,batch_diverse,Transfer,10,0.21654185752318533,0.07288065124621942,65.27,0.22919058386856037
+Replication,SP_D39V,D39V,S. pneumoniae D39V,S. pneumoniae,Gram-positive,Oracle,oracle,Reference,11,1.0,0.0,101.79,

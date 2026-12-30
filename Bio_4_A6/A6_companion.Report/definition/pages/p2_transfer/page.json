@@ -1,0 +1,8 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.1.0/schema.json",
+  "name": "p2_transfer",
+  "displayName": "2. When transfer helps",
+  "displayOption": "FitToWidth",
+  "height": 1560,
+  "width": 1280
+}

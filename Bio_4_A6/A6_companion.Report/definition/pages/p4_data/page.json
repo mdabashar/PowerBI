@@ -1,0 +1,8 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.1.0/schema.json",
+  "name": "p4_data",
+  "displayName": "4. Data and spread",
+  "displayOption": "FitToWidth",
+  "height": 1320,
+  "width": 1280
+}

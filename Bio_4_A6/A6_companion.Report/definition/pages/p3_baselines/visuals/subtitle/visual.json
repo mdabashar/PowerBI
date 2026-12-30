@@ -1,0 +1,53 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.16.0/schema.json",
+  "name": "subtitle",
+  "position": {
+    "width": 1240,
+    "y": 50,
+    "z": 10000,
+    "x": 20,
+    "tabOrder": 10000,
+    "height": 48
+  },
+  "visual": {
+    "drillFilterOtherVisuals": true,
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "textStyle": {
+                      "color": "#404040",
+                      "fontWeight": "normal",
+                      "fontSize": "10pt"
+                    },
+                    "value": "Post hoc baseline check, standard scenario: logistic regression, gradient boosting and a factorization machine on target data alone, against Transfer LR. Power is simulated for a two-arm comparison of Transfer LR (one-sided Fisher exact test, alpha = 0.05, 4,000 simulations)."
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualType": "textbox"
+  }
+}

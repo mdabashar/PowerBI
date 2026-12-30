@@ -1,0 +1,935 @@
+cultureInfo en-US
+
+	linguisticMetadata =
+			{
+			  "Version": "2.0.0",
+			  "Language": "en-US",
+			  "Entities": {
+			    "cumulative_curves.avg_cum_synergies_cumulative_curves": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "cumulative_curves",
+			          "ConceptualProperty": "Avg cum_synergies (cumulative_curves)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Cumulative synergies": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "cumulative_curves.experiments": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "cumulative_curves",
+			          "ConceptualProperty": "experiments"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Experiments": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "cumulative_curves.policy": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "cumulative_curves",
+			          "ConceptualProperty": "policy"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Policy": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "cumulative_curves.strain_label": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "cumulative_curves",
+			          "ConceptualProperty": "strain_label"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Strain": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "nauc_by_policy.avg_nauc_nauc_by_policy": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "nauc_by_policy",
+			          "ConceptualProperty": "Avg nAUC (nauc_by_policy)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "nAUC": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "nauc_by_policy.policy": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "nauc_by_policy",
+			          "ConceptualProperty": "policy"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Policy": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "nauc_by_policy.policy_class": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "nauc_by_policy",
+			          "ConceptualProperty": "policy_class"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Policy class": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "nauc_by_policy.strain_label": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "nauc_by_policy",
+			          "ConceptualProperty": "strain_label"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Strain": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "nauc_by_policy.avg_hits600_nauc_by_policy": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "nauc_by_policy",
+			          "ConceptualProperty": "Avg hits600 (nauc_by_policy)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Synergies found by 600 experiments": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "nauc_by_policy.avg_auprc_t_nauc_by_policy": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "nauc_by_policy",
+			          "ConceptualProperty": "Avg auprc_T (nauc_by_policy)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "AUPRC on the untouched pool": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "conservation.avg_transfer_gain_conservation": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "conservation",
+			          "ConceptualProperty": "Avg transfer_gain (conservation)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Transfer gain (nAUC)": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "conservation.setting": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "conservation",
+			          "ConceptualProperty": "setting"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Strain and scenario": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "conservation.source_relation": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "conservation",
+			          "ConceptualProperty": "source_relation"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Source relation": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "conservation.avg_ci95_low_conservation": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "conservation",
+			          "ConceptualProperty": "Avg ci95_low (conservation)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "95% interval, low": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "conservation.avg_ci95_high_conservation": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "conservation",
+			          "ConceptualProperty": "Avg ci95_high (conservation)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "95% interval, high": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "conservation.avg_conservation_r_conservation": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "conservation",
+			          "ConceptualProperty": "Avg conservation_r (conservation)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Conservation (r)": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "paired_comparisons.avg_d_nauc_paired_comparisons": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "paired_comparisons",
+			          "ConceptualProperty": "Avg d_nAUC (paired_comparisons)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Transfer gain (nAUC)": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "paired_comparisons.strain_label": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "paired_comparisons",
+			          "ConceptualProperty": "strain_label"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Strain": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "paired_comparisons.scenario_label": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "paired_comparisons",
+			          "ConceptualProperty": "scenario_label"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Scenario": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "paired_comparisons.avg_ci95_low_paired_comparisons": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "paired_comparisons",
+			          "ConceptualProperty": "Avg ci95_low (paired_comparisons)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "95% interval, low": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "paired_comparisons.avg_ci95_high_paired_comparisons": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "paired_comparisons",
+			          "ConceptualProperty": "Avg ci95_high (paired_comparisons)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "95% interval, high": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "fm_nauc.avg_nauc_fm_nauc": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fm_nauc",
+			          "ConceptualProperty": "Avg nAUC (fm_nauc)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "nAUC": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "fm_nauc.policy": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fm_nauc",
+			          "ConceptualProperty": "policy"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Policy": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "fm_nauc.policy_class": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fm_nauc",
+			          "ConceptualProperty": "policy_class"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Policy class": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "fm_nauc.strain_label": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fm_nauc",
+			          "ConceptualProperty": "strain_label"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Strain": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "fm_nauc.avg_hits600_fm_nauc": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fm_nauc",
+			          "ConceptualProperty": "Avg hits600 (fm_nauc)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Synergies found by 600 experiments": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "prospective_power.avg_power_prospective_power": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "prospective_power",
+			          "ConceptualProperty": "Avg power (prospective_power)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Power": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "prospective_power.n_per_arm": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "prospective_power",
+			          "ConceptualProperty": "n_per_arm"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Pairs per arm": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "prospective_power.comparator": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "prospective_power",
+			          "ConceptualProperty": "comparator"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Comparator": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "prospective_power.strain_label": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "prospective_power",
+			          "ConceptualProperty": "strain_label"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Strain": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "prospective_power.avg_precision_transfer_lr_prospective_power": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "prospective_power",
+			          "ConceptualProperty": "Avg precision_transfer_lr (prospective_power)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Precision, Transfer LR": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "prospective_power.avg_precision_comparator_prospective_power": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "prospective_power",
+			          "ConceptualProperty": "Avg precision_comparator (prospective_power)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Precision, comparator": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "label_matrix.avg_synergy_prevalence_label_matrix": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "label_matrix",
+			          "ConceptualProperty": "Avg synergy_prevalence (label_matrix)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Synergy prevalence": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "label_matrix.strain_label": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "label_matrix",
+			          "ConceptualProperty": "strain_label"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Strain": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "label_matrix.screen": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "label_matrix",
+			          "ConceptualProperty": "screen"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Screen": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "label_matrix.avg_eligible_pairs_label_matrix": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "label_matrix",
+			          "ConceptualProperty": "Avg eligible_pairs (label_matrix)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Eligible pairs": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "label_matrix.avg_synergy_label_matrix": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "label_matrix",
+			          "ConceptualProperty": "Avg synergy (label_matrix)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Synergy": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "label_matrix.avg_antagonism_label_matrix": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "label_matrix",
+			          "ConceptualProperty": "Avg antagonism (label_matrix)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Antagonism": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "label_matrix.avg_neutral_label_matrix": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "label_matrix",
+			          "ConceptualProperty": "Avg neutral (label_matrix)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Neutral": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "per_seed_nauc.avg_plot_row_per_seed_nauc": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "per_seed_nauc",
+			          "ConceptualProperty": "Avg plot_row (per_seed_nauc)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Row": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "per_seed_nauc.mark": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "per_seed_nauc",
+			          "ConceptualProperty": "mark"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Strain, seed and policy": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "per_seed_nauc.policy_class": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "per_seed_nauc",
+			          "ConceptualProperty": "policy_class"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Policy class": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "per_seed_nauc.avg_hits600_per_seed_nauc": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "per_seed_nauc",
+			          "ConceptualProperty": "Avg hits600 (per_seed_nauc)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Synergies found by 600 experiments": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "per_seed_nauc.avg_nauc_per_seed_nauc": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "per_seed_nauc",
+			          "ConceptualProperty": "Avg nAUC (per_seed_nauc)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "nAUC": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    }
+			  }
+			}
+		contentType: json
+

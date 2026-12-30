@@ -1,0 +1,27 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-US
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 0
+
+annotation PBI_QueryOrder = ["label_matrix","nauc_by_policy","cumulative_curves","paired_comparisons","conservation","conservation_by_relation","fm_nauc","fm_comparisons","prospective_power","per_seed_nauc","DataFolder"]
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table label_matrix
+ref table nauc_by_policy
+ref table cumulative_curves
+ref table paired_comparisons
+ref table conservation
+ref table conservation_by_relation
+ref table fm_nauc
+ref table fm_comparisons
+ref table prospective_power
+ref table per_seed_nauc
+
+ref cultureInfo en-US
+

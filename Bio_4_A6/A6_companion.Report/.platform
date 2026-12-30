@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "A6_companion"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "025f390e-4feb-4b9e-1329-9993a7cc29f6"
+  }
+}

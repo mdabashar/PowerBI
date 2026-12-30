@@ -1,0 +1,159 @@
+table per_seed_nauc
+	lineageTag: ed4a334c-70d2-781d-3f57-e8bd9dfa7107
+
+	/// Average of nAUC. Blank unless exactly one stored row is in scope, so strains, scenarios and policies are never blended.
+	measure 'Avg nAUC (per_seed_nauc)' = IF(COUNTROWS('per_seed_nauc') = 1, AVERAGE('per_seed_nauc'[nAUC]))
+		formatString: 0.000
+		lineageTag: e2f168aa-0772-95da-7996-0e20808f9e32
+
+	/// Average of hits600. Blank unless exactly one stored row is in scope, so strains, scenarios and policies are never blended.
+	measure 'Avg hits600 (per_seed_nauc)' = IF(COUNTROWS('per_seed_nauc') = 1, AVERAGE('per_seed_nauc'[hits600]))
+		formatString: 0.00
+		lineageTag: 57ca4e97-aaaf-d8a5-77b1-2280c31a159f
+
+	/// Average of plot_row. Blank unless exactly one stored row is in scope, so strains, scenarios and policies are never blended.
+	measure 'Avg plot_row (per_seed_nauc)' = IF(COUNTROWS('per_seed_nauc') = 1, AVERAGE('per_seed_nauc'[plot_row]))
+		formatString: 0.000
+		lineageTag: acb7959b-b1d7-383b-f29e-30442065a551
+
+	column screen
+		dataType: string
+		lineageTag: 9209c3b8-bab5-70c7-8642-7624ab3aa66b
+		summarizeBy: none
+		sourceColumn: screen
+
+	column target
+		dataType: string
+		lineageTag: 63d8cafb-65cf-5c7a-bf35-fd4b0446be06
+		summarizeBy: none
+		sourceColumn: target
+
+	column strain
+		dataType: string
+		lineageTag: 212fa8e0-ef3c-0c9c-ebf5-b390d36d5102
+		summarizeBy: none
+		sourceColumn: strain
+
+	column strain_label
+		dataType: string
+		lineageTag: 43fc21e9-c0dc-a454-f056-5b992ad8767d
+		summarizeBy: none
+		sourceColumn: strain_label
+		sortByColumn: strain_order
+
+	column species
+		dataType: string
+		lineageTag: c9e6243e-cee9-0c90-0a66-4b96c6f397b5
+		summarizeBy: none
+		sourceColumn: species
+
+	column gram_type
+		dataType: string
+		lineageTag: d7db1b33-46d5-70b3-2c7e-ed8691b7e11a
+		summarizeBy: none
+		sourceColumn: gram_type
+
+	column seed
+		dataType: int64
+		lineageTag: bc2a2271-9960-3152-633e-8da35c8ca555
+		summarizeBy: none
+		sourceColumn: seed
+
+	column policy
+		dataType: string
+		lineageTag: bf79e982-e88c-3387-0833-f874fafc2702
+		summarizeBy: none
+		sourceColumn: policy
+		sortByColumn: policy_order
+
+	column policy_key
+		dataType: string
+		lineageTag: b62958f1-1c11-afb8-f7c1-77836a93600a
+		summarizeBy: none
+		sourceColumn: policy_key
+
+	column policy_class
+		dataType: string
+		lineageTag: 79e558d6-0cff-901c-99dc-ea32a4134285
+		summarizeBy: none
+		sourceColumn: policy_class
+		sortByColumn: policy_class_order
+
+	column policy_order
+		dataType: int64
+		lineageTag: b10ad986-2cdb-22e0-2870-d7551feadd1a
+		summarizeBy: none
+		sourceColumn: policy_order
+
+	column nAUC
+		dataType: double
+		lineageTag: b0965648-c1cd-cec5-40b8-b0738c95adad
+		summarizeBy: none
+		sourceColumn: nAUC
+
+	column hits600
+		dataType: double
+		lineageTag: 4b500b34-ca48-3fae-1c7a-f9db25ad7187
+		summarizeBy: none
+		sourceColumn: hits600
+
+	column ants600
+		dataType: double
+		lineageTag: ec931f2a-ad1b-4698-b9e0-67449cd16baf
+		summarizeBy: none
+		sourceColumn: ants600
+
+	column precision600
+		dataType: double
+		lineageTag: 742f8665-9287-f2bd-3ffe-458c2e5a982e
+		summarizeBy: none
+		sourceColumn: precision600
+
+	column regret600
+		dataType: double
+		lineageTag: 7fae5896-ecca-3440-924f-a91dca387157
+		summarizeBy: none
+		sourceColumn: regret600
+
+	column strain_order
+		dataType: int64
+		isHidden
+		lineageTag: 9f0f938c-2b46-8949-1d14-881f4a72f1f1
+		summarizeBy: none
+		sourceColumn: strain_order
+
+	column policy_class_order
+		dataType: int64
+		isHidden
+		lineageTag: 1366df9f-c905-4f07-94cf-ee3410e76308
+		summarizeBy: none
+		sourceColumn: policy_class_order
+
+	column mark
+		dataType: string
+		lineageTag: b5a5a2fd-8620-a3ca-2a4d-c2c497edb25a
+		summarizeBy: none
+		sourceColumn: mark
+
+	column plot_row
+		dataType: double
+		isHidden
+		lineageTag: d4bfd7e3-d7b6-e1a9-2af9-5533d5f67bf1
+		summarizeBy: none
+		sourceColumn: plot_row
+
+	partition per_seed_nauc = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "10_per_seed_nauc.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Blanks = Table.ReplaceValue(Promoted, "", null, Replacer.ReplaceValue, Table.ColumnNames(Promoted)),
+				    Typed = Table.TransformColumnTypes(Blanks, {{"screen", type text}, {"target", type text}, {"strain", type text}, {"strain_label", type text}, {"species", type text}, {"gram_type", type text}, {"seed", Int64.Type}, {"policy", type text}, {"policy_key", type text}, {"policy_class", type text}, {"policy_order", Int64.Type}, {"nAUC", type number}, {"hits600", type number}, {"ants600", type number}, {"precision600", type number}, {"regret600", type number}}, "en-US"),
+				    Added1 = Table.AddColumn(Typed, "strain_order", each List.PositionOf({"E. coli BW25113", "E. coli iAi1", "P. aeruginosa PA14", "P. aeruginosa PAO1", "S. Typhimurium 14028s", "S. Typhimurium LT2", "B. subtilis 168", "S. aureus DSM 20231", "S. aureus Newman", "S. pneumoniae D39V"}, [strain_label]) + 1, Int64.Type),
+				    Added2 = Table.AddColumn(Added1, "policy_class_order", each List.PositionOf({"Reference", "Mechanism heuristic", "Within-target learning", "Transfer"}, [policy_class]) + 1, Int64.Type),
+				    Added3 = Table.AddColumn(Added2, "mark", each [strain_label] & " | seed " & Text.From([seed]) & " | " & [policy], type text),
+				    Added4 = Table.AddColumn(Added3, "plot_row", each (if [policy_order] > 5 then 12 else 11) - [policy_order] + (if [screen] = "Discovery" then (3.5 - [strain_order]) * 0.11 else (8.5 - [strain_order]) * 0.16), type number)
+				in
+				    Added4
+

@@ -1,0 +1,188 @@
+table conservation
+	lineageTag: 52763ac6-194e-6fb5-6e74-c9151b83c91b
+
+	/// Average of conservation_r. Blank unless exactly one stored row is in scope, so strains, scenarios and policies are never blended.
+	measure 'Avg conservation_r (conservation)' = IF(COUNTROWS('conservation') = 1, AVERAGE('conservation'[conservation_r]))
+		formatString: 0.000
+		lineageTag: 8fc7bb59-47aa-e99d-b6b9-4bf0549695aa
+
+	/// Average of transfer_gain. Blank unless exactly one stored row is in scope, so strains, scenarios and policies are never blended.
+	measure 'Avg transfer_gain (conservation)' = IF(COUNTROWS('conservation') = 1, AVERAGE('conservation'[transfer_gain]))
+		formatString: 0.000
+		lineageTag: 63ca510f-7e24-e9a6-369e-1a3f856e0089
+
+	/// Average of ci95_low. Blank unless exactly one stored row is in scope, so strains, scenarios and policies are never blended.
+	measure 'Avg ci95_low (conservation)' = IF(COUNTROWS('conservation') = 1, AVERAGE('conservation'[ci95_low]))
+		formatString: 0.000
+		lineageTag: 28330160-1143-dbb6-a4fe-e89a7f46a452
+
+	/// Average of ci95_high. Blank unless exactly one stored row is in scope, so strains, scenarios and policies are never blended.
+	measure 'Avg ci95_high (conservation)' = IF(COUNTROWS('conservation') = 1, AVERAGE('conservation'[ci95_high]))
+		formatString: 0.000
+		lineageTag: f1e1590b-4f61-a019-3b5e-0a3a6a82be90
+
+	column screen
+		dataType: string
+		lineageTag: 0af904ab-4da1-1031-0c42-1bbec124acbf
+		summarizeBy: none
+		sourceColumn: screen
+
+	column target
+		dataType: string
+		lineageTag: 4fbc6c8c-07bf-e860-0590-e495c74fe8dc
+		summarizeBy: none
+		sourceColumn: target
+
+	column strain
+		dataType: string
+		lineageTag: f7dc5825-5e5f-9026-77fb-4c8e180fb0f1
+		summarizeBy: none
+		sourceColumn: strain
+
+	column strain_label
+		dataType: string
+		lineageTag: 69daf466-5cd5-4edd-fb93-2da33fa8150b
+		summarizeBy: none
+		sourceColumn: strain_label
+		sortByColumn: strain_order
+
+	column species
+		dataType: string
+		lineageTag: bbf7a3fb-6ddd-bb7d-170f-3e0e508b9c64
+		summarizeBy: none
+		sourceColumn: species
+
+	column gram_type
+		dataType: string
+		lineageTag: b5ba37fd-df6a-8a61-5497-de73d1fe319b
+		summarizeBy: none
+		sourceColumn: gram_type
+
+	column scenario
+		dataType: string
+		lineageTag: 4e6c8d53-1994-ed02-2c13-2aec903ec622
+		summarizeBy: none
+		sourceColumn: scenario
+
+	column scenario_label
+		dataType: string
+		lineageTag: 1bd76d4f-d35d-d69e-14b9-8d9e4a390e90
+		summarizeBy: none
+		sourceColumn: scenario_label
+		sortByColumn: scenario_order
+
+	column source_relation
+		dataType: string
+		lineageTag: 01a53cfd-12ba-67f9-0c8f-3896bedefec2
+		summarizeBy: none
+		sourceColumn: source_relation
+		sortByColumn: source_relation_order
+
+	column conservation_r
+		dataType: double
+		lineageTag: 13384d43-ecd5-a5bb-7508-d85d13a1f6de
+		summarizeBy: none
+		sourceColumn: conservation_r
+
+	column early_r
+		dataType: double
+		lineageTag: f33fd004-2f4d-7cdd-bc84-7f65dd5600e5
+		summarizeBy: none
+		sourceColumn: early_r
+
+	column early_r_sd
+		dataType: double
+		lineageTag: 7720ab11-2d3d-9361-6ae8-0f989601ba40
+		summarizeBy: none
+		sourceColumn: early_r_sd
+
+	column coverage
+		dataType: double
+		lineageTag: 88245c78-776d-4c3a-5b30-e2123b8cbfe9
+		summarizeBy: none
+		sourceColumn: coverage
+
+	column transfer_gain
+		dataType: double
+		lineageTag: e134c411-5558-8d76-b940-5f0ffd2d43de
+		summarizeBy: none
+		sourceColumn: transfer_gain
+
+	column ci95_low
+		dataType: double
+		lineageTag: 5414f5c6-08e4-67ec-a7c0-8d03a712943e
+		summarizeBy: none
+		sourceColumn: ci95_low
+
+	column ci95_high
+		dataType: double
+		lineageTag: 258c7a80-2f29-23d4-3c7f-dbce8c2323e4
+		summarizeBy: none
+		sourceColumn: ci95_high
+
+	column verdict
+		dataType: string
+		lineageTag: 522725d7-49ac-f7e8-185a-a90879f5b051
+		summarizeBy: none
+		sourceColumn: verdict
+
+	column spearman_rho_all_settings
+		dataType: double
+		lineageTag: 84504547-8e0c-a720-b5b6-d7a3b5145978
+		summarizeBy: none
+		sourceColumn: spearman_rho_all_settings
+
+	column early_spearman_rho_all_settings
+		dataType: double
+		lineageTag: d4ee18d2-d8ff-bf31-f8d4-f1b99334c482
+		summarizeBy: none
+		sourceColumn: early_spearman_rho_all_settings
+
+	column n_settings
+		dataType: int64
+		lineageTag: d171b791-c554-33ae-dfcf-235247d2ea38
+		summarizeBy: none
+		sourceColumn: n_settings
+
+	column strain_order
+		dataType: int64
+		isHidden
+		lineageTag: a39fb4e1-83ae-72d4-7efa-d37234825db7
+		summarizeBy: none
+		sourceColumn: strain_order
+
+	column scenario_order
+		dataType: int64
+		isHidden
+		lineageTag: 6cb7383c-dde0-54d8-58dd-1cd35d7ea96b
+		summarizeBy: none
+		sourceColumn: scenario_order
+
+	column source_relation_order
+		dataType: int64
+		isHidden
+		lineageTag: 2ebd1749-8935-357f-3c83-c8bf27f269b2
+		summarizeBy: none
+		sourceColumn: source_relation_order
+
+	column setting
+		dataType: string
+		lineageTag: f85db7c6-e284-6684-7b19-6e0d39dcf017
+		summarizeBy: none
+		sourceColumn: setting
+
+	partition conservation = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "05_conservation.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Blanks = Table.ReplaceValue(Promoted, "", null, Replacer.ReplaceValue, Table.ColumnNames(Promoted)),
+				    Typed = Table.TransformColumnTypes(Blanks, {{"screen", type text}, {"target", type text}, {"strain", type text}, {"strain_label", type text}, {"species", type text}, {"gram_type", type text}, {"scenario", type text}, {"scenario_label", type text}, {"source_relation", type text}, {"conservation_r", type number}, {"early_r", type number}, {"early_r_sd", type number}, {"coverage", type number}, {"transfer_gain", type number}, {"ci95_low", type number}, {"ci95_high", type number}, {"verdict", type text}, {"spearman_rho_all_settings", type number}, {"early_spearman_rho_all_settings", type number}, {"n_settings", Int64.Type}}, "en-US"),
+				    Added1 = Table.AddColumn(Typed, "strain_order", each List.PositionOf({"E. coli BW25113", "E. coli iAi1", "P. aeruginosa PA14", "P. aeruginosa PAO1", "S. Typhimurium 14028s", "S. Typhimurium LT2", "B. subtilis 168", "S. aureus DSM 20231", "S. aureus Newman", "S. pneumoniae D39V"}, [strain_label]) + 1, Int64.Type),
+				    Added2 = Table.AddColumn(Added1, "scenario_order", each List.PositionOf({"Standard (other species, same Gram type)", "Within-species (sibling strain)", "Cross-Gram (Gram-positive sources)", "Cross-Gram (Gram-negative sources)", "Cold compounds (10 unseen)", "No compound identity"}, [scenario_label]) + 1, Int64.Type),
+				    Added3 = Table.AddColumn(Added2, "source_relation_order", each List.PositionOf({"same species", "other species, same Gram type", "other Gram type"}, [source_relation]) + 1, Int64.Type),
+				    Added4 = Table.AddColumn(Added3, "setting", each [strain_label] & " | " & [scenario_label], type text)
+				in
+				    Added4
+

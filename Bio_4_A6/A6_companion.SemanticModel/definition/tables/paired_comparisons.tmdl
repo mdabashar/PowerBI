@@ -1,0 +1,188 @@
+table paired_comparisons
+	lineageTag: b88b1813-6ecc-78a1-2bc8-63a5e8b42a6d
+
+	/// Average of d_nAUC. Blank unless exactly one stored row is in scope, so strains, scenarios and policies are never blended.
+	measure 'Avg d_nAUC (paired_comparisons)' = IF(COUNTROWS('paired_comparisons') = 1, AVERAGE('paired_comparisons'[d_nAUC]))
+		formatString: 0.000
+		lineageTag: d026011b-8bf0-fd74-f5cd-a5405eb0ae78
+
+	/// Average of ci95_low. Blank unless exactly one stored row is in scope, so strains, scenarios and policies are never blended.
+	measure 'Avg ci95_low (paired_comparisons)' = IF(COUNTROWS('paired_comparisons') = 1, AVERAGE('paired_comparisons'[ci95_low]))
+		formatString: 0.000
+		lineageTag: afc4156b-16ad-553b-fb19-15c8ee9684c0
+
+	/// Average of ci95_high. Blank unless exactly one stored row is in scope, so strains, scenarios and policies are never blended.
+	measure 'Avg ci95_high (paired_comparisons)' = IF(COUNTROWS('paired_comparisons') = 1, AVERAGE('paired_comparisons'[ci95_high]))
+		formatString: 0.000
+		lineageTag: 4634a3c9-97d6-4ceb-46dc-6e4a051fddca
+
+	column screen
+		dataType: string
+		lineageTag: 250c2349-94eb-b86f-5ba3-279ee5670d0b
+		summarizeBy: none
+		sourceColumn: screen
+
+	column target
+		dataType: string
+		lineageTag: 8ce45c0d-cfd1-7c03-937a-5b4aad785399
+		summarizeBy: none
+		sourceColumn: target
+
+	column strain
+		dataType: string
+		lineageTag: 703169a9-5b12-4991-e79a-4178fb18760e
+		summarizeBy: none
+		sourceColumn: strain
+
+	column strain_label
+		dataType: string
+		lineageTag: 39ba88a6-7792-fac4-61d5-2080a198b94a
+		summarizeBy: none
+		sourceColumn: strain_label
+		sortByColumn: strain_order
+
+	column species
+		dataType: string
+		lineageTag: da70742f-1a68-297c-a016-42b5894081a2
+		summarizeBy: none
+		sourceColumn: species
+
+	column gram_type
+		dataType: string
+		lineageTag: 2d36c8a7-10da-7dce-8d2d-52fd947077e9
+		summarizeBy: none
+		sourceColumn: gram_type
+
+	column scenario
+		dataType: string
+		lineageTag: f277e77f-fea8-7326-4887-f8678203eb73
+		summarizeBy: none
+		sourceColumn: scenario
+
+	column scenario_label
+		dataType: string
+		lineageTag: 2c4dc1b9-6438-a4e2-3508-6e2e68f7c78e
+		summarizeBy: none
+		sourceColumn: scenario_label
+		sortByColumn: scenario_order
+
+	column policy
+		dataType: string
+		lineageTag: 73356837-b91f-7833-765f-51e533862992
+		summarizeBy: none
+		sourceColumn: policy
+
+	column policy_key
+		dataType: string
+		lineageTag: d3b42d11-8a27-6f34-8efa-6d66c1ddb1a9
+		summarizeBy: none
+		sourceColumn: policy_key
+
+	column policy_class
+		dataType: string
+		lineageTag: 8c1ddd6e-0f3b-ed9c-eb75-9cc88fc10156
+		summarizeBy: none
+		sourceColumn: policy_class
+		sortByColumn: policy_class_order
+
+	column reference
+		dataType: string
+		lineageTag: e41b5b32-a3ed-974b-36a1-c3d891dccf7f
+		summarizeBy: none
+		sourceColumn: reference
+
+	column reference_key
+		dataType: string
+		lineageTag: 07a13a07-e37d-d800-2055-ef2b9f9666e7
+		summarizeBy: none
+		sourceColumn: reference_key
+
+	column comparison
+		dataType: string
+		lineageTag: 48690f8f-4164-b80a-370c-5463155893b0
+		summarizeBy: none
+		sourceColumn: comparison
+
+	column prereg_hypothesis
+		dataType: string
+		lineageTag: 0024bd81-2d26-140a-3727-7bfa4a45d937
+		summarizeBy: none
+		sourceColumn: prereg_hypothesis
+
+	column d_nAUC
+		dataType: double
+		lineageTag: 76704384-271f-780c-06bc-650558eea831
+		summarizeBy: none
+		sourceColumn: d_nAUC
+
+	column ci95_low
+		dataType: double
+		lineageTag: 73353668-b12d-c530-2d14-e15332c9c9e8
+		summarizeBy: none
+		sourceColumn: ci95_low
+
+	column ci95_high
+		dataType: double
+		lineageTag: 4cdbdb97-8989-6642-f834-2154490f02ef
+		summarizeBy: none
+		sourceColumn: ci95_high
+
+	column ci_width
+		dataType: double
+		lineageTag: fd0fc954-ff88-f62a-a067-d2f112d0a4b9
+		summarizeBy: none
+		sourceColumn: ci_width
+
+	column verdict
+		dataType: string
+		lineageTag: a6524f48-0318-4ca7-c4b1-1c363077828b
+		summarizeBy: none
+		sourceColumn: verdict
+
+	column frac_seeds_better
+		dataType: double
+		lineageTag: 663f2062-2138-95d0-ef7f-1e160b5c4d91
+		summarizeBy: none
+		sourceColumn: frac_seeds_better
+
+	column d_hits600
+		dataType: double
+		lineageTag: b6880f07-4881-b73d-b5d7-6a7dc73d5707
+		summarizeBy: none
+		sourceColumn: d_hits600
+
+	column strain_order
+		dataType: int64
+		isHidden
+		lineageTag: c8699f45-f27d-3dc2-92d7-9ed87327e734
+		summarizeBy: none
+		sourceColumn: strain_order
+
+	column scenario_order
+		dataType: int64
+		isHidden
+		lineageTag: 28a7e955-aaa0-435e-e4b4-2bc75ff05f6b
+		summarizeBy: none
+		sourceColumn: scenario_order
+
+	column policy_class_order
+		dataType: int64
+		isHidden
+		lineageTag: c8fbead7-f8d5-af47-3b9e-4ca94f501fbf
+		summarizeBy: none
+		sourceColumn: policy_class_order
+
+	partition paired_comparisons = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "04_paired_comparisons.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Blanks = Table.ReplaceValue(Promoted, "", null, Replacer.ReplaceValue, Table.ColumnNames(Promoted)),
+				    Typed = Table.TransformColumnTypes(Blanks, {{"screen", type text}, {"target", type text}, {"strain", type text}, {"strain_label", type text}, {"species", type text}, {"gram_type", type text}, {"scenario", type text}, {"scenario_label", type text}, {"policy", type text}, {"policy_key", type text}, {"policy_class", type text}, {"reference", type text}, {"reference_key", type text}, {"comparison", type text}, {"prereg_hypothesis", type text}, {"d_nAUC", type number}, {"ci95_low", type number}, {"ci95_high", type number}, {"ci_width", type number}, {"verdict", type text}, {"frac_seeds_better", type number}, {"d_hits600", type number}}, "en-US"),
+				    Added1 = Table.AddColumn(Typed, "strain_order", each List.PositionOf({"E. coli BW25113", "E. coli iAi1", "P. aeruginosa PA14", "P. aeruginosa PAO1", "S. Typhimurium 14028s", "S. Typhimurium LT2", "B. subtilis 168", "S. aureus DSM 20231", "S. aureus Newman", "S. pneumoniae D39V"}, [strain_label]) + 1, Int64.Type),
+				    Added2 = Table.AddColumn(Added1, "scenario_order", each List.PositionOf({"Standard (other species, same Gram type)", "Within-species (sibling strain)", "Cross-Gram (Gram-positive sources)", "Cross-Gram (Gram-negative sources)", "Cold compounds (10 unseen)", "No compound identity"}, [scenario_label]) + 1, Int64.Type),
+				    Added3 = Table.AddColumn(Added2, "policy_class_order", each List.PositionOf({"Reference", "Mechanism heuristic", "Within-target learning", "Transfer"}, [policy_class]) + 1, Int64.Type)
+				in
+				    Added3
+
