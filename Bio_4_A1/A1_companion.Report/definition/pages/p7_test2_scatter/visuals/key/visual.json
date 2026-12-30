@@ -1,0 +1,120 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "name": "key",
+  "position": {
+    "x": 20,
+    "y": 90,
+    "z": 3000,
+    "height": 34,
+    "width": 960,
+    "tabOrder": 3000
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "textStyle": {
+                      "color": "#257DE0",
+                      "fontWeight": "bold",
+                      "fontSize": "12pt"
+                    },
+                    "value": "● "
+                  },
+                  {
+                    "textStyle": {
+                      "fontSize": "10pt",
+                      "color": "#191919"
+                    },
+                    "value": "Primary (pre-registered)     "
+                  },
+                  {
+                    "textStyle": {
+                      "color": "#F47230",
+                      "fontWeight": "bold",
+                      "fontSize": "12pt"
+                    },
+                    "value": "● "
+                  },
+                  {
+                    "textStyle": {
+                      "fontSize": "10pt",
+                      "color": "#191919"
+                    },
+                    "value": "Evolved or mutant strains     "
+                  },
+                  {
+                    "textStyle": {
+                      "color": "#00B894",
+                      "fontWeight": "bold",
+                      "fontSize": "12pt"
+                    },
+                    "value": "● "
+                  },
+                  {
+                    "textStyle": {
+                      "fontSize": "10pt",
+                      "color": "#191919"
+                    },
+                    "value": "Temperature     "
+                  },
+                  {
+                    "textStyle": {
+                      "color": "#191919",
+                      "fontWeight": "bold",
+                      "fontSize": "12pt"
+                    },
+                    "value": "● "
+                  },
+                  {
+                    "textStyle": {
+                      "fontSize": "10pt",
+                      "color": "#191919"
+                    },
+                    "value": "Excluded (strain mismatch)     "
+                  },
+                  {
+                    "textStyle": {
+                      "color": "#9A9A9A",
+                      "fontWeight": "bold",
+                      "fontSize": "9pt"
+                    },
+                    "value": "●●● "
+                  },
+                  {
+                    "textStyle": {
+                      "fontSize": "10pt",
+                      "color": "#191919"
+                    },
+                    "value": "y = x (perfect prediction)"
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

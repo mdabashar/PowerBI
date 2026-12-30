@@ -1,0 +1,6 @@
+/// Folder holding the CSV files. Change it here if the project moves.
+expression DataFolder = "C:\A1_PowerBI\data\" meta [IsParameterQuery = true, Type = "Text", IsParameterQueryRequired = true]
+	lineageTag: 014baa1a-44dc-4605-9145-267ef2a9f8bc
+
+	annotation PBI_ResultType = Text
+

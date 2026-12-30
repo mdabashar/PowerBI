@@ -1,0 +1,128 @@
+table Samples
+	lineageTag: e384893f-0fa1-436f-b229-7725af7fa55b
+
+	/// Count of samples (one CSV row per sample).
+	measure 'Number of samples' = COUNTROWS('Samples')
+		formatString: #,0
+		lineageTag: 71a86dbd-f0d0-4a7c-b760-cc3bebfc9952
+
+	column sample_id
+		dataType: string
+		lineageTag: 71ede5b3-019f-4eac-a624-a2db75f924d7
+		summarizeBy: none
+		sourceColumn: sample_id
+
+	column cohort
+		dataType: string
+		lineageTag: dfd9264f-2a8d-4d74-968e-a6eff95bc1e1
+		summarizeBy: none
+		sourceColumn: cohort
+
+	column lab
+		dataType: string
+		lineageTag: 2fa5e0a4-5f2f-48f2-a999-e6b2e5c857c8
+		summarizeBy: none
+		sourceColumn: lab
+
+	column strain
+		dataType: string
+		lineageTag: 044abfa3-2d3a-4b54-bd6e-967d0f180938
+		summarizeBy: none
+		sourceColumn: strain
+
+	column condition
+		dataType: string
+		lineageTag: 5d144351-161a-4d76-a330-1fed201e688f
+		summarizeBy: none
+		sourceColumn: condition
+
+	column condition_family
+		dataType: string
+		lineageTag: ceb42b05-e1ee-45e8-a0f1-dd9771e6907c
+		summarizeBy: none
+		sourceColumn: condition_family
+
+	column growth_phase
+		dataType: string
+		lineageTag: 3d6eefaa-fdc1-4124-91da-5e5254db7627
+		summarizeBy: none
+		sourceColumn: growth_phase
+
+	column growth_rate
+		dataType: double
+		lineageTag: 349376a1-5b07-442a-bd83-206410dffbf5
+		summarizeBy: none
+		sourceColumn: growth_rate
+
+	column growth_rate_sd
+		dataType: double
+		lineageTag: 970042b6-3031-4877-a8b5-7e35971b208c
+		summarizeBy: none
+		sourceColumn: growth_rate_sd
+
+	column has_growth_label
+		dataType: boolean
+		lineageTag: 1b56cf41-034b-429d-932f-29e9bdb853be
+		summarizeBy: none
+		sourceColumn: has_growth_label
+
+	column has_rna
+		dataType: boolean
+		lineageTag: 0c77aab6-6cef-4659-8058-2381b024ede1
+		summarizeBy: none
+		sourceColumn: has_rna
+
+	column has_protein
+		dataType: boolean
+		lineageTag: b8a9c2d1-fdff-4a41-aa75-456d989a3d43
+		summarizeBy: none
+		sourceColumn: has_protein
+
+	column protein_type
+		dataType: string
+		lineageTag: 71b7547d-ee6e-4bf1-a92f-69a49a7063d0
+		summarizeBy: none
+		sourceColumn: protein_type
+
+	column has_flux
+		dataType: boolean
+		lineageTag: 8385c050-47e6-4ff9-bdc9-fc9a7f94c3ea
+		summarizeBy: none
+		sourceColumn: has_flux
+
+	column evolved
+		dataType: string
+		lineageTag: a9aa3322-9224-4237-bbfc-c41f09980476
+		summarizeBy: none
+		sourceColumn: evolved
+
+	column independent_unit
+		dataType: string
+		lineageTag: e4649c2e-045e-48a6-b230-60bc3efa70cd
+		summarizeBy: none
+		sourceColumn: independent_unit
+
+	column modalities
+		dataType: string
+		lineageTag: 3268ca20-0f93-4d84-ae5d-56f1734ea8fc
+		summarizeBy: none
+		sourceColumn: modalities
+
+	column 'Cohort name'
+		dataType: string
+		lineageTag: cd13f6dd-4227-413f-8223-4a83be782dab
+		summarizeBy: none
+		sourceColumn: Cohort name
+
+	partition Samples = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "01_observability_samples.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Blanks = Table.ReplaceValue(Promoted, "", null, Replacer.ReplaceValue, Table.ColumnNames(Promoted)),
+				    Typed = Table.TransformColumnTypes(Blanks, {{"sample_id", type text}, {"cohort", type text}, {"lab", type text}, {"strain", type text}, {"condition", type text}, {"condition_family", type text}, {"growth_phase", type text}, {"growth_rate", type number}, {"growth_rate_sd", type number}, {"has_growth_label", type logical}, {"has_rna", type logical}, {"has_protein", type logical}, {"protein_type", type text}, {"has_flux", type logical}, {"evolved", type text}, {"independent_unit", type text}, {"modalities", type text}}, "en-US"),
+				    Added1 = Table.AddColumn(Typed, "Cohort name", each Record.Field([schmidt2016 = "Schmidt 2016", mori2021 = "Mori 2021", li_2014 = "Li 2014", peebo_2015 = "Peebo 2015", valgepea_2013 = "Valgepea 2013", caglar2017 = "Caglar 2017", precise1k = "PRECISE-1K"], [cohort]), type text)
+				in
+				    Added1
+

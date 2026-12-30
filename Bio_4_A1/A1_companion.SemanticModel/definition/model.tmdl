@@ -1,0 +1,24 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-US
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 0
+
+annotation PBI_QueryOrder = ["Samples","Comparisons","Transfers","Test 1 metrics","Test 2 metrics","Test 1 predictions","Test 2 predictions","DataFolder"]
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table Samples
+ref table Comparisons
+ref table Transfers
+ref table 'Test 1 metrics'
+ref table 'Test 2 metrics'
+ref table 'Test 1 predictions'
+ref table 'Test 2 predictions'
+
+ref cultureInfo en-US
+

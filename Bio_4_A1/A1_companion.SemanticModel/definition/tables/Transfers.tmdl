@@ -1,0 +1,92 @@
+table Transfers
+	lineageTag: a8d148a9-3373-4731-9ae0-066e7aa851d0
+
+	/// Stored unit-level MAE, in 1/h. Shown only for a single stored row, never summed or averaged.
+	measure 'Transfer MAE' = IF(COUNTROWS('Transfers') = 1, MIN('Transfers'[unit_MAE]))
+		formatString: 0.0000
+		lineageTag: 1bdf3b1d-640f-488a-8ad3-3313de231449
+
+	/// Bar colour by model class.
+	measure 'Transfer model colour' = SWITCH(SELECTEDVALUE('Transfers'[model_class]), "Growth law", "#257DE0", "Regression", "#F47230", "#8C8C8C")
+		isHidden
+		lineageTag: b3b6b72f-c8d9-4165-b8f2-24872d33dba7
+
+	column train
+		dataType: string
+		lineageTag: 681ef285-1f10-44bd-b5cc-71d30b844838
+		summarizeBy: none
+		sourceColumn: train
+
+	column test
+		dataType: string
+		lineageTag: a7befe1e-24f4-42a2-b1d0-266a7eb7fe87
+		summarizeBy: none
+		sourceColumn: test
+
+	column transfer
+		dataType: string
+		lineageTag: d5df7394-638e-4d2d-8d5b-d902e296b8d1
+		summarizeBy: none
+		sourceColumn: transfer
+
+	column model
+		dataType: string
+		lineageTag: 75392134-710d-4dcb-8197-8b2f6c8826a0
+		summarizeBy: none
+		sourceColumn: model
+
+	column model_class
+		dataType: string
+		lineageTag: 2986b0a9-a1c4-4357-bd0f-bec015f87ef0
+		summarizeBy: none
+		sourceColumn: model_class
+
+	column unit_MAE
+		dataType: double
+		lineageTag: 85d6926e-8979-41e6-8f47-b9d204bda8b0
+		summarizeBy: none
+		sourceColumn: unit_MAE
+
+	column 'Transfer order'
+		dataType: int64
+		isHidden
+		lineageTag: bf47c262-f447-453d-836a-8b83eb2a4db8
+		summarizeBy: none
+		sourceColumn: Transfer order
+
+	column 'Transfer name'
+		dataType: string
+		lineageTag: 83899772-657c-4a79-bd90-31be09fdc796
+		summarizeBy: none
+		sourceColumn: Transfer name
+		sortByColumn: 'Transfer order'
+
+	column 'Model order'
+		dataType: int64
+		isHidden
+		lineageTag: 5aeb377f-b1ec-4d8b-9ee6-66ef4f125e05
+		summarizeBy: none
+		sourceColumn: Model order
+
+	column 'Model name'
+		dataType: string
+		lineageTag: ec8a7c55-40fd-4b80-9017-163089411675
+		summarizeBy: none
+		sourceColumn: Model name
+		sortByColumn: 'Model order'
+
+	partition Transfers = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "05_cross_lab_mae.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Blanks = Table.ReplaceValue(Promoted, "", null, Replacer.ReplaceValue, Table.ColumnNames(Promoted)),
+				    Typed = Table.TransformColumnTypes(Blanks, {{"train", type text}, {"test", type text}, {"transfer", type text}, {"model", type text}, {"model_class", type text}, {"unit_MAE", type number}}, "en-US"),
+				    Added1 = Table.AddColumn(Typed, "Transfer order", each List.PositionOf({"mori2021 -> schmidt2016", "schmidt2016 -> mori2021", "schmidt2016+mori2021 -> li_2014", "schmidt2016+mori2021 -> peebo_2015", "schmidt2016+mori2021 -> valgepea_2013"}, [transfer]) + 1, Int64.Type),
+				    Added2 = Table.AddColumn(Added1, "Transfer name", each "Train " & Text.Combine(List.Transform(Text.Split([train], "+"), (t) => Record.Field([schmidt2016 = "Schmidt 2016", mori2021 = "Mori 2021", li_2014 = "Li 2014", peebo_2015 = "Peebo 2015", valgepea_2013 = "Valgepea 2013", caglar2017 = "Caglar 2017", precise1k = "PRECISE-1K"], t)), " + ") & ", test " & Record.Field([schmidt2016 = "Schmidt 2016", mori2021 = "Mori 2021", li_2014 = "Li 2014", peebo_2015 = "Peebo 2015", valgepea_2013 = "Valgepea 2013", caglar2017 = "Caglar 2017", precise1k = "PRECISE-1K"], [test]), type text),
+				    Added3 = Table.AddColumn(Added2, "Model order", each List.PositionOf({"Growth law (pooled)", "Growth law (regime-aware)", "Sector ridge", "Proteome ridge", "Proteome ridge (train-only genes)", "Training mean"}, [model]) + 1, Int64.Type),
+				    Added4 = Table.AddColumn(Added3, "Model name", each [model], type text)
+				in
+				    Added4
+

@@ -1,0 +1,704 @@
+cultureInfo en-US
+
+	linguisticMetadata =
+			{
+			  "Version": "2.0.0",
+			  "Language": "en-US",
+			  "Entities": {
+			    "samples.number_of_samples": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Samples",
+			          "ConceptualProperty": "Number of samples"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Number of samples": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "samples.cohort_name": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Samples",
+			          "ConceptualProperty": "Cohort name"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Cohort": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "samples.modalities": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Samples",
+			          "ConceptualProperty": "modalities"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Measured": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "comparisons.difference_in_mae": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Comparisons",
+			          "ConceptualProperty": "Difference in MAE"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Difference in MAE (1/h)": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "comparisons.comparison_label": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Comparisons",
+			          "ConceptualProperty": "Comparison label"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Comparison": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "comparisons.baseline_used": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Comparisons",
+			          "ConceptualProperty": "Baseline used"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Baseline": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "comparisons.ci_low": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Comparisons",
+			          "ConceptualProperty": "CI low"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "95% interval, low (1/h)": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "comparisons.ci_high": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Comparisons",
+			          "ConceptualProperty": "CI high"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "95% interval, high (1/h)": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "comparisons.stored_verdict": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Comparisons",
+			          "ConceptualProperty": "Stored verdict"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Verdict": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "comparisons.independent_units": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Comparisons",
+			          "ConceptualProperty": "Independent units"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Independent culture conditions": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "transfers.transfer_mae": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Transfers",
+			          "ConceptualProperty": "Transfer MAE"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "MAE (1/h)": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "transfers.model_name": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Transfers",
+			          "ConceptualProperty": "Model name"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Model": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "transfers.transfer_name": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Transfers",
+			          "ConceptualProperty": "Transfer name"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Transfer": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "test_1_metrics.test_1_mae": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Test 1 metrics",
+			          "ConceptualProperty": "Test 1 MAE"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "MAE (1/h)": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "test_1_metrics.test_1_mae_offset_removed": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Test 1 metrics",
+			          "ConceptualProperty": "Test 1 MAE offset removed"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "MAE, offset removed (1/h)": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "test_1_metrics.model_name": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Test 1 metrics",
+			          "ConceptualProperty": "Model name"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Model": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "test_1_metrics.series_name": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Test 1 metrics",
+			          "ConceptualProperty": "Series name"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Series": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "test_2_metrics.test_2_mae": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Test 2 metrics",
+			          "ConceptualProperty": "Test 2 MAE"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "MAE (1/h)": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "test_2_metrics.model_name": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Test 2 metrics",
+			          "ConceptualProperty": "Model name"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Model": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "test_2_metrics.features_name": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Test 2 metrics",
+			          "ConceptualProperty": "Features name"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Protein features": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "test_2_metrics.subset_name": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Test 2 metrics",
+			          "ConceptualProperty": "Subset name"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Subset": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "test_2_metrics.test_2_conditions": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Test 2 metrics",
+			          "ConceptualProperty": "Test 2 conditions"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Culture conditions": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "test_1_predictions.test_1_predicted": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Test 1 predictions",
+			          "ConceptualProperty": "Test 1 predicted"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Predicted growth rate (1/h)": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "test_1_predictions.sample_id": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Test 1 predictions",
+			          "ConceptualProperty": "sample_id"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Sample": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "test_1_predictions.point_group": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Test 1 predictions",
+			          "ConceptualProperty": "Point group"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Cohort": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "test_1_predictions.test_1_error": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Test 1 predictions",
+			          "ConceptualProperty": "Test 1 error"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Predicted minus measured (1/h)": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "test_1_predictions.test_1_measured": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Test 1 predictions",
+			          "ConceptualProperty": "Test 1 measured"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Measured growth rate (1/h)": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "test_2_predictions.features_name": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Test 2 predictions",
+			          "ConceptualProperty": "Features name"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Protein features": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "test_2_predictions.test_2_predicted": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Test 2 predictions",
+			          "ConceptualProperty": "Test 2 predicted"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Predicted growth rate (1/h)": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "test_2_predictions.unit": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Test 2 predictions",
+			          "ConceptualProperty": "unit"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Culture condition": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "test_2_predictions.point_group": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Test 2 predictions",
+			          "ConceptualProperty": "Point group"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Subset": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "test_2_predictions.test_2_error": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Test 2 predictions",
+			          "ConceptualProperty": "Test 2 error"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Predicted minus measured (1/h)": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "test_2_predictions.test_2_measured": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Test 2 predictions",
+			          "ConceptualProperty": "Test 2 measured"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Measured growth rate (1/h)": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    }
+			  }
+			}
+		contentType: json
+

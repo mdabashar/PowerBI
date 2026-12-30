@@ -1,0 +1,153 @@
+table Comparisons
+	lineageTag: 9503b5e6-034f-4a92-bd8d-49911e35fd81
+
+	/// MAE of the regression minus MAE of the baseline, in 1/h. Shown only for a single stored row, never summed or averaged.
+	measure 'Difference in MAE' = IF(COUNTROWS('Comparisons') = 1, MIN('Comparisons'[delta_MAE]))
+		formatString: 0.0000
+		lineageTag: 688e08b3-1d96-4728-a660-623360aa4095
+
+	/// Lower end of the 95% bootstrap interval, in 1/h. Shown only for a single stored row, never summed or averaged.
+	measure 'CI low' = IF(COUNTROWS('Comparisons') = 1, MIN('Comparisons'[ci95_low]))
+		formatString: 0.0000
+		lineageTag: 38e137ca-ae88-4b2c-9694-7e6d1f7e8592
+
+	/// Upper end of the 95% bootstrap interval, in 1/h. Shown only for a single stored row, never summed or averaged.
+	measure 'CI high' = IF(COUNTROWS('Comparisons') = 1, MIN('Comparisons'[ci95_high]))
+		formatString: 0.0000
+		lineageTag: 54af715e-4010-4a9a-8217-84685e4c2d87
+
+	/// Verdict stored in the CSV.
+	measure 'Stored verdict' = SELECTEDVALUE('Comparisons'[verdict])
+		lineageTag: 12833e7b-7746-4461-b8e2-651639c6ad18
+
+	/// Full name of the baseline model.
+	measure 'Baseline used' = SELECTEDVALUE('Comparisons'[reference])
+		lineageTag: a823e686-1ef0-4f26-b258-19c0ef69bbb5
+
+	/// Number of independent culture conditions.
+	measure 'Independent units' = IF(COUNTROWS('Comparisons') = 1, MIN('Comparisons'[n_units]))
+		formatString: 0
+		lineageTag: a4849f27-1d24-4906-ad29-644046d20cfb
+
+	/// Bar colour.
+	measure 'Verdict colour' = IF(SELECTEDVALUE('Comparisons'[verdict]) = "Model better", "#257DE0", "#B5B5B5")
+		isHidden
+		lineageTag: 5ce6d1c9-d17f-40e6-8e91-a827427b0c72
+
+	column analysis
+		dataType: string
+		lineageTag: 66b369c5-20c4-4a75-8594-88774542ce37
+		summarizeBy: none
+		sourceColumn: analysis
+
+	column regime
+		dataType: string
+		lineageTag: fe38d8ab-5891-4631-80d1-a846b60e6a05
+		summarizeBy: none
+		sourceColumn: regime
+
+	column modality
+		dataType: string
+		lineageTag: f1314019-7b7d-41f9-b91e-e4e8433b5cc3
+		summarizeBy: none
+		sourceColumn: modality
+
+	column cohort
+		dataType: string
+		lineageTag: 0e4b2e20-9948-478c-8a8e-b4715bc027db
+		summarizeBy: none
+		sourceColumn: cohort
+
+	column split
+		dataType: string
+		lineageTag: 3c969fe5-6061-4029-a939-a5ce612599cb
+		summarizeBy: none
+		sourceColumn: split
+
+	column model
+		dataType: string
+		lineageTag: f7cdaa4d-0c0b-471e-ba4b-fc1957c0d7c4
+		summarizeBy: none
+		sourceColumn: model
+
+	column reference
+		dataType: string
+		lineageTag: 41985b4b-b1af-4806-98b4-b93b084b527e
+		summarizeBy: none
+		sourceColumn: reference
+
+	column delta_MAE
+		dataType: double
+		lineageTag: a2d18d2e-55c3-4066-9206-53e184115d03
+		summarizeBy: none
+		sourceColumn: delta_MAE
+
+	column ci95_low
+		dataType: double
+		lineageTag: 01f707f2-666b-44fd-8510-2bdeb00d323e
+		summarizeBy: none
+		sourceColumn: ci95_low
+
+	column ci95_high
+		dataType: double
+		lineageTag: 2dc863ff-ac79-462b-bee0-79da3f3e5215
+		summarizeBy: none
+		sourceColumn: ci95_high
+
+	column verdict
+		dataType: string
+		lineageTag: f70e4c74-aa8e-45c1-90c7-493a7e47bb1e
+		summarizeBy: none
+		sourceColumn: verdict
+
+	column n_samples
+		dataType: int64
+		lineageTag: 9818db41-c038-450f-b88c-4639eabf78a8
+		summarizeBy: none
+		sourceColumn: n_samples
+
+	column n_units
+		dataType: int64
+		lineageTag: 2ff0981c-7a03-4d9c-8b39-462cb3bc2691
+		summarizeBy: none
+		sourceColumn: n_units
+
+	column comparison
+		dataType: string
+		lineageTag: f622c4b4-4e55-4437-8fc3-f53fa087a4e4
+		summarizeBy: none
+		sourceColumn: comparison
+
+	column ci_width
+		dataType: double
+		lineageTag: b3e17bb7-ee29-42da-9363-95bdfdc6ff2c
+		summarizeBy: none
+		sourceColumn: ci_width
+
+	column 'Row order'
+		dataType: int64
+		isHidden
+		lineageTag: d21d8284-e542-48cd-9c9e-e1bc77722d27
+		summarizeBy: none
+		sourceColumn: Row order
+
+	column 'Comparison label'
+		dataType: string
+		lineageTag: 99a2b775-32dc-413b-9d6a-86ba19885876
+		summarizeBy: none
+		sourceColumn: Comparison label
+		sortByColumn: 'Row order'
+
+	partition Comparisons = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "03_t1_comparisons.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Blanks = Table.ReplaceValue(Promoted, "", null, Replacer.ReplaceValue, Table.ColumnNames(Promoted)),
+				    Typed = Table.TransformColumnTypes(Blanks, {{"analysis", type text}, {"regime", type text}, {"modality", type text}, {"cohort", type text}, {"split", type text}, {"model", type text}, {"reference", type text}, {"delta_MAE", type number}, {"ci95_low", type number}, {"ci95_high", type number}, {"verdict", type text}, {"n_samples", Int64.Type}, {"n_units", Int64.Type}, {"comparison", type text}, {"ci_width", type number}}, "en-US"),
+				    Added1 = Table.AddColumn(Typed, "Row order", each 100 * List.PositionOf({"P-abs:schmidt2016", "P-abs:mori2021", "P-rel:caglar2017", "R:caglar2017", "R:precise1k"}, [regime]) + 10 * List.PositionOf({"Sector ridge", "Proteome ridge", "RNA ridge", "RNA + metadata ridge"}, [model]) + List.PositionOf({"Growth law (pooled)", "Growth law (regime-aware)", "Growth law (intensity)", "r-protein mRNA proxy", "Metadata ridge"}, [reference]), Int64.Type),
+				    Added2 = Table.AddColumn(Added1, "Comparison label", each Record.Field([schmidt2016 = "Schmidt 2016", mori2021 = "Mori 2021", li_2014 = "Li 2014", peebo_2015 = "Peebo 2015", valgepea_2013 = "Valgepea 2013", caglar2017 = "Caglar 2017", precise1k = "PRECISE-1K"], [cohort]) & ": " & [model] & " vs " & Record.Field([#"Growth law (pooled)" = "pooled law", #"Growth law (regime-aware)" = "regime-aware law", #"Growth law (intensity)" = "intensity law", #"r-protein mRNA proxy" = "mRNA proxy", #"Metadata ridge" = "metadata"], [reference]), type text)
+				in
+				    Added2
+

@@ -1,0 +1,21 @@
+train,test,transfer,model,model_class,unit_MAE
+mori2021,schmidt2016,mori2021 -> schmidt2016,Growth law (pooled),Growth law,0.1595
+mori2021,schmidt2016,mori2021 -> schmidt2016,Training mean,Baseline,0.3066
+mori2021,schmidt2016,mori2021 -> schmidt2016,Proteome ridge,Regression,0.1782
+mori2021,schmidt2016,mori2021 -> schmidt2016,Sector ridge,Regression,0.2126
+schmidt2016,mori2021,schmidt2016 -> mori2021,Growth law (pooled),Growth law,0.2818
+schmidt2016,mori2021,schmidt2016 -> mori2021,Training mean,Baseline,0.2063
+schmidt2016,mori2021,schmidt2016 -> mori2021,Proteome ridge,Regression,0.6408
+schmidt2016,mori2021,schmidt2016 -> mori2021,Sector ridge,Regression,0.6066
+schmidt2016+mori2021,li_2014,schmidt2016+mori2021 -> li_2014,Growth law (pooled),Growth law,0.378
+schmidt2016+mori2021,li_2014,schmidt2016+mori2021 -> li_2014,Training mean,Baseline,0.8124
+schmidt2016+mori2021,li_2014,schmidt2016+mori2021 -> li_2014,Proteome ridge,Regression,0.0573
+schmidt2016+mori2021,li_2014,schmidt2016+mori2021 -> li_2014,Sector ridge,Regression,0.5443
+schmidt2016+mori2021,peebo_2015,schmidt2016+mori2021 -> peebo_2015,Growth law (pooled),Growth law,0.2275
+schmidt2016+mori2021,peebo_2015,schmidt2016+mori2021 -> peebo_2015,Training mean,Baseline,0.143
+schmidt2016+mori2021,peebo_2015,schmidt2016+mori2021 -> peebo_2015,Proteome ridge,Regression,0.4458
+schmidt2016+mori2021,peebo_2015,schmidt2016+mori2021 -> peebo_2015,Sector ridge,Regression,0.1727
+schmidt2016+mori2021,valgepea_2013,schmidt2016+mori2021 -> valgepea_2013,Growth law (pooled),Growth law,0.2667
+schmidt2016+mori2021,valgepea_2013,schmidt2016+mori2021 -> valgepea_2013,Training mean,Baseline,0.2978
+schmidt2016+mori2021,valgepea_2013,schmidt2016+mori2021 -> valgepea_2013,Proteome ridge,Regression,0.1336
+schmidt2016+mori2021,valgepea_2013,schmidt2016+mori2021 -> valgepea_2013,Sector ridge,Regression,0.1977

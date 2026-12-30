@@ -1,0 +1,169 @@
+cohort,series,sample_id,model,model_label,model_class,phi_R,y,pred,error,ae
+li_2014,LI_::MOPS complete without methionine,LI_::MOPS complete without methionine@1.569,mean,Training mean,Baseline,0.1925404549425575,1.5693898427772346,0.6017719433081289,-0.9676178994691057,0.9676178994691057
+li_2014,LI_::MOPS complete,LI_::MOPS complete@1.934,mean,Training mean,Baseline,0.2716104125355929,1.934364224818452,0.6017719433081289,-1.332592281510323,1.332592281510323
+li_2014,LI_::MOPS minimal,LI_::MOPS minimal@0.739,mean,Training mean,Baseline,0.1230544023929304,0.738700370046123,0.6017719433081289,-0.1369284267379941,0.1369284267379941
+peebo_2015,PEE::glucose_minimal,PEE::glucose_minimal@0.21,mean,Training mean,Baseline,0.0864835932357552,0.21,0.6017719433081289,0.3917719433081289,0.3917719433081289
+peebo_2015,PEE::glucose_minimal,PEE::glucose_minimal@0.22,mean,Training mean,Baseline,0.0860592549861847,0.22,0.6017719433081289,0.3817719433081289,0.3817719433081289
+peebo_2015,PEE::glucose_minimal,PEE::glucose_minimal@0.26,mean,Training mean,Baseline,0.0945324523564982,0.26,0.6017719433081289,0.3417719433081289,0.3417719433081289
+peebo_2015,PEE::glucose_minimal,PEE::glucose_minimal@0.31,mean,Training mean,Baseline,0.1049585306727635,0.31,0.6017719433081289,0.2917719433081289,0.2917719433081289
+peebo_2015,PEE::glucose_minimal,PEE::glucose_minimal@0.36,mean,Training mean,Baseline,0.1213654545688082,0.36,0.6017719433081289,0.2417719433081289,0.2417719433081289
+peebo_2015,PEE::glucose_minimal,PEE::glucose_minimal@0.41,mean,Training mean,Baseline,0.1341515703272509,0.41,0.6017719433081289,0.1917719433081289,0.1917719433081289
+peebo_2015,PEE::glucose_minimal,PEE::glucose_minimal@0.46,mean,Training mean,Baseline,0.1459679719540186,0.46,0.6017719433081289,0.14177194330812887,0.14177194330812887
+peebo_2015,PEE::glucose_minimal,PEE::glucose_minimal@0.51,mean,Training mean,Baseline,0.1580080488312035,0.51,0.6017719433081289,0.09177194330812888,0.09177194330812888
+peebo_2015,PEE::rich,PEE::rich@0.25,mean,Training mean,Baseline,0.0943567534419929,0.25,0.6017719433081289,0.3517719433081289,0.3517719433081289
+peebo_2015,PEE::rich,PEE::rich@0.35,mean,Training mean,Baseline,0.1113822380948135,0.35,0.6017719433081289,0.2517719433081289,0.2517719433081289
+peebo_2015,PEE::rich,PEE::rich@0.42,mean,Training mean,Baseline,0.1233580114877059,0.42,0.6017719433081289,0.1817719433081289,0.1817719433081289
+peebo_2015,PEE::rich,PEE::rich@0.45,mean,Training mean,Baseline,0.1325375687505046,0.45,0.6017719433081289,0.15177194330812888,0.15177194330812888
+peebo_2015,PEE::rich,PEE::rich@0.53,mean,Training mean,Baseline,0.1462570832704308,0.53,0.6017719433081289,0.07177194330812886,0.07177194330812886
+peebo_2015,PEE::rich,PEE::rich@0.55,mean,Training mean,Baseline,0.1532442207299774,0.55,0.6017719433081289,0.05177194330812884,0.05177194330812884
+peebo_2015,PEE::rich,PEE::rich@0.63,mean,Training mean,Baseline,0.1669952025851933,0.63,0.6017719433081289,-0.028228056691871117,0.028228056691871117
+peebo_2015,PEE::rich,PEE::rich@0.65,mean,Training mean,Baseline,0.1785393697624671,0.65,0.6017719433081289,-0.048228056691871135,0.048228056691871135
+peebo_2015,PEE::rich,PEE::rich@0.73,mean,Training mean,Baseline,0.1776004542728287,0.73,0.6017719433081289,-0.1282280566918711,0.1282280566918711
+peebo_2015,PEE::rich,PEE::rich@0.74,mean,Training mean,Baseline,0.1941437736836954,0.74,0.6017719433081289,-0.1382280566918711,0.1382280566918711
+peebo_2015,PEE::rich,PEE::rich@0.78,mean,Training mean,Baseline,0.2023053681359619,0.78,0.6017719433081289,-0.17822805669187114,0.17822805669187114
+peebo_2015,PEE::rich,PEE::rich@0.82,mean,Training mean,Baseline,0.2251634278544745,0.82,0.6017719433081289,-0.21822805669187106,0.21822805669187106
+valgepea_2013,VAL::glucose_minimal,VAL::glucose_minimal@0.11,mean,Training mean,Baseline,0.0884801435373175,0.11,0.6017719433081289,0.4917719433081289,0.4917719433081289
+valgepea_2013,VAL::glucose_minimal,VAL::glucose_minimal@0.21,mean,Training mean,Baseline,0.09661421074193,0.21,0.6017719433081289,0.3917719433081289,0.3917719433081289
+valgepea_2013,VAL::glucose_minimal,VAL::glucose_minimal@0.31,mean,Training mean,Baseline,0.1182690938666704,0.31,0.6017719433081289,0.2917719433081289,0.2917719433081289
+valgepea_2013,VAL::glucose_minimal,VAL::glucose_minimal@0.4,mean,Training mean,Baseline,0.1338724275281225,0.4,0.6017719433081289,0.20177194330812886,0.20177194330812886
+valgepea_2013,VAL::glucose_minimal,VAL::glucose_minimal@0.49,mean,Training mean,Baseline,0.1549789500973491,0.49,0.6017719433081289,0.1117719433081289,0.1117719433081289
+li_2014,LI_::MOPS complete without methionine,LI_::MOPS complete without methionine@1.569,growth_law,Growth law (pooled),Growth law,0.1925404549425575,1.5693898427772346,1.0169224844341191,-0.5524673583431154,0.5524673583431154
+li_2014,LI_::MOPS complete,LI_::MOPS complete@1.934,growth_law,Growth law (pooled),Growth law,0.2716104125355929,1.934364224818452,1.493051819183668,-0.44131240563478413,0.44131240563478413
+li_2014,LI_::MOPS minimal,LI_::MOPS minimal@0.739,growth_law,Growth law (pooled),Growth law,0.1230544023929304,0.738700370046123,0.5985037956938555,-0.1401965743522675,0.1401965743522675
+peebo_2015,PEE::glucose_minimal,PEE::glucose_minimal@0.21,growth_law,Growth law (pooled),Growth law,0.0864835932357552,0.21,0.3782882351281292,0.1682882351281292,0.1682882351281292
+peebo_2015,PEE::glucose_minimal,PEE::glucose_minimal@0.22,growth_law,Growth law (pooled),Growth law,0.0860592549861847,0.22,0.3757330309187547,0.1557330309187547,0.1557330309187547
+peebo_2015,PEE::glucose_minimal,PEE::glucose_minimal@0.26,growth_law,Growth law (pooled),Growth law,0.0945324523564982,0.26,0.4267554160311038,0.16675541603110378,0.16675541603110378
+peebo_2015,PEE::glucose_minimal,PEE::glucose_minimal@0.31,growth_law,Growth law (pooled),Growth law,0.1049585306727635,0.31,0.4895373104937276,0.17953731049372762,0.17953731049372762
+peebo_2015,PEE::glucose_minimal,PEE::glucose_minimal@0.36,growth_law,Growth law (pooled),Growth law,0.1213654545688082,0.36,0.5883335916314616,0.2283335916314616,0.2283335916314616
+peebo_2015,PEE::glucose_minimal,PEE::glucose_minimal@0.41,growth_law,Growth law (pooled),Growth law,0.1341515703272509,0.41,0.6653267376431431,0.2553267376431431,0.2553267376431431
+peebo_2015,PEE::glucose_minimal,PEE::glucose_minimal@0.46,growth_law,Growth law (pooled),Growth law,0.1459679719540186,0.46,0.7364806324592186,0.27648063245921856,0.27648063245921856
+peebo_2015,PEE::glucose_minimal,PEE::glucose_minimal@0.51,growth_law,Growth law (pooled),Growth law,0.1580080488312035,0.51,0.8089814149102822,0.2989814149102822,0.2989814149102822
+peebo_2015,PEE::rich,PEE::rich@0.25,growth_law,Growth law (pooled),Growth law,0.0943567534419929,0.25,0.4256974237186486,0.1756974237186486,0.1756974237186486
+peebo_2015,PEE::rich,PEE::rich@0.35,growth_law,Growth law (pooled),Growth law,0.1113822380948135,0.35,0.5282184434371427,0.17821844343714277,0.17821844343714277
+peebo_2015,PEE::rich,PEE::rich@0.42,growth_law,Growth law (pooled),Growth law,0.1233580114877059,0.42,0.600332014662473,0.180332014662473,0.180332014662473
+peebo_2015,PEE::rich,PEE::rich@0.45,growth_law,Growth law (pooled),Growth law,0.1325375687505046,0.45,0.6556078314945379,0.20560783149453793,0.20560783149453793
+peebo_2015,PEE::rich,PEE::rich@0.53,growth_law,Growth law (pooled),Growth law,0.1462570832704308,0.53,0.7382215512979563,0.20822155129795628,0.20822155129795628
+peebo_2015,PEE::rich,PEE::rich@0.55,growth_law,Growth law (pooled),Growth law,0.1532442207299774,0.55,0.7802954465128767,0.2302954465128767,0.2302954465128767
+peebo_2015,PEE::rich,PEE::rich@0.63,growth_law,Growth law (pooled),Growth law,0.1669952025851933,0.63,0.8630986506903096,0.23309865069030955,0.23309865069030955
+peebo_2015,PEE::rich,PEE::rich@0.65,growth_law,Growth law (pooled),Growth law,0.1785393697624671,0.65,0.9326132527676614,0.28261325276766136,0.28261325276766136
+peebo_2015,PEE::rich,PEE::rich@0.73,growth_law,Growth law (pooled),Growth law,0.1776004542728287,0.73,0.9269594593285846,0.1969594593285846,0.1969594593285846
+peebo_2015,PEE::rich,PEE::rich@0.74,growth_law,Growth law (pooled),Growth law,0.1941437736836954,0.74,1.0265770625931028,0.2865770625931028,0.2865770625931028
+peebo_2015,PEE::rich,PEE::rich@0.78,growth_law,Growth law (pooled),Growth law,0.2023053681359619,0.78,1.0757230929609698,0.29572309296096977,0.29572309296096977
+peebo_2015,PEE::rich,PEE::rich@0.82,growth_law,Growth law (pooled),Growth law,0.2251634278544745,0.82,1.2133656704801905,0.39336567048019055,0.39336567048019055
+valgepea_2013,VAL::glucose_minimal,VAL::glucose_minimal@0.11,growth_law,Growth law (pooled),Growth law,0.0884801435373175,0.11,0.3903107047969457,0.2803107047969457,0.2803107047969457
+valgepea_2013,VAL::glucose_minimal,VAL::glucose_minimal@0.21,growth_law,Growth law (pooled),Growth law,0.09661421074193,0.21,0.4392909765061259,0.22929097650612593,0.22929097650612593
+valgepea_2013,VAL::glucose_minimal,VAL::glucose_minimal@0.31,growth_law,Growth law (pooled),Growth law,0.1182690938666704,0.31,0.5696884803131854,0.2596884803131854,0.2596884803131854
+valgepea_2013,VAL::glucose_minimal,VAL::glucose_minimal@0.4,growth_law,Growth law (pooled),Growth law,0.1338724275281225,0.4,0.6636458454396441,0.2636458454396441,0.2636458454396441
+valgepea_2013,VAL::glucose_minimal,VAL::glucose_minimal@0.49,growth_law,Growth law (pooled),Growth law,0.1549789500973491,0.49,0.7907413296877268,0.3007413296877268,0.3007413296877268
+li_2014,LI_::MOPS complete without methionine,LI_::MOPS complete without methionine@1.569,growth_law_regime,Growth law (regime-aware),Growth law,0.1925404549425575,1.5693898427772346,1.2628326996832664,-0.3065571430939682,0.3065571430939682
+li_2014,LI_::MOPS complete,LI_::MOPS complete@1.934,growth_law_regime,Growth law (regime-aware),Growth law,0.2716104125355929,1.934364224818452,1.9737165147258415,0.03935228990738948,0.03935228990738948
+li_2014,LI_::MOPS minimal,LI_::MOPS minimal@0.739,growth_law_regime,Growth law (regime-aware),Growth law,0.1230544023929304,0.738700370046123,0.638113632765761,-0.10058673728036194,0.10058673728036194
+peebo_2015,PEE::glucose_minimal,PEE::glucose_minimal@0.21,growth_law_regime,Growth law (regime-aware),Growth law,0.0864835932357552,0.21,0.3093212933711525,0.0993212933711525,0.0993212933711525
+peebo_2015,PEE::glucose_minimal,PEE::glucose_minimal@0.22,growth_law_regime,Growth law (regime-aware),Growth law,0.0860592549861847,0.22,0.3055062515663276,0.0855062515663276,0.0855062515663276
+peebo_2015,PEE::glucose_minimal,PEE::glucose_minimal@0.26,growth_law_regime,Growth law (regime-aware),Growth law,0.0945324523564982,0.26,0.3816851070454114,0.12168510704541141,0.12168510704541141
+peebo_2015,PEE::glucose_minimal,PEE::glucose_minimal@0.31,growth_law_regime,Growth law (regime-aware),Growth law,0.1049585306727635,0.31,0.4754214710832768,0.16542147108327682,0.16542147108327682
+peebo_2015,PEE::glucose_minimal,PEE::glucose_minimal@0.36,growth_law_regime,Growth law (regime-aware),Growth law,0.1213654545688082,0.36,0.6229290328346542,0.2629290328346542,0.2629290328346542
+peebo_2015,PEE::glucose_minimal,PEE::glucose_minimal@0.41,growth_law_regime,Growth law (regime-aware),Growth law,0.1341515703272509,0.41,0.7378834735176769,0.32788347351767694,0.32788347351767694
+peebo_2015,PEE::glucose_minimal,PEE::glucose_minimal@0.46,growth_law_regime,Growth law (regime-aware),Growth law,0.1459679719540186,0.46,0.8441196335488519,0.38411963354885187,0.38411963354885187
+peebo_2015,PEE::glucose_minimal,PEE::glucose_minimal@0.51,growth_law_regime,Growth law (regime-aware),Growth law,0.1580080488312035,0.51,0.9523667610851012,0.4423667610851012,0.4423667610851012
+peebo_2015,PEE::rich,PEE::rich@0.25,growth_law_regime,Growth law (regime-aware),Growth law,0.0943567534419929,0.25,0.3801054740413674,0.1301054740413674,0.1301054740413674
+peebo_2015,PEE::rich,PEE::rich@0.35,growth_law_regime,Growth law (regime-aware),Growth law,0.1113822380948135,0.35,0.5331742482177675,0.1831742482177675,0.1831742482177675
+peebo_2015,PEE::rich,PEE::rich@0.42,growth_law_regime,Growth law (regime-aware),Growth law,0.1233580114877059,0.42,0.6408432509184163,0.22084325091841633,0.22084325091841633
+peebo_2015,PEE::rich,PEE::rich@0.45,growth_law_regime,Growth law (regime-aware),Growth law,0.1325375687505046,0.45,0.7233726829052998,0.27337268290529976,0.27337268290529976
+peebo_2015,PEE::rich,PEE::rich@0.53,growth_law_regime,Growth law (regime-aware),Growth law,0.1462570832704308,0.53,0.8467189084421167,0.3167189084421167,0.3167189084421167
+peebo_2015,PEE::rich,PEE::rich@0.55,growth_law_regime,Growth law (regime-aware),Growth law,0.1532442207299774,0.55,0.9095372415318372,0.3595372415318372,0.3595372415318372
+peebo_2015,PEE::rich,PEE::rich@0.63,growth_law_regime,Growth law (regime-aware),Growth law,0.1669952025851933,0.63,1.0331663762802052,0.40316637628020524,0.40316637628020524
+peebo_2015,PEE::rich,PEE::rich@0.65,growth_law_regime,Growth law (regime-aware),Growth law,0.1785393697624671,0.65,1.1369549940344723,0.4869549940344723,0.4869549940344723
+peebo_2015,PEE::rich,PEE::rich@0.73,growth_law_regime,Growth law (regime-aware),Growth law,0.1776004542728287,0.73,1.128513610662142,0.3985136106621421,0.3985136106621421
+peebo_2015,PEE::rich,PEE::rich@0.74,growth_law_regime,Growth law (regime-aware),Growth law,0.1941437736836954,0.74,1.2772474455377625,0.5372474455377625,0.5372474455377625
+peebo_2015,PEE::rich,PEE::rich@0.78,growth_law_regime,Growth law (regime-aware),Growth law,0.2023053681359619,0.78,1.3506248138540522,0.5706248138540522,0.5706248138540522
+peebo_2015,PEE::rich,PEE::rich@0.82,growth_law_regime,Growth law (regime-aware),Growth law,0.2251634278544745,0.82,1.5561317496336475,0.7361317496336476,0.7361317496336476
+valgepea_2013,VAL::glucose_minimal,VAL::glucose_minimal@0.11,growth_law_regime,Growth law (regime-aware),Growth law,0.0884801435373175,0.11,0.3272714142325305,0.2172714142325305,0.2172714142325305
+valgepea_2013,VAL::glucose_minimal,VAL::glucose_minimal@0.21,growth_law_regime,Growth law (regime-aware),Growth law,0.09661421074193,0.21,0.4004012969623131,0.1904012969623131,0.1904012969623131
+valgepea_2013,VAL::glucose_minimal,VAL::glucose_minimal@0.31,growth_law_regime,Growth law (regime-aware),Growth law,0.1182690938666704,0.31,0.5950909919947598,0.2850909919947598,0.2850909919947598
+valgepea_2013,VAL::glucose_minimal,VAL::glucose_minimal@0.4,growth_law_regime,Growth law (regime-aware),Growth law,0.1338724275281225,0.4,0.7353738212549632,0.3353738212549632,0.3353738212549632
+valgepea_2013,VAL::glucose_minimal,VAL::glucose_minimal@0.49,growth_law_regime,Growth law (regime-aware),Growth law,0.1549789500973491,0.49,0.9251334435317256,0.43513344353172556,0.43513344353172556
+li_2014,LI_::MOPS complete without methionine,LI_::MOPS complete without methionine@1.569,sector_ridge,Sector ridge,Regression,0.1925404549425575,1.5693898427772346,0.9783050612482872,-0.5910847815289474,0.5910847815289474
+li_2014,LI_::MOPS complete,LI_::MOPS complete@1.934,sector_ridge,Sector ridge,Regression,0.2716104125355929,1.934364224818452,1.0070404511519655,-0.9273237736664866,0.9273237736664866
+li_2014,LI_::MOPS minimal,LI_::MOPS minimal@0.739,sector_ridge,Sector ridge,Regression,0.1230544023929304,0.738700370046123,0.6243362671264954,-0.11436410291962762,0.11436410291962762
+peebo_2015,PEE::glucose_minimal,PEE::glucose_minimal@0.21,sector_ridge,Sector ridge,Regression,0.0864835932357552,0.21,0.3392434618068791,0.1292434618068791,0.1292434618068791
+peebo_2015,PEE::glucose_minimal,PEE::glucose_minimal@0.22,sector_ridge,Sector ridge,Regression,0.0860592549861847,0.22,0.3408173455770127,0.12081734557701271,0.12081734557701271
+peebo_2015,PEE::glucose_minimal,PEE::glucose_minimal@0.26,sector_ridge,Sector ridge,Regression,0.0945324523564982,0.26,0.3760127152190092,0.11601271521900919,0.11601271521900919
+peebo_2015,PEE::glucose_minimal,PEE::glucose_minimal@0.31,sector_ridge,Sector ridge,Regression,0.1049585306727635,0.31,0.4552385865357675,0.1452385865357675,0.1452385865357675
+peebo_2015,PEE::glucose_minimal,PEE::glucose_minimal@0.36,sector_ridge,Sector ridge,Regression,0.1213654545688082,0.36,0.536110876269482,0.17611087626948196,0.17611087626948196
+peebo_2015,PEE::glucose_minimal,PEE::glucose_minimal@0.41,sector_ridge,Sector ridge,Regression,0.1341515703272509,0.41,0.6409658378797625,0.2309658378797625,0.2309658378797625
+peebo_2015,PEE::glucose_minimal,PEE::glucose_minimal@0.46,sector_ridge,Sector ridge,Regression,0.1459679719540186,0.46,0.721470743049588,0.261470743049588,0.261470743049588
+peebo_2015,PEE::glucose_minimal,PEE::glucose_minimal@0.51,sector_ridge,Sector ridge,Regression,0.1580080488312035,0.51,0.7986143140106214,0.28861431401062143,0.28861431401062143
+peebo_2015,PEE::rich,PEE::rich@0.25,sector_ridge,Sector ridge,Regression,0.0943567534419929,0.25,0.3436427361225737,0.09364273612257368,0.09364273612257368
+peebo_2015,PEE::rich,PEE::rich@0.35,sector_ridge,Sector ridge,Regression,0.1113822380948135,0.35,0.4611424267347358,0.11114242673473584,0.11114242673473584
+peebo_2015,PEE::rich,PEE::rich@0.42,sector_ridge,Sector ridge,Regression,0.1233580114877059,0.42,0.5419207233341945,0.12192072333419451,0.12192072333419451
+peebo_2015,PEE::rich,PEE::rich@0.45,sector_ridge,Sector ridge,Regression,0.1325375687505046,0.45,0.5738242405251438,0.12382424052514379,0.12382424052514379
+peebo_2015,PEE::rich,PEE::rich@0.53,sector_ridge,Sector ridge,Regression,0.1462570832704308,0.53,0.6896946215673347,0.15969462156733472,0.15969462156733472
+peebo_2015,PEE::rich,PEE::rich@0.55,sector_ridge,Sector ridge,Regression,0.1532442207299774,0.55,0.7134708697086173,0.16347086970861724,0.16347086970861724
+peebo_2015,PEE::rich,PEE::rich@0.63,sector_ridge,Sector ridge,Regression,0.1669952025851933,0.63,0.8243678045714159,0.1943678045714159,0.1943678045714159
+peebo_2015,PEE::rich,PEE::rich@0.65,sector_ridge,Sector ridge,Regression,0.1785393697624671,0.65,0.8560342179350711,0.20603421793507104,0.20603421793507104
+peebo_2015,PEE::rich,PEE::rich@0.73,sector_ridge,Sector ridge,Regression,0.1776004542728287,0.73,0.8637693837107645,0.13376938371076452,0.13376938371076452
+peebo_2015,PEE::rich,PEE::rich@0.74,sector_ridge,Sector ridge,Regression,0.1941437736836954,0.74,0.92732228475192,0.18732228475192003,0.18732228475192003
+peebo_2015,PEE::rich,PEE::rich@0.78,sector_ridge,Sector ridge,Regression,0.2023053681359619,0.78,0.9791846152695796,0.19918461526957953,0.19918461526957953
+peebo_2015,PEE::rich,PEE::rich@0.82,sector_ridge,Sector ridge,Regression,0.2251634278544745,0.82,1.0682540494076016,0.24825404940760165,0.24825404940760165
+valgepea_2013,VAL::glucose_minimal,VAL::glucose_minimal@0.11,sector_ridge,Sector ridge,Regression,0.0884801435373175,0.11,0.3192494035553132,0.20924940355531324,0.20924940355531324
+valgepea_2013,VAL::glucose_minimal,VAL::glucose_minimal@0.21,sector_ridge,Sector ridge,Regression,0.09661421074193,0.21,0.3340545381933573,0.1240545381933573,0.1240545381933573
+valgepea_2013,VAL::glucose_minimal,VAL::glucose_minimal@0.31,sector_ridge,Sector ridge,Regression,0.1182690938666704,0.31,0.4810997384062672,0.1710997384062672,0.1710997384062672
+valgepea_2013,VAL::glucose_minimal,VAL::glucose_minimal@0.4,sector_ridge,Sector ridge,Regression,0.1338724275281225,0.4,0.637307016905033,0.23730701690503297,0.23730701690503297
+valgepea_2013,VAL::glucose_minimal,VAL::glucose_minimal@0.49,sector_ridge,Sector ridge,Regression,0.1549789500973491,0.49,0.7366779135732281,0.2466779135732281,0.2466779135732281
+li_2014,LI_::MOPS complete without methionine,LI_::MOPS complete without methionine@1.569,proteome_ridge,Proteome ridge,Regression,0.1925404549425575,1.5693898427772346,1.5262587880803196,-0.04313105469691503,0.04313105469691503
+li_2014,LI_::MOPS complete,LI_::MOPS complete@1.934,proteome_ridge,Proteome ridge,Regression,0.2716104125355929,1.934364224818452,2.0582948871651165,0.1239306623466645,0.1239306623466645
+li_2014,LI_::MOPS minimal,LI_::MOPS minimal@0.739,proteome_ridge,Proteome ridge,Regression,0.1230544023929304,0.738700370046123,0.7241487482278592,-0.014551621818263749,0.014551621818263749
+peebo_2015,PEE::glucose_minimal,PEE::glucose_minimal@0.21,proteome_ridge,Proteome ridge,Regression,0.0864835932357552,0.21,0.5806124588806978,0.3706124588806978,0.3706124588806978
+peebo_2015,PEE::glucose_minimal,PEE::glucose_minimal@0.22,proteome_ridge,Proteome ridge,Regression,0.0860592549861847,0.22,0.5320796195455649,0.31207961954556496,0.31207961954556496
+peebo_2015,PEE::glucose_minimal,PEE::glucose_minimal@0.26,proteome_ridge,Proteome ridge,Regression,0.0945324523564982,0.26,0.6288900507611753,0.3688900507611753,0.3688900507611753
+peebo_2015,PEE::glucose_minimal,PEE::glucose_minimal@0.31,proteome_ridge,Proteome ridge,Regression,0.1049585306727635,0.31,0.6944588690672205,0.38445886906722054,0.38445886906722054
+peebo_2015,PEE::glucose_minimal,PEE::glucose_minimal@0.36,proteome_ridge,Proteome ridge,Regression,0.1213654545688082,0.36,0.6933854676734685,0.33338546767346855,0.33338546767346855
+peebo_2015,PEE::glucose_minimal,PEE::glucose_minimal@0.41,proteome_ridge,Proteome ridge,Regression,0.1341515703272509,0.41,0.805722581417365,0.395722581417365,0.395722581417365
+peebo_2015,PEE::glucose_minimal,PEE::glucose_minimal@0.46,proteome_ridge,Proteome ridge,Regression,0.1459679719540186,0.46,0.8424537491111984,0.3824537491111984,0.3824537491111984
+peebo_2015,PEE::glucose_minimal,PEE::glucose_minimal@0.51,proteome_ridge,Proteome ridge,Regression,0.1580080488312035,0.51,0.8590214184549143,0.3490214184549143,0.3490214184549143
+peebo_2015,PEE::rich,PEE::rich@0.25,proteome_ridge,Proteome ridge,Regression,0.0943567534419929,0.25,0.9315211283856027,0.6815211283856027,0.6815211283856027
+peebo_2015,PEE::rich,PEE::rich@0.35,proteome_ridge,Proteome ridge,Regression,0.1113822380948135,0.35,1.43674706962739,1.08674706962739,1.08674706962739
+peebo_2015,PEE::rich,PEE::rich@0.42,proteome_ridge,Proteome ridge,Regression,0.1233580114877059,0.42,0.9030841779068124,0.4830841779068124,0.4830841779068124
+peebo_2015,PEE::rich,PEE::rich@0.45,proteome_ridge,Proteome ridge,Regression,0.1325375687505046,0.45,1.251994560012181,0.801994560012181,0.801994560012181
+peebo_2015,PEE::rich,PEE::rich@0.53,proteome_ridge,Proteome ridge,Regression,0.1462570832704308,0.53,1.1227689403586574,0.5927689403586573,0.5927689403586573
+peebo_2015,PEE::rich,PEE::rich@0.55,proteome_ridge,Proteome ridge,Regression,0.1532442207299774,0.55,1.6655739527930349,1.1155739527930348,1.1155739527930348
+peebo_2015,PEE::rich,PEE::rich@0.63,proteome_ridge,Proteome ridge,Regression,0.1669952025851933,0.63,1.2426607356066417,0.6126607356066417,0.6126607356066417
+peebo_2015,PEE::rich,PEE::rich@0.65,proteome_ridge,Proteome ridge,Regression,0.1785393697624671,0.65,1.512910765846102,0.862910765846102,0.862910765846102
+peebo_2015,PEE::rich,PEE::rich@0.73,proteome_ridge,Proteome ridge,Regression,0.1776004542728287,0.73,1.3304536358666843,0.6004536358666843,0.6004536358666843
+peebo_2015,PEE::rich,PEE::rich@0.74,proteome_ridge,Proteome ridge,Regression,0.1941437736836954,0.74,1.8851674824258016,1.1451674824258016,1.1451674824258016
+peebo_2015,PEE::rich,PEE::rich@0.78,proteome_ridge,Proteome ridge,Regression,0.2023053681359619,0.78,1.4555122950990471,0.6755122950990471,0.6755122950990471
+peebo_2015,PEE::rich,PEE::rich@0.82,proteome_ridge,Proteome ridge,Regression,0.2251634278544745,0.82,2.140211303585061,1.3202113035850611,1.3202113035850611
+valgepea_2013,VAL::glucose_minimal,VAL::glucose_minimal@0.11,proteome_ridge,Proteome ridge,Regression,0.0884801435373175,0.11,0.0039510683614835,-0.1060489316385165,0.1060489316385165
+valgepea_2013,VAL::glucose_minimal,VAL::glucose_minimal@0.21,proteome_ridge,Proteome ridge,Regression,0.09661421074193,0.21,0.0911997276064018,-0.1188002723935982,0.1188002723935982
+valgepea_2013,VAL::glucose_minimal,VAL::glucose_minimal@0.31,proteome_ridge,Proteome ridge,Regression,0.1182690938666704,0.31,0.1058421828803426,-0.20415781711965741,0.20415781711965741
+valgepea_2013,VAL::glucose_minimal,VAL::glucose_minimal@0.4,proteome_ridge,Proteome ridge,Regression,0.1338724275281225,0.4,0.3322177885322886,-0.0677822114677114,0.0677822114677114
+valgepea_2013,VAL::glucose_minimal,VAL::glucose_minimal@0.49,proteome_ridge,Proteome ridge,Regression,0.1549789500973491,0.49,0.3722886788887884,-0.11771132111121158,0.11771132111121158
+li_2014,LI_::MOPS complete without methionine,LI_::MOPS complete without methionine@1.569,proteome_ridge_trainonly,Proteome ridge (train-only genes),Regression,0.1925404549425575,1.5693898427772346,1.702208995723589,0.1328191529463545,0.1328191529463545
+li_2014,LI_::MOPS complete,LI_::MOPS complete@1.934,proteome_ridge_trainonly,Proteome ridge (train-only genes),Regression,0.2716104125355929,1.934364224818452,1.92193212866271,-0.012432096155742034,0.012432096155742034
+li_2014,LI_::MOPS minimal,LI_::MOPS minimal@0.739,proteome_ridge_trainonly,Proteome ridge (train-only genes),Regression,0.1230544023929304,0.738700370046123,0.7121296959118681,-0.026570674134254846,0.026570674134254846
+peebo_2015,PEE::glucose_minimal,PEE::glucose_minimal@0.21,proteome_ridge_trainonly,Proteome ridge (train-only genes),Regression,0.0864835932357552,0.21,0.7116568642956222,0.5016568642956223,0.5016568642956223
+peebo_2015,PEE::glucose_minimal,PEE::glucose_minimal@0.22,proteome_ridge_trainonly,Proteome ridge (train-only genes),Regression,0.0860592549861847,0.22,0.677132431834634,0.45713243183463403,0.45713243183463403
+peebo_2015,PEE::glucose_minimal,PEE::glucose_minimal@0.26,proteome_ridge_trainonly,Proteome ridge (train-only genes),Regression,0.0945324523564982,0.26,0.6999744318515341,0.43997443185153406,0.43997443185153406
+peebo_2015,PEE::glucose_minimal,PEE::glucose_minimal@0.31,proteome_ridge_trainonly,Proteome ridge (train-only genes),Regression,0.1049585306727635,0.31,0.8047115141046334,0.4947115141046334,0.4947115141046334
+peebo_2015,PEE::glucose_minimal,PEE::glucose_minimal@0.36,proteome_ridge_trainonly,Proteome ridge (train-only genes),Regression,0.1213654545688082,0.36,0.7550695364662774,0.3950695364662774,0.3950695364662774
+peebo_2015,PEE::glucose_minimal,PEE::glucose_minimal@0.41,proteome_ridge_trainonly,Proteome ridge (train-only genes),Regression,0.1341515703272509,0.41,0.8512893708665876,0.44128937086658765,0.44128937086658765
+peebo_2015,PEE::glucose_minimal,PEE::glucose_minimal@0.46,proteome_ridge_trainonly,Proteome ridge (train-only genes),Regression,0.1459679719540186,0.46,0.820815083834731,0.360815083834731,0.360815083834731
+peebo_2015,PEE::glucose_minimal,PEE::glucose_minimal@0.51,proteome_ridge_trainonly,Proteome ridge (train-only genes),Regression,0.1580080488312035,0.51,0.8826535631057311,0.37265356310573106,0.37265356310573106
+peebo_2015,PEE::rich,PEE::rich@0.25,proteome_ridge_trainonly,Proteome ridge (train-only genes),Regression,0.0943567534419929,0.25,0.7768373352520124,0.5268373352520124,0.5268373352520124
+peebo_2015,PEE::rich,PEE::rich@0.35,proteome_ridge_trainonly,Proteome ridge (train-only genes),Regression,0.1113822380948135,0.35,0.995149909186739,0.645149909186739,0.645149909186739
+peebo_2015,PEE::rich,PEE::rich@0.42,proteome_ridge_trainonly,Proteome ridge (train-only genes),Regression,0.1233580114877059,0.42,0.7762075447548544,0.35620754475485444,0.35620754475485444
+peebo_2015,PEE::rich,PEE::rich@0.45,proteome_ridge_trainonly,Proteome ridge (train-only genes),Regression,0.1325375687505046,0.45,0.8964462310155802,0.4464462310155802,0.4464462310155802
+peebo_2015,PEE::rich,PEE::rich@0.53,proteome_ridge_trainonly,Proteome ridge (train-only genes),Regression,0.1462570832704308,0.53,1.0506021010649398,0.5206021010649398,0.5206021010649398
+peebo_2015,PEE::rich,PEE::rich@0.55,proteome_ridge_trainonly,Proteome ridge (train-only genes),Regression,0.1532442207299774,0.55,0.995285340301562,0.44528534030156197,0.44528534030156197
+peebo_2015,PEE::rich,PEE::rich@0.63,proteome_ridge_trainonly,Proteome ridge (train-only genes),Regression,0.1669952025851933,0.63,1.0690429369188268,0.4390429369188268,0.4390429369188268
+peebo_2015,PEE::rich,PEE::rich@0.65,proteome_ridge_trainonly,Proteome ridge (train-only genes),Regression,0.1785393697624671,0.65,0.9889124790093916,0.3389124790093916,0.3389124790093916
+peebo_2015,PEE::rich,PEE::rich@0.73,proteome_ridge_trainonly,Proteome ridge (train-only genes),Regression,0.1776004542728287,0.73,1.1886862364048187,0.45868623640481876,0.45868623640481876
+peebo_2015,PEE::rich,PEE::rich@0.74,proteome_ridge_trainonly,Proteome ridge (train-only genes),Regression,0.1941437736836954,0.74,1.2253725752528375,0.4853725752528375,0.4853725752528375
+peebo_2015,PEE::rich,PEE::rich@0.78,proteome_ridge_trainonly,Proteome ridge (train-only genes),Regression,0.2023053681359619,0.78,1.3144708237295166,0.5344708237295166,0.5344708237295166
+peebo_2015,PEE::rich,PEE::rich@0.82,proteome_ridge_trainonly,Proteome ridge (train-only genes),Regression,0.2251634278544745,0.82,1.12761982580699,0.3076198258069901,0.3076198258069901
+valgepea_2013,VAL::glucose_minimal,VAL::glucose_minimal@0.11,proteome_ridge_trainonly,Proteome ridge (train-only genes),Regression,0.0884801435373175,0.11,0.0459377450471302,-0.0640622549528698,0.0640622549528698
+valgepea_2013,VAL::glucose_minimal,VAL::glucose_minimal@0.21,proteome_ridge_trainonly,Proteome ridge (train-only genes),Regression,0.09661421074193,0.21,0.0764741830048273,-0.13352581699517269,0.13352581699517269
+valgepea_2013,VAL::glucose_minimal,VAL::glucose_minimal@0.31,proteome_ridge_trainonly,Proteome ridge (train-only genes),Regression,0.1182690938666704,0.31,0.0982756959104447,-0.21172430408955528,0.21172430408955528
+valgepea_2013,VAL::glucose_minimal,VAL::glucose_minimal@0.4,proteome_ridge_trainonly,Proteome ridge (train-only genes),Regression,0.1338724275281225,0.4,0.3336669216669715,-0.06633307833302854,0.06633307833302854
+valgepea_2013,VAL::glucose_minimal,VAL::glucose_minimal@0.49,proteome_ridge_trainonly,Proteome ridge (train-only genes),Regression,0.1549789500973491,0.49,0.2974772542559704,-0.1925227457440296,0.1925227457440296

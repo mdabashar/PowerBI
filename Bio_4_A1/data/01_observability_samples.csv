@@ -1,0 +1,626 @@
+sample_id,cohort,lab,strain,condition,condition_family,growth_phase,growth_rate,growth_rate_sd,has_growth_label,has_rna,has_protein,protein_type,has_flux,evolved,independent_unit,modalities
+SCH::Glucose,schmidt2016,Heinemann/Schmidt (Basel/Groningen),BW25113,Glucose,glycolytic,exponential,0.58,0.01,True,False,True,absolute,False,,SCH::Glucose,Protein
+SCH::LB,schmidt2016,Heinemann/Schmidt (Basel/Groningen),BW25113,LB,rich,exponential,1.9,0.03,True,False,True,absolute,False,,SCH::LB,Protein
+SCH::Glycerol + AA,schmidt2016,Heinemann/Schmidt (Basel/Groningen),BW25113,Glycerol + AA,rich,exponential,1.27,0.01,True,False,True,absolute,False,,SCH::Glycerol + AA,Protein
+SCH::Acetate,schmidt2016,Heinemann/Schmidt (Basel/Groningen),BW25113,Acetate,gluconeogenic,exponential,0.3,0.04,True,False,True,absolute,False,,SCH::Acetate,Protein
+SCH::Fumarate,schmidt2016,Heinemann/Schmidt (Basel/Groningen),BW25113,Fumarate,gluconeogenic,exponential,0.42,0.02,True,False,True,absolute,False,,SCH::Fumarate,Protein
+SCH::Glucosamine,schmidt2016,Heinemann/Schmidt (Basel/Groningen),BW25113,Glucosamine,glycolytic,exponential,0.46,0.02,True,False,True,absolute,False,,SCH::Glucosamine,Protein
+SCH::Glycerol,schmidt2016,Heinemann/Schmidt (Basel/Groningen),BW25113,Glycerol,glycolytic,exponential,0.47,0.01,True,False,True,absolute,False,,SCH::Glycerol,Protein
+SCH::Pyruvate,schmidt2016,Heinemann/Schmidt (Basel/Groningen),BW25113,Pyruvate,gluconeogenic,exponential,0.4,0.01,True,False,True,absolute,False,,SCH::Pyruvate,Protein
+SCH::Chemostat µ=0.5,schmidt2016,Heinemann/Schmidt (Basel/Groningen),BW25113,Chemostat µ=0.5,chemostat,chemostat,0.5,0.0,True,False,True,absolute,False,,SCH::Chemostat µ=0.5,Protein
+SCH::Chemostat µ=0.35,schmidt2016,Heinemann/Schmidt (Basel/Groningen),BW25113,Chemostat µ=0.35,chemostat,chemostat,0.35,0.0,True,False,True,absolute,False,,SCH::Chemostat µ=0.35,Protein
+SCH::Chemostat µ=0.20,schmidt2016,Heinemann/Schmidt (Basel/Groningen),BW25113,Chemostat µ=0.20,chemostat,chemostat,0.2,0.0,True,False,True,absolute,False,,SCH::Chemostat µ=0.20,Protein
+SCH::Chemostat µ=0.12,schmidt2016,Heinemann/Schmidt (Basel/Groningen),BW25113,Chemostat µ=0.12,chemostat,chemostat,0.12,0.0,True,False,True,absolute,False,,SCH::Chemostat µ=0.12,Protein
+SCH::Stationary phase 1 day,schmidt2016,Heinemann/Schmidt (Basel/Groningen),BW25113,Stationary phase 1 day,stationary,stationary,-0.01,0.003,True,False,True,absolute,False,,SCH::Stationary phase 1 day,Protein
+SCH::Stationary phase 3 days,schmidt2016,Heinemann/Schmidt (Basel/Groningen),BW25113,Stationary phase 3 days,stationary,stationary,-0.01,0.003,True,False,True,absolute,False,,SCH::Stationary phase 3 days,Protein
+SCH::Osmotic-stress glucose,schmidt2016,Heinemann/Schmidt (Basel/Groningen),BW25113,Osmotic-stress glucose,stress,exponential,0.55,0.01,True,False,True,absolute,False,,SCH::Osmotic-stress glucose,Protein
+SCH::42°C glucose,schmidt2016,Heinemann/Schmidt (Basel/Groningen),BW25113,42°C glucose,stress,exponential,0.66,0.02,True,False,True,absolute,False,,SCH::42°C glucose,Protein
+SCH::pH6 glucose,schmidt2016,Heinemann/Schmidt (Basel/Groningen),BW25113,pH6 glucose,stress,exponential,0.63,0.005,True,False,True,absolute,False,,SCH::pH6 glucose,Protein
+SCH::Xylose,schmidt2016,Heinemann/Schmidt (Basel/Groningen),BW25113,Xylose,glycolytic,exponential,0.55,0.01,True,False,True,absolute,False,,SCH::Xylose,Protein
+SCH::Mannose,schmidt2016,Heinemann/Schmidt (Basel/Groningen),BW25113,Mannose,glycolytic,exponential,0.47,0.01,True,False,True,absolute,False,,SCH::Mannose,Protein
+SCH::Galactose,schmidt2016,Heinemann/Schmidt (Basel/Groningen),BW25113,Galactose,glycolytic,exponential,0.26,0.003,True,False,True,absolute,False,,SCH::Galactose,Protein
+SCH::Succinate,schmidt2016,Heinemann/Schmidt (Basel/Groningen),BW25113,Succinate,gluconeogenic,exponential,0.44,0.003,True,False,True,absolute,False,,SCH::Succinate,Protein
+SCH::Fructose,schmidt2016,Heinemann/Schmidt (Basel/Groningen),BW25113,Fructose,glycolytic,exponential,0.65,0.004,True,False,True,absolute,False,,SCH::Fructose,Protein
+MOR::A1-1,mori2021,Hwa (UCSD) / Aebersold (ETH),EQ353,EQ353|MOPS (Neidhardt)|nan,calibration,exponential,0.69,,True,False,True,absolute,False,,MOR::EQ353|MOPS (Neidhardt)|nan,Protein
+MOR::A1-2,mori2021,Hwa (UCSD) / Aebersold (ETH),EQ353,EQ353|MOPS (Neidhardt)|nan,calibration,exponential,0.69,,True,False,True,absolute,False,,MOR::EQ353|MOPS (Neidhardt)|nan,Protein
+MOR::A1-3,mori2021,Hwa (UCSD) / Aebersold (ETH),EQ353,EQ353|MOPS (Neidhardt)|nan,calibration,exponential,0.69,,True,False,True,absolute,False,,MOR::EQ353|MOPS (Neidhardt)|nan,Protein
+MOR::C1,mori2021,Hwa (UCSD) / Aebersold (ETH),EQ353,EQ353|MOPS (Neidhardt)|nan,calibration,exponential,0.73,,True,False,True,absolute,False,,MOR::EQ353|MOPS (Neidhardt)|nan,Protein
+MOR::F1-1,mori2021,Hwa (UCSD) / Aebersold (ETH),EQ353,EQ353|MOPS (Neidhardt)|nan,calibration,exponential,0.71,,True,False,True,absolute,False,,MOR::EQ353|MOPS (Neidhardt)|nan,Protein
+MOR::F1-2,mori2021,Hwa (UCSD) / Aebersold (ETH),EQ353,EQ353|MOPS (Neidhardt)|nan,calibration,exponential,0.71,,True,False,True,absolute,False,,MOR::EQ353|MOPS (Neidhardt)|nan,Protein
+MOR::F1-3,mori2021,Hwa (UCSD) / Aebersold (ETH),EQ353,EQ353|MOPS (Neidhardt)|nan,calibration,exponential,0.71,,True,False,True,absolute,False,,MOR::EQ353|MOPS (Neidhardt)|nan,Protein
+MOR::C2,mori2021,Hwa (UCSD) / Aebersold (ETH),NCM3722,NCM3722|M9|nan,C-limitation,exponential,0.91,,True,False,True,absolute,False,,MOR::NCM3722|M9|nan,Protein
+MOR::C3,mori2021,Hwa (UCSD) / Aebersold (ETH),NQ1243,NQ1243|M9|400 µM 3MBA,C-limitation,exponential,0.77,,True,False,True,absolute,False,,MOR::NQ1243|M9|400 µM 3MBA,Protein
+MOR::C4,mori2021,Hwa (UCSD) / Aebersold (ETH),NQ1243,NQ1243|M9|100 µM 3MBA,C-limitation,exponential,0.69,,True,False,True,absolute,False,,MOR::NQ1243|M9|100 µM 3MBA,Protein
+MOR::C5,mori2021,Hwa (UCSD) / Aebersold (ETH),NQ1243,NQ1243|M9|nan,C-limitation,exponential,0.56,,True,False,True,absolute,False,,MOR::NQ1243|M9|nan,Protein
+MOR::C6,mori2021,Hwa (UCSD) / Aebersold (ETH),NQ1390,NQ1390|M9|400 µM 3MBA,C-limitation,exponential,0.48,,True,False,True,absolute,False,,MOR::NQ1390|M9|400 µM 3MBA,Protein
+MOR::C7,mori2021,Hwa (UCSD) / Aebersold (ETH),NQ1390,NQ1390|M9|40 µM 3MBA,C-limitation,exponential,0.35,,True,False,True,absolute,False,,MOR::NQ1390|M9|40 µM 3MBA,Protein
+MOR::C8,mori2021,Hwa (UCSD) / Aebersold (ETH),NQ1243,NQ1243|M9|100 µM 3MBA,C-limitation,exponential,0.72,,True,False,True,absolute,False,,MOR::NQ1243|M9|100 µM 3MBA,Protein
+MOR::D6,mori2021,Hwa (UCSD) / Aebersold (ETH),NQ1243,NQ1243|M9|nan,C-limitation,exponential,0.56,,True,False,True,absolute,False,,MOR::NQ1243|M9|nan,Protein
+MOR::D7,mori2021,Hwa (UCSD) / Aebersold (ETH),NQ1390,NQ1390|M9|40 µM 3MBA,C-limitation,exponential,0.33,,True,False,True,absolute,False,,MOR::NQ1390|M9|40 µM 3MBA,Protein
+MOR::D8,mori2021,Hwa (UCSD) / Aebersold (ETH),NQ1390,NQ1390|M9|400 µg 3MBA,C-limitation,exponential,0.49,,True,False,True,absolute,False,,MOR::NQ1390|M9|400 µg 3MBA,Protein
+MOR::F4,mori2021,Hwa (UCSD) / Aebersold (ETH),NQ1243,NQ1243|M9|400 µM 3MBA,C-limitation,exponential,0.81,,True,False,True,absolute,False,,MOR::NQ1243|M9|400 µM 3MBA,Protein
+MOR::F5,mori2021,Hwa (UCSD) / Aebersold (ETH),NQ1243,NQ1243|M9|100 µM 3MBA,C-limitation,exponential,0.71,,True,False,True,absolute,False,,MOR::NQ1243|M9|100 µM 3MBA,Protein
+MOR::F6,mori2021,Hwa (UCSD) / Aebersold (ETH),NQ1243,NQ1243|M9|nan,C-limitation,exponential,0.55,,True,False,True,absolute,False,,MOR::NQ1243|M9|nan,Protein
+MOR::F7,mori2021,Hwa (UCSD) / Aebersold (ETH),NQ1390,NQ1390|M9|400 µM 3MBA,C-limitation,exponential,0.5,,True,False,True,absolute,False,,MOR::NQ1390|M9|400 µM 3MBA,Protein
+MOR::F8,mori2021,Hwa (UCSD) / Aebersold (ETH),NQ1390,NQ1390|M9|40 µM 3MBA,C-limitation,exponential,0.34,,True,False,True,absolute,False,,MOR::NQ1390|M9|40 µM 3MBA,Protein
+MOR::D1,mori2021,Hwa (UCSD) / Aebersold (ETH),NQ393,NQ393|M9|20 µM IPTG,A-limitation,exponential,0.22,,True,False,True,absolute,False,,MOR::NQ393|M9|20 µM IPTG,Protein
+MOR::D2,mori2021,Hwa (UCSD) / Aebersold (ETH),NQ393,NQ393|M9|30 µM IPTG,A-limitation,exponential,0.36,,True,False,True,absolute,False,,MOR::NQ393|M9|30 µM IPTG,Protein
+MOR::D3,mori2021,Hwa (UCSD) / Aebersold (ETH),NQ393,NQ393|M9|40 µM IPTG,A-limitation,exponential,0.54,,True,False,True,absolute,False,,MOR::NQ393|M9|40 µM IPTG,Protein
+MOR::D4,mori2021,Hwa (UCSD) / Aebersold (ETH),NQ393,NQ393|M9|50 µM IPTG,A-limitation,exponential,0.67,,True,False,True,absolute,False,,MOR::NQ393|M9|50 µM IPTG,Protein
+MOR::D5,mori2021,Hwa (UCSD) / Aebersold (ETH),NQ393,NQ393|M9|100 µM IPTG,A-limitation,exponential,0.91,,True,False,True,absolute,False,,MOR::NQ393|M9|100 µM IPTG,Protein
+MOR::F2,mori2021,Hwa (UCSD) / Aebersold (ETH),NQ393,NQ393|M9|100 µM IPTG,A-limitation,exponential,0.89,,True,False,True,absolute,False,,MOR::NQ393|M9|100 µM IPTG,Protein
+MOR::F3,mori2021,Hwa (UCSD) / Aebersold (ETH),NQ393,NQ393|M9|100 µM IPTG,A-limitation,exponential,0.84,,True,False,True,absolute,False,,MOR::NQ393|M9|100 µM IPTG,Protein
+MOR::A2,mori2021,Hwa (UCSD) / Aebersold (ETH),NCM3722,NCM3722|MOPS (Record's)|nan,R-limitation reference,exponential,0.98,,True,False,True,absolute,False,,MOR::NCM3722|MOPS (Record's)|nan,Protein
+MOR::H1,mori2021,Hwa (UCSD) / Aebersold (ETH),NCM3722,NCM3722|MOPS (Record's)|nan,R-limitation reference,exponential,0.98,,True,False,True,absolute,False,,MOR::NCM3722|MOPS (Record's)|nan,Protein
+MOR::H5,mori2021,Hwa (UCSD) / Aebersold (ETH),NCM3722,NCM3722|MOPS (Record's)|nan,R-limitation reference,exponential,0.97,,True,False,True,absolute,False,,MOR::NCM3722|MOPS (Record's)|nan,Protein
+MOR::E1,mori2021,Hwa (UCSD) / Aebersold (ETH),NCM3722,NCM3722|MOPS (Record's)|2 µg chloramphenicol,R-limitation (Cm),exponential,0.79,,True,False,True,absolute,False,,MOR::NCM3722|MOPS (Record's)|2 µg chloramphenicol,Protein
+MOR::E2,mori2021,Hwa (UCSD) / Aebersold (ETH),NCM3722,NCM3722|MOPS (Record's)|4 µg chloramphenicol,R-limitation (Cm),exponential,0.61,,True,False,True,absolute,False,,MOR::NCM3722|MOPS (Record's)|4 µg chloramphenicol,Protein
+MOR::E3,mori2021,Hwa (UCSD) / Aebersold (ETH),NCM3722,NCM3722|MOPS (Record's)|6 µg chloramphenicol,R-limitation (Cm),exponential,0.49,,True,False,True,absolute,False,,MOR::NCM3722|MOPS (Record's)|6 µg chloramphenicol,Protein
+MOR::E4,mori2021,Hwa (UCSD) / Aebersold (ETH),NCM3722,NCM3722|MOPS (Record's)|8 µg chloramphenicol,R-limitation (Cm),exponential,0.36,,True,False,True,absolute,False,,MOR::NCM3722|MOPS (Record's)|8 µg chloramphenicol,Protein
+MOR::Lib-01,mori2021,Hwa (UCSD) / Aebersold (ETH),NCM3722,Hi Temp|High temperature (42 °C),stress,exponential,0.8848687411403557,,True,False,True,absolute,False,,MOR::Lib-01,Protein
+MOR::Lib-02,mori2021,Hwa (UCSD) / Aebersold (ETH),NCM3722,Hi Osm 1|High osmolarity,stress,exponential,0.2446401813740983,,True,False,True,absolute,False,,MOR::Lib-02,Protein
+MOR::Lib-03,mori2021,Hwa (UCSD) / Aebersold (ETH),NCM3722,Hi Osm 2|High osmolarity,stress,exponential,0.3780802803054247,,True,False,True,absolute,False,,MOR::Lib-03,Protein
+MOR::Lib-04,mori2021,Hwa (UCSD) / Aebersold (ETH),NCM3722,Hi Osm 3|High osmolarity,stress,exponential,0.3780802803054247,,True,False,True,absolute,False,,MOR::Lib-04,Protein
+MOR::Lib-05,mori2021,Hwa (UCSD) / Aebersold (ETH),NCM3722,Anaerobic|Anaerobic,stress,exponential,0.6817841120261757,,True,False,True,absolute,False,,MOR::Lib-05,Protein
+MOR::Lib-06,mori2021,Hwa (UCSD) / Aebersold (ETH),NCM3722,Acetate|Poor carbon,carbon source,exponential,0.5010702510071894,,True,False,True,absolute,False,,MOR::Lib-06,Protein
+MOR::Lib-07,mori2021,Hwa (UCSD) / Aebersold (ETH),NCM3722,Kanamycin|kanamycin,translation inhibition,exponential,0.7426576934570842,,True,False,True,absolute,False,,MOR::Lib-07,Protein
+MOR::Lib-08,mori2021,Hwa (UCSD) / Aebersold (ETH),NQ393,A-lim (GOGAT)|low GOGAT expression,nutrient limitation,exponential,0.3465735902799726,,True,False,True,absolute,False,,MOR::Lib-08,Protein
+MOR::Lib-09,mori2021,Hwa (UCSD) / Aebersold (ETH),NQ1431,Poor P|Poor phosphate,nutrient limitation,exponential,0.5857581807548833,,True,False,True,absolute,False,,MOR::Lib-09,Protein
+MOR::Lib-10,mori2021,Hwa (UCSD) / Aebersold (ETH),EQ 59,Colony 1|Colony growth,other/undefined growth state,unspecified,,,False,False,True,absolute,False,,MOR::Lib-10,Protein
+MOR::Lib-11,mori2021,Hwa (UCSD) / Aebersold (ETH),Nissle1917,Nissle|Biofilm (strong clumping/flocking),other/undefined growth state,unspecified,,,False,False,True,absolute,False,,MOR::Lib-11,Protein
+MOR::Lib-12,mori2021,Hwa (UCSD) / Aebersold (ETH),MG1655 (CGSC#6300),"LB/stat/salt/lowT|LB + salt, Low temp. (25 °C), stationary state",other/undefined growth state,unspecified,,,False,False,True,absolute,False,,MOR::Lib-12,Protein
+MOR::Lib-13,mori2021,Hwa (UCSD) / Aebersold (ETH),NQ1527,Fixed RpoS|Fixed RpoS,genetic,exponential,0.3998926041691992,,True,False,True,absolute,False,,MOR::Lib-13,Protein
+MOR::Lib-14,mori2021,Hwa (UCSD) / Aebersold (ETH),NCM3722,Ox. stress|Oxidative stress,stress,unspecified,,,False,False,True,absolute,False,,MOR::Lib-14,Protein
+MOR::Lib-15,mori2021,Hwa (UCSD) / Aebersold (ETH),NCM3722,Poor N|Poor nitrogen source,nutrient limitation,exponential,0.2403978660901544,,True,False,True,absolute,False,,MOR::Lib-15,Protein
+MOR::Lib-16,mori2021,Hwa (UCSD) / Aebersold (ETH),EQ 59,Colony 2|Colony growth,other/undefined growth state,unspecified,,,False,False,True,absolute,False,,MOR::Lib-16,Protein
+MOR::Lib-17,mori2021,Hwa (UCSD) / Aebersold (ETH),EQ 59,Low pH (ac)|Low pH (acetate),stress,exponential,0.729628611115732,,True,False,True,absolute,False,,MOR::Lib-17,Protein
+MOR::Lib-18,mori2021,Hwa (UCSD) / Aebersold (ETH),EQ 59,Ethanol|Ethanol,stress,exponential,0.7048954378575715,,True,False,True,absolute,False,,MOR::Lib-18,Protein
+MOR::Lib-19,mori2021,Hwa (UCSD) / Aebersold (ETH),NCM3722,LB stat 1|LB stationary,other/undefined growth state,unspecified,,,False,False,True,absolute,False,,MOR::Lib-19,Protein
+MOR::Lib-20,mori2021,Hwa (UCSD) / Aebersold (ETH),NCM3722,LB mid log|LB log-phase,other/undefined growth state,unspecified,,,False,False,True,absolute,False,,MOR::Lib-20,Protein
+MOR::Lib-21,mori2021,Hwa (UCSD) / Aebersold (ETH),NCM3722,LB late log|LB late log,other/undefined growth state,unspecified,,,False,False,True,absolute,False,,MOR::Lib-21,Protein
+MOR::Lib-22,mori2021,Hwa (UCSD) / Aebersold (ETH),NCM3722,LB stat 2|LB stationary (repeat of Lib-19),other/undefined growth state,unspecified,,,False,False,True,absolute,False,,MOR::Lib-22,Protein
+MOR::Lib-23,mori2021,Hwa (UCSD) / Aebersold (ETH),MG1655 (CGSC#6300),Low Osm|Maltose + pyruvate,other/undefined growth state,unspecified,,,False,False,True,absolute,False,,MOR::Lib-23,Protein
+MOR::Lib-24,mori2021,Hwa (UCSD) / Aebersold (ETH),NCM3722,Carbon 46|Mannitol,carbon source,exponential,0.9041050181216675,,True,False,True,absolute,False,,MOR::Lib-24,Protein
+MOR::Lib-25,mori2021,Hwa (UCSD) / Aebersold (ETH),EQ 59,Carbon 61|Melibiose,carbon source,exponential,0.6817841120261757,,True,False,True,absolute,False,,MOR::Lib-25,Protein
+MOR::Lib-26,mori2021,Hwa (UCSD) / Aebersold (ETH),NCM3722,Carbon 37|G6P + gluconate,carbon source,exponential,1.1240224549620734,,True,False,True,absolute,False,,MOR::Lib-26,Protein
+MOR::Lib-27,mori2021,Hwa (UCSD) / Aebersold (ETH),NCM3722,Carbon 85|Galactose,carbon source,exponential,0.4892803627481966,,True,False,True,absolute,False,,MOR::Lib-27,Protein
+MOR::Lib-28,mori2021,Hwa (UCSD) / Aebersold (ETH),NCM3722,Carbon 50|Xylose + oxaloacetate,carbon source,exponential,0.8317766166719343,,True,False,True,absolute,False,,MOR::Lib-28,Protein
+MOR::Lib-29,mori2021,Hwa (UCSD) / Aebersold (ETH),NCM3722,Carbon 54|Glycerol + succinate,carbon source,exponential,0.7701635339554948,,True,False,True,absolute,False,,MOR::Lib-29,Protein
+MOR::Lib-30,mori2021,Hwa (UCSD) / Aebersold (ETH),NCM3722,Carbon 49|Arabinose,carbon source,exponential,0.8487516496652392,,True,False,True,absolute,False,,MOR::Lib-30,Protein
+LI_::MOPS complete without methionine@1.569,li_2014,li_2014,MG1655,MOPS complete without methionine,rich,exponential,1.5693898427772346,,True,False,True,absolute,False,,LI_::MOPS complete without methionine,Protein
+LI_::MOPS complete@1.934,li_2014,li_2014,MG1655,MOPS complete,rich,exponential,1.934364224818452,,True,False,True,absolute,False,,LI_::MOPS complete,Protein
+LI_::MOPS minimal@0.739,li_2014,li_2014,MG1655,MOPS minimal,glycolytic,exponential,0.738700370046123,,True,False,True,absolute,False,,LI_::MOPS minimal,Protein
+PEE::glucose_minimal@0.21,peebo_2015,peebo_2015,BW25113,glucose_minimal,glycolytic,chemostat,0.21,,True,False,True,absolute,False,,PEE::glucose_minimal,Protein
+PEE::glucose_minimal@0.22,peebo_2015,peebo_2015,BW25113,glucose_minimal,glycolytic,chemostat,0.22,,True,False,True,absolute,False,,PEE::glucose_minimal,Protein
+PEE::glucose_minimal@0.26,peebo_2015,peebo_2015,BW25113,glucose_minimal,glycolytic,chemostat,0.26,,True,False,True,absolute,False,,PEE::glucose_minimal,Protein
+PEE::glucose_minimal@0.31,peebo_2015,peebo_2015,BW25113,glucose_minimal,glycolytic,chemostat,0.31,,True,False,True,absolute,False,,PEE::glucose_minimal,Protein
+PEE::glucose_minimal@0.36,peebo_2015,peebo_2015,BW25113,glucose_minimal,glycolytic,chemostat,0.36,,True,False,True,absolute,False,,PEE::glucose_minimal,Protein
+PEE::glucose_minimal@0.41,peebo_2015,peebo_2015,BW25113,glucose_minimal,glycolytic,chemostat,0.41,,True,False,True,absolute,False,,PEE::glucose_minimal,Protein
+PEE::glucose_minimal@0.46,peebo_2015,peebo_2015,BW25113,glucose_minimal,glycolytic,chemostat,0.46,,True,False,True,absolute,False,,PEE::glucose_minimal,Protein
+PEE::glucose_minimal@0.51,peebo_2015,peebo_2015,BW25113,glucose_minimal,glycolytic,chemostat,0.51,,True,False,True,absolute,False,,PEE::glucose_minimal,Protein
+PEE::rich@0.25,peebo_2015,peebo_2015,BW25113,rich,rich,chemostat,0.25,,True,False,True,absolute,False,,PEE::rich,Protein
+PEE::rich@0.35,peebo_2015,peebo_2015,BW25113,rich,rich,chemostat,0.35,,True,False,True,absolute,False,,PEE::rich,Protein
+PEE::rich@0.42,peebo_2015,peebo_2015,BW25113,rich,rich,chemostat,0.42,,True,False,True,absolute,False,,PEE::rich,Protein
+PEE::rich@0.45,peebo_2015,peebo_2015,BW25113,rich,rich,chemostat,0.45,,True,False,True,absolute,False,,PEE::rich,Protein
+PEE::rich@0.53,peebo_2015,peebo_2015,BW25113,rich,rich,chemostat,0.53,,True,False,True,absolute,False,,PEE::rich,Protein
+PEE::rich@0.55,peebo_2015,peebo_2015,BW25113,rich,rich,chemostat,0.55,,True,False,True,absolute,False,,PEE::rich,Protein
+PEE::rich@0.63,peebo_2015,peebo_2015,BW25113,rich,rich,chemostat,0.63,,True,False,True,absolute,False,,PEE::rich,Protein
+PEE::rich@0.65,peebo_2015,peebo_2015,BW25113,rich,rich,chemostat,0.65,,True,False,True,absolute,False,,PEE::rich,Protein
+PEE::rich@0.73,peebo_2015,peebo_2015,BW25113,rich,rich,chemostat,0.73,,True,False,True,absolute,False,,PEE::rich,Protein
+PEE::rich@0.74,peebo_2015,peebo_2015,BW25113,rich,rich,chemostat,0.74,,True,False,True,absolute,False,,PEE::rich,Protein
+PEE::rich@0.78,peebo_2015,peebo_2015,BW25113,rich,rich,chemostat,0.78,,True,False,True,absolute,False,,PEE::rich,Protein
+PEE::rich@0.82,peebo_2015,peebo_2015,BW25113,rich,rich,chemostat,0.82,,True,False,True,absolute,False,,PEE::rich,Protein
+VAL::glucose_minimal@0.11,valgepea_2013,valgepea_2013,MG1655,glucose_minimal,glycolytic,chemostat,0.11,,True,False,True,absolute,False,,VAL::glucose_minimal,Protein
+VAL::glucose_minimal@0.21,valgepea_2013,valgepea_2013,MG1655,glucose_minimal,glycolytic,chemostat,0.21,,True,False,True,absolute,False,,VAL::glucose_minimal,Protein
+VAL::glucose_minimal@0.31,valgepea_2013,valgepea_2013,MG1655,glucose_minimal,glycolytic,chemostat,0.31,,True,False,True,absolute,False,,VAL::glucose_minimal,Protein
+VAL::glucose_minimal@0.4,valgepea_2013,valgepea_2013,MG1655,glucose_minimal,glycolytic,chemostat,0.4,,True,False,True,absolute,False,,VAL::glucose_minimal,Protein
+VAL::glucose_minimal@0.49,valgepea_2013,valgepea_2013,MG1655,glucose_minimal,glycolytic,chemostat,0.49,,True,False,True,absolute,False,,VAL::glucose_minimal,Protein
+CAG::MURI_016,caglar2017,Wilke/Barrick (UT Austin),REL606,glucose|Mg0.8|Na5,carbon:glucose,exponential,0.7747553284413429,,True,True,True,relative log2,False,,CAG::glucose|Mg0.8|Na5,RNA + Protein
+CAG::MURI_017,caglar2017,Wilke/Barrick (UT Austin),REL606,glucose|Mg0.8|Na5,carbon:glucose,exponential,0.7747553284413429,,True,True,True,relative log2,False,,CAG::glucose|Mg0.8|Na5,RNA + Protein
+CAG::MURI_018,caglar2017,Wilke/Barrick (UT Austin),REL606,glucose|Mg0.8|Na5,carbon:glucose,exponential,0.7747553284413429,,True,True,True,relative log2,False,,CAG::glucose|Mg0.8|Na5,RNA + Protein
+CAG::MURI_019,caglar2017,Wilke/Barrick (UT Austin),REL606,glucose|Mg0.8|Na5,carbon:glucose,exponential,0.7747553284413429,,True,True,True,relative log2,False,,CAG::glucose|Mg0.8|Na5,RNA + Protein
+CAG::MURI_020,caglar2017,Wilke/Barrick (UT Austin),REL606,glucose|Mg0.8|Na5,carbon:glucose,exponential,0.7747553284413429,,True,True,True,relative log2,False,,CAG::glucose|Mg0.8|Na5,RNA + Protein
+CAG::MURI_021,caglar2017,Wilke/Barrick (UT Austin),REL606,glucose|Mg0.8|Na5,carbon:glucose,stationary,,,False,True,True,relative log2,False,,CAG::glucose|Mg0.8|Na5,RNA + Protein
+CAG::MURI_022,caglar2017,Wilke/Barrick (UT Austin),REL606,glucose|Mg0.8|Na5,carbon:glucose,stationary,,,False,True,True,relative log2,False,,CAG::glucose|Mg0.8|Na5,RNA + Protein
+CAG::MURI_023,caglar2017,Wilke/Barrick (UT Austin),REL606,glucose|Mg0.8|Na5,carbon:glucose,late_stationary,,,False,True,True,relative log2,False,,CAG::glucose|Mg0.8|Na5,RNA + Protein
+CAG::MURI_024,caglar2017,Wilke/Barrick (UT Austin),REL606,glucose|Mg0.8|Na5,carbon:glucose,late_stationary,,,False,True,True,relative log2,False,,CAG::glucose|Mg0.8|Na5,RNA + Protein
+CAG::MURI_025,caglar2017,Wilke/Barrick (UT Austin),REL606,glucose|Mg0.8|Na5,carbon:glucose,exponential,0.7747553284413429,,True,True,True,relative log2,False,,CAG::glucose|Mg0.8|Na5,RNA + Protein
+CAG::MURI_026,caglar2017,Wilke/Barrick (UT Austin),REL606,glucose|Mg0.8|Na5,carbon:glucose,exponential,0.7747553284413429,,True,True,True,relative log2,False,,CAG::glucose|Mg0.8|Na5,RNA + Protein
+CAG::MURI_027,caglar2017,Wilke/Barrick (UT Austin),REL606,glucose|Mg0.8|Na5,carbon:glucose,exponential,0.7747553284413429,,True,True,True,relative log2,False,,CAG::glucose|Mg0.8|Na5,RNA + Protein
+CAG::MURI_028,caglar2017,Wilke/Barrick (UT Austin),REL606,glucose|Mg0.8|Na5,carbon:glucose,exponential,0.7747553284413429,,True,True,True,relative log2,False,,CAG::glucose|Mg0.8|Na5,RNA + Protein
+CAG::MURI_029,caglar2017,Wilke/Barrick (UT Austin),REL606,glucose|Mg0.8|Na5,carbon:glucose,exponential,0.7747553284413429,,True,True,True,relative log2,False,,CAG::glucose|Mg0.8|Na5,RNA + Protein
+CAG::MURI_030,caglar2017,Wilke/Barrick (UT Austin),REL606,glucose|Mg0.8|Na5,carbon:glucose,stationary,,,False,True,True,relative log2,False,,CAG::glucose|Mg0.8|Na5,RNA + Protein
+CAG::MURI_031,caglar2017,Wilke/Barrick (UT Austin),REL606,glucose|Mg0.8|Na5,carbon:glucose,stationary,,,False,True,True,relative log2,False,,CAG::glucose|Mg0.8|Na5,RNA + Protein
+CAG::MURI_032,caglar2017,Wilke/Barrick (UT Austin),REL606,glucose|Mg0.8|Na5,carbon:glucose,late_stationary,,,False,True,True,relative log2,False,,CAG::glucose|Mg0.8|Na5,RNA + Protein
+CAG::MURI_033,caglar2017,Wilke/Barrick (UT Austin),REL606,glucose|Mg0.8|Na5,carbon:glucose,late_stationary,,,False,True,True,relative log2,False,,CAG::glucose|Mg0.8|Na5,RNA + Protein
+CAG::MURI_034,caglar2017,Wilke/Barrick (UT Austin),REL606,glycerol|Mg0.8|Na5,carbon:glycerol,exponential,0.4945601691174566,,True,True,True,relative log2,False,,CAG::glycerol|Mg0.8|Na5,RNA + Protein
+CAG::MURI_035,caglar2017,Wilke/Barrick (UT Austin),REL606,glycerol|Mg0.8|Na5,carbon:glycerol,exponential,0.4945601691174566,,True,True,True,relative log2,False,,CAG::glycerol|Mg0.8|Na5,RNA + Protein
+CAG::MURI_036,caglar2017,Wilke/Barrick (UT Austin),REL606,glycerol|Mg0.8|Na5,carbon:glycerol,exponential,0.4945601691174566,,True,True,True,relative log2,False,,CAG::glycerol|Mg0.8|Na5,RNA + Protein
+CAG::MURI_037,caglar2017,Wilke/Barrick (UT Austin),REL606,glycerol|Mg0.8|Na5,carbon:glycerol,exponential,0.4945601691174566,,True,True,True,relative log2,False,,CAG::glycerol|Mg0.8|Na5,RNA + Protein
+CAG::MURI_038,caglar2017,Wilke/Barrick (UT Austin),REL606,glycerol|Mg0.8|Na5,carbon:glycerol,exponential,0.4945601691174566,,True,True,True,relative log2,False,,CAG::glycerol|Mg0.8|Na5,RNA + Protein
+CAG::MURI_039,caglar2017,Wilke/Barrick (UT Austin),REL606,glycerol|Mg0.8|Na5,carbon:glycerol,stationary,,,False,True,True,relative log2,False,,CAG::glycerol|Mg0.8|Na5,RNA + Protein
+CAG::MURI_040,caglar2017,Wilke/Barrick (UT Austin),REL606,glycerol|Mg0.8|Na5,carbon:glycerol,stationary,,,False,True,True,relative log2,False,,CAG::glycerol|Mg0.8|Na5,RNA + Protein
+CAG::MURI_041,caglar2017,Wilke/Barrick (UT Austin),REL606,glycerol|Mg0.8|Na5,carbon:glycerol,late_stationary,,,False,True,True,relative log2,False,,CAG::glycerol|Mg0.8|Na5,RNA + Protein
+CAG::MURI_042,caglar2017,Wilke/Barrick (UT Austin),REL606,glycerol|Mg0.8|Na5,carbon:glycerol,late_stationary,,,False,True,True,relative log2,False,,CAG::glycerol|Mg0.8|Na5,RNA + Protein
+CAG::MURI_043,caglar2017,Wilke/Barrick (UT Austin),REL606,glycerol|Mg0.8|Na5,carbon:glycerol,exponential,0.4945601691174566,,True,True,True,relative log2,False,,CAG::glycerol|Mg0.8|Na5,RNA + Protein
+CAG::MURI_044,caglar2017,Wilke/Barrick (UT Austin),REL606,glycerol|Mg0.8|Na5,carbon:glycerol,exponential,0.4945601691174566,,True,True,True,relative log2,False,,CAG::glycerol|Mg0.8|Na5,RNA + Protein
+CAG::MURI_045,caglar2017,Wilke/Barrick (UT Austin),REL606,glycerol|Mg0.8|Na5,carbon:glycerol,exponential,0.4945601691174566,,True,True,True,relative log2,False,,CAG::glycerol|Mg0.8|Na5,RNA + Protein
+CAG::MURI_046,caglar2017,Wilke/Barrick (UT Austin),REL606,glycerol|Mg0.8|Na5,carbon:glycerol,exponential,0.4945601691174566,,True,True,True,relative log2,False,,CAG::glycerol|Mg0.8|Na5,RNA + Protein
+CAG::MURI_047,caglar2017,Wilke/Barrick (UT Austin),REL606,glycerol|Mg0.8|Na5,carbon:glycerol,exponential,0.4945601691174566,,True,True,True,relative log2,False,,CAG::glycerol|Mg0.8|Na5,RNA + Protein
+CAG::MURI_048,caglar2017,Wilke/Barrick (UT Austin),REL606,glycerol|Mg0.8|Na5,carbon:glycerol,stationary,,,False,True,True,relative log2,False,,CAG::glycerol|Mg0.8|Na5,RNA + Protein
+CAG::MURI_049,caglar2017,Wilke/Barrick (UT Austin),REL606,glycerol|Mg0.8|Na5,carbon:glycerol,stationary,,,False,True,True,relative log2,False,,CAG::glycerol|Mg0.8|Na5,RNA + Protein
+CAG::MURI_050,caglar2017,Wilke/Barrick (UT Austin),REL606,glycerol|Mg0.8|Na5,carbon:glycerol,late_stationary,,,False,True,True,relative log2,False,,CAG::glycerol|Mg0.8|Na5,RNA + Protein
+CAG::MURI_051,caglar2017,Wilke/Barrick (UT Austin),REL606,glycerol|Mg0.8|Na5,carbon:glycerol,late_stationary,,,False,False,True,relative log2,False,,CAG::glycerol|Mg0.8|Na5,Protein
+CAG::MURI_052,caglar2017,Wilke/Barrick (UT Austin),REL606,glycerol|Mg0.8|Na5,carbon:glycerol,exponential,0.4945601691174566,,True,True,True,relative log2,False,,CAG::glycerol|Mg0.8|Na5,RNA + Protein
+CAG::MURI_053,caglar2017,Wilke/Barrick (UT Austin),REL606,glycerol|Mg0.8|Na5,carbon:glycerol,exponential,0.4945601691174566,,True,True,True,relative log2,False,,CAG::glycerol|Mg0.8|Na5,RNA + Protein
+CAG::MURI_054,caglar2017,Wilke/Barrick (UT Austin),REL606,glycerol|Mg0.8|Na5,carbon:glycerol,exponential,0.4945601691174566,,True,True,True,relative log2,False,,CAG::glycerol|Mg0.8|Na5,RNA + Protein
+CAG::MURI_055,caglar2017,Wilke/Barrick (UT Austin),REL606,glycerol|Mg0.8|Na5,carbon:glycerol,exponential,0.4945601691174566,,True,True,True,relative log2,False,,CAG::glycerol|Mg0.8|Na5,RNA + Protein
+CAG::MURI_056,caglar2017,Wilke/Barrick (UT Austin),REL606,glycerol|Mg0.8|Na5,carbon:glycerol,exponential,0.4945601691174566,,True,True,True,relative log2,False,,CAG::glycerol|Mg0.8|Na5,RNA + Protein
+CAG::MURI_057,caglar2017,Wilke/Barrick (UT Austin),REL606,glycerol|Mg0.8|Na5,carbon:glycerol,stationary,,,False,True,True,relative log2,False,,CAG::glycerol|Mg0.8|Na5,RNA + Protein
+CAG::MURI_058,caglar2017,Wilke/Barrick (UT Austin),REL606,glycerol|Mg0.8|Na5,carbon:glycerol,stationary,,,False,True,True,relative log2,False,,CAG::glycerol|Mg0.8|Na5,RNA + Protein
+CAG::MURI_059,caglar2017,Wilke/Barrick (UT Austin),REL606,glycerol|Mg0.8|Na5,carbon:glycerol,late_stationary,,,False,True,True,relative log2,False,,CAG::glycerol|Mg0.8|Na5,RNA + Protein
+CAG::MURI_060,caglar2017,Wilke/Barrick (UT Austin),REL606,glycerol|Mg0.8|Na5,carbon:glycerol,late_stationary,,,False,False,True,relative log2,False,,CAG::glycerol|Mg0.8|Na5,Protein
+CAG::MURI_061,caglar2017,Wilke/Barrick (UT Austin),REL606,glucose|Mg0.8|Na5,carbon:glucose,exponential,0.6643975182054752,,True,True,False,relative log2,False,,CAG::glucose|Mg0.8|Na5,RNA
+CAG::MURI_063,caglar2017,Wilke/Barrick (UT Austin),REL606,glucose|Mg0.8|Na200,Na stress,exponential,0.5793046228186669,,True,True,False,relative log2,False,,CAG::glucose|Mg0.8|Na200,RNA
+CAG::MURI_064,caglar2017,Wilke/Barrick (UT Austin),REL606,glucose|Mg0.8|Na300,Na stress,exponential,0.4398510995139346,,True,True,False,relative log2,False,,CAG::glucose|Mg0.8|Na300,RNA
+CAG::MURI_065,caglar2017,Wilke/Barrick (UT Austin),REL606,glucose|Mg0.8|Na5,carbon:glucose,stationary,,,False,True,False,relative log2,False,,CAG::glucose|Mg0.8|Na5,RNA
+CAG::MURI_066,caglar2017,Wilke/Barrick (UT Austin),REL606,glucose|Mg0.8|Na100,Na stress,stationary,,,False,True,False,relative log2,False,,CAG::glucose|Mg0.8|Na100,RNA
+CAG::MURI_067,caglar2017,Wilke/Barrick (UT Austin),REL606,glucose|Mg0.8|Na200,Na stress,stationary,,,False,True,False,relative log2,False,,CAG::glucose|Mg0.8|Na200,RNA
+CAG::MURI_068,caglar2017,Wilke/Barrick (UT Austin),REL606,glucose|Mg0.8|Na300,Na stress,stationary,,,False,True,False,relative log2,False,,CAG::glucose|Mg0.8|Na300,RNA
+CAG::MURI_069,caglar2017,Wilke/Barrick (UT Austin),REL606,glucose|Mg0.8|Na5,carbon:glucose,exponential,0.6643975182054752,,True,True,True,relative log2,False,,CAG::glucose|Mg0.8|Na5,RNA + Protein
+CAG::MURI_070,caglar2017,Wilke/Barrick (UT Austin),REL606,glucose|Mg0.8|Na100,Na stress,exponential,0.6297935028497208,,True,True,True,relative log2,False,,CAG::glucose|Mg0.8|Na100,RNA + Protein
+CAG::MURI_071,caglar2017,Wilke/Barrick (UT Austin),REL606,glucose|Mg0.8|Na200,Na stress,exponential,0.5793046228186669,,True,True,True,relative log2,False,,CAG::glucose|Mg0.8|Na200,RNA + Protein
+CAG::MURI_072,caglar2017,Wilke/Barrick (UT Austin),REL606,glucose|Mg0.8|Na300,Na stress,exponential,0.4398510995139346,,True,True,True,relative log2,False,,CAG::glucose|Mg0.8|Na300,RNA + Protein
+CAG::MURI_073,caglar2017,Wilke/Barrick (UT Austin),REL606,glucose|Mg0.8|Na5,carbon:glucose,stationary,,,False,True,True,relative log2,False,,CAG::glucose|Mg0.8|Na5,RNA + Protein
+CAG::MURI_074,caglar2017,Wilke/Barrick (UT Austin),REL606,glucose|Mg0.8|Na100,Na stress,stationary,,,False,True,True,relative log2,False,,CAG::glucose|Mg0.8|Na100,RNA + Protein
+CAG::MURI_075,caglar2017,Wilke/Barrick (UT Austin),REL606,glucose|Mg0.8|Na200,Na stress,stationary,,,False,True,True,relative log2,False,,CAG::glucose|Mg0.8|Na200,RNA + Protein
+CAG::MURI_076,caglar2017,Wilke/Barrick (UT Austin),REL606,glucose|Mg0.8|Na300,Na stress,stationary,,,False,True,True,relative log2,False,,CAG::glucose|Mg0.8|Na300,RNA + Protein
+CAG::MURI_077,caglar2017,Wilke/Barrick (UT Austin),REL606,glucose|Mg0.8|Na5,carbon:glucose,exponential,0.6643975182054752,,True,True,True,relative log2,False,,CAG::glucose|Mg0.8|Na5,RNA + Protein
+CAG::MURI_078,caglar2017,Wilke/Barrick (UT Austin),REL606,glucose|Mg0.8|Na100,Na stress,exponential,0.6297935028497208,,True,False,True,relative log2,False,,CAG::glucose|Mg0.8|Na100,Protein
+CAG::MURI_079,caglar2017,Wilke/Barrick (UT Austin),REL606,glucose|Mg0.8|Na200,Na stress,exponential,0.5793046228186669,,True,True,True,relative log2,False,,CAG::glucose|Mg0.8|Na200,RNA + Protein
+CAG::MURI_080,caglar2017,Wilke/Barrick (UT Austin),REL606,glucose|Mg0.8|Na300,Na stress,exponential,0.4398510995139346,,True,True,True,relative log2,False,,CAG::glucose|Mg0.8|Na300,RNA + Protein
+CAG::MURI_081,caglar2017,Wilke/Barrick (UT Austin),REL606,glucose|Mg0.8|Na5,carbon:glucose,stationary,,,False,True,True,relative log2,False,,CAG::glucose|Mg0.8|Na5,RNA + Protein
+CAG::MURI_082,caglar2017,Wilke/Barrick (UT Austin),REL606,glucose|Mg0.8|Na100,Na stress,stationary,,,False,True,False,relative log2,False,,CAG::glucose|Mg0.8|Na100,RNA
+CAG::MURI_083,caglar2017,Wilke/Barrick (UT Austin),REL606,glucose|Mg0.8|Na200,Na stress,stationary,,,False,True,True,relative log2,False,,CAG::glucose|Mg0.8|Na200,RNA + Protein
+CAG::MURI_084,caglar2017,Wilke/Barrick (UT Austin),REL606,glucose|Mg0.8|Na300,Na stress,stationary,,,False,True,True,relative log2,False,,CAG::glucose|Mg0.8|Na300,RNA + Protein
+CAG::MURI_085,caglar2017,Wilke/Barrick (UT Austin),REL606,lactate|Mg0.8|Na5,carbon:lactate,exponential,0.4141046292548085,,True,True,True,relative log2,False,,CAG::lactate|Mg0.8|Na5,RNA + Protein
+CAG::MURI_086,caglar2017,Wilke/Barrick (UT Austin),REL606,lactate|Mg0.8|Na5,carbon:lactate,stationary,,,False,True,True,relative log2,False,,CAG::lactate|Mg0.8|Na5,RNA + Protein
+CAG::MURI_087,caglar2017,Wilke/Barrick (UT Austin),REL606,lactate|Mg0.8|Na5,carbon:lactate,exponential,0.4141046292548085,,True,True,True,relative log2,False,,CAG::lactate|Mg0.8|Na5,RNA + Protein
+CAG::MURI_088,caglar2017,Wilke/Barrick (UT Austin),REL606,lactate|Mg0.8|Na5,carbon:lactate,stationary,,,False,True,True,relative log2,False,,CAG::lactate|Mg0.8|Na5,RNA + Protein
+CAG::MURI_089,caglar2017,Wilke/Barrick (UT Austin),REL606,lactate|Mg0.8|Na5,carbon:lactate,exponential,0.4141046292548085,,True,True,True,relative log2,False,,CAG::lactate|Mg0.8|Na5,RNA + Protein
+CAG::MURI_090,caglar2017,Wilke/Barrick (UT Austin),REL606,lactate|Mg0.8|Na5,carbon:lactate,stationary,,,False,True,True,relative log2,False,,CAG::lactate|Mg0.8|Na5,RNA + Protein
+CAG::MURI_091,caglar2017,Wilke/Barrick (UT Austin),REL606,gluconate|Mg0.8|Na5,carbon:gluconate,exponential,0.6630116912775283,,True,True,True,relative log2,False,,CAG::gluconate|Mg0.8|Na5,RNA + Protein
+CAG::MURI_092,caglar2017,Wilke/Barrick (UT Austin),REL606,gluconate|Mg0.8|Na5,carbon:gluconate,stationary,,,False,True,True,relative log2,False,,CAG::gluconate|Mg0.8|Na5,RNA + Protein
+CAG::MURI_093,caglar2017,Wilke/Barrick (UT Austin),REL606,gluconate|Mg0.8|Na5,carbon:gluconate,exponential,0.6630116912775283,,True,True,True,relative log2,False,,CAG::gluconate|Mg0.8|Na5,RNA + Protein
+CAG::MURI_094,caglar2017,Wilke/Barrick (UT Austin),REL606,gluconate|Mg0.8|Na5,carbon:gluconate,stationary,,,False,True,True,relative log2,False,,CAG::gluconate|Mg0.8|Na5,RNA + Protein
+CAG::MURI_095,caglar2017,Wilke/Barrick (UT Austin),REL606,gluconate|Mg0.8|Na5,carbon:gluconate,exponential,0.6630116912775283,,True,True,True,relative log2,False,,CAG::gluconate|Mg0.8|Na5,RNA + Protein
+CAG::MURI_096,caglar2017,Wilke/Barrick (UT Austin),REL606,gluconate|Mg0.8|Na5,carbon:gluconate,stationary,,,False,True,True,relative log2,False,,CAG::gluconate|Mg0.8|Na5,RNA + Protein
+CAG::MURI_097,caglar2017,Wilke/Barrick (UT Austin),REL606,glucose|Mg0.8|Na5,carbon:glucose,exponential,0.7747553284413429,,True,True,True,relative log2,False,,CAG::glucose|Mg0.8|Na5,RNA + Protein
+CAG::MURI_098,caglar2017,Wilke/Barrick (UT Austin),REL606,glucose|Mg0.8|Na5,carbon:glucose,exponential,0.7747553284413429,,True,True,True,relative log2,False,,CAG::glucose|Mg0.8|Na5,RNA + Protein
+CAG::MURI_099,caglar2017,Wilke/Barrick (UT Austin),REL606,glucose|Mg0.8|Na5,carbon:glucose,exponential,0.7747553284413429,,True,True,True,relative log2,False,,CAG::glucose|Mg0.8|Na5,RNA + Protein
+CAG::MURI_100,caglar2017,Wilke/Barrick (UT Austin),REL606,glucose|Mg0.8|Na5,carbon:glucose,exponential,0.7747553284413429,,True,True,True,relative log2,False,,CAG::glucose|Mg0.8|Na5,RNA + Protein
+CAG::MURI_101,caglar2017,Wilke/Barrick (UT Austin),REL606,glucose|Mg0.8|Na5,carbon:glucose,exponential,0.7747553284413429,,True,True,True,relative log2,False,,CAG::glucose|Mg0.8|Na5,RNA + Protein
+CAG::MURI_102,caglar2017,Wilke/Barrick (UT Austin),REL606,glucose|Mg0.8|Na5,carbon:glucose,stationary,,,False,True,True,relative log2,False,,CAG::glucose|Mg0.8|Na5,RNA + Protein
+CAG::MURI_103,caglar2017,Wilke/Barrick (UT Austin),REL606,glucose|Mg0.8|Na5,carbon:glucose,stationary,,,False,True,True,relative log2,False,,CAG::glucose|Mg0.8|Na5,RNA + Protein
+CAG::MURI_104,caglar2017,Wilke/Barrick (UT Austin),REL606,glucose|Mg0.8|Na5,carbon:glucose,late_stationary,,,False,True,True,relative log2,False,,CAG::glucose|Mg0.8|Na5,RNA + Protein
+CAG::MURI_105,caglar2017,Wilke/Barrick (UT Austin),REL606,glucose|Mg0.8|Na5,carbon:glucose,late_stationary,,,False,True,True,relative log2,False,,CAG::glucose|Mg0.8|Na5,RNA + Protein
+CAG::MURI_106,caglar2017,Wilke/Barrick (UT Austin),REL606,glucose|Mg0.08|Na5,Mg stress,exponential,0.6690004110698701,,True,True,True,relative log2,False,,CAG::glucose|Mg0.08|Na5,RNA + Protein
+CAG::MURI_107,caglar2017,Wilke/Barrick (UT Austin),REL606,glucose|Mg0.8|Na5,carbon:glucose,exponential,0.6538291980242759,,True,True,True,relative log2,False,,CAG::glucose|Mg0.8|Na5,RNA + Protein
+CAG::MURI_108,caglar2017,Wilke/Barrick (UT Austin),REL606,glucose|Mg8.0|Na5,Mg stress,exponential,0.6668628862625376,,True,True,True,relative log2,False,,CAG::glucose|Mg8.0|Na5,RNA + Protein
+CAG::MURI_109,caglar2017,Wilke/Barrick (UT Austin),REL606,glucose|Mg50.0|Na5,Mg stress,exponential,0.7391444308215955,,True,True,False,relative log2,False,,CAG::glucose|Mg50.0|Na5,RNA
+CAG::MURI_110,caglar2017,Wilke/Barrick (UT Austin),REL606,glucose|Mg200.0|Na5,Mg stress,exponential,0.7631548735001688,,True,True,True,relative log2,False,,CAG::glucose|Mg200.0|Na5,RNA + Protein
+CAG::MURI_111,caglar2017,Wilke/Barrick (UT Austin),REL606,glucose|Mg400.0|Na5,Mg stress,exponential,0.5015714732537511,,True,True,False,relative log2,False,,CAG::glucose|Mg400.0|Na5,RNA
+CAG::MURI_112,caglar2017,Wilke/Barrick (UT Austin),REL606,glucose|Mg0.08|Na5,Mg stress,stationary,,,False,True,True,relative log2,False,,CAG::glucose|Mg0.08|Na5,RNA + Protein
+CAG::MURI_113,caglar2017,Wilke/Barrick (UT Austin),REL606,glucose|Mg0.8|Na5,carbon:glucose,stationary,,,False,True,True,relative log2,False,,CAG::glucose|Mg0.8|Na5,RNA + Protein
+CAG::MURI_114,caglar2017,Wilke/Barrick (UT Austin),REL606,glucose|Mg8.0|Na5,Mg stress,stationary,,,False,True,True,relative log2,False,,CAG::glucose|Mg8.0|Na5,RNA + Protein
+CAG::MURI_115,caglar2017,Wilke/Barrick (UT Austin),REL606,glucose|Mg50.0|Na5,Mg stress,stationary,,,False,True,False,relative log2,False,,CAG::glucose|Mg50.0|Na5,RNA
+CAG::MURI_116,caglar2017,Wilke/Barrick (UT Austin),REL606,glucose|Mg200.0|Na5,Mg stress,stationary,,,False,True,True,relative log2,False,,CAG::glucose|Mg200.0|Na5,RNA + Protein
+CAG::MURI_117,caglar2017,Wilke/Barrick (UT Austin),REL606,glucose|Mg400.0|Na5,Mg stress,stationary,,,False,True,False,relative log2,False,,CAG::glucose|Mg400.0|Na5,RNA
+CAG::MURI_118,caglar2017,Wilke/Barrick (UT Austin),REL606,glucose|Mg0.08|Na5,Mg stress,exponential,0.6690004110698701,,True,True,True,relative log2,False,,CAG::glucose|Mg0.08|Na5,RNA + Protein
+CAG::MURI_119,caglar2017,Wilke/Barrick (UT Austin),REL606,glucose|Mg0.8|Na5,carbon:glucose,exponential,0.6538291980242759,,True,True,True,relative log2,False,,CAG::glucose|Mg0.8|Na5,RNA + Protein
+CAG::MURI_120,caglar2017,Wilke/Barrick (UT Austin),REL606,glucose|Mg8.0|Na5,Mg stress,exponential,0.6668628862625376,,True,True,True,relative log2,False,,CAG::glucose|Mg8.0|Na5,RNA + Protein
+CAG::MURI_121,caglar2017,Wilke/Barrick (UT Austin),REL606,glucose|Mg50.0|Na5,Mg stress,exponential,0.7391444308215955,,True,True,False,relative log2,False,,CAG::glucose|Mg50.0|Na5,RNA
+CAG::MURI_122,caglar2017,Wilke/Barrick (UT Austin),REL606,glucose|Mg200.0|Na5,Mg stress,exponential,0.7631548735001688,,True,True,True,relative log2,False,,CAG::glucose|Mg200.0|Na5,RNA + Protein
+CAG::MURI_123,caglar2017,Wilke/Barrick (UT Austin),REL606,glucose|Mg400.0|Na5,Mg stress,exponential,0.5015714732537511,,True,True,False,relative log2,False,,CAG::glucose|Mg400.0|Na5,RNA
+CAG::MURI_124,caglar2017,Wilke/Barrick (UT Austin),REL606,glucose|Mg0.08|Na5,Mg stress,stationary,,,False,True,True,relative log2,False,,CAG::glucose|Mg0.08|Na5,RNA + Protein
+CAG::MURI_125,caglar2017,Wilke/Barrick (UT Austin),REL606,glucose|Mg0.8|Na5,carbon:glucose,stationary,,,False,True,True,relative log2,False,,CAG::glucose|Mg0.8|Na5,RNA + Protein
+CAG::MURI_126,caglar2017,Wilke/Barrick (UT Austin),REL606,glucose|Mg8.0|Na5,Mg stress,stationary,,,False,True,True,relative log2,False,,CAG::glucose|Mg8.0|Na5,RNA + Protein
+CAG::MURI_127,caglar2017,Wilke/Barrick (UT Austin),REL606,glucose|Mg50.0|Na5,Mg stress,stationary,,,False,True,False,relative log2,False,,CAG::glucose|Mg50.0|Na5,RNA
+CAG::MURI_128,caglar2017,Wilke/Barrick (UT Austin),REL606,glucose|Mg200.0|Na5,Mg stress,stationary,,,False,True,True,relative log2,False,,CAG::glucose|Mg200.0|Na5,RNA + Protein
+CAG::MURI_129,caglar2017,Wilke/Barrick (UT Austin),REL606,glucose|Mg400.0|Na5,Mg stress,stationary,,,False,True,False,relative log2,False,,CAG::glucose|Mg400.0|Na5,RNA
+CAG::MURI_130,caglar2017,Wilke/Barrick (UT Austin),REL606,glucose|Mg0.08|Na5,Mg stress,exponential,0.6690004110698701,,True,True,True,relative log2,False,,CAG::glucose|Mg0.08|Na5,RNA + Protein
+CAG::MURI_131,caglar2017,Wilke/Barrick (UT Austin),REL606,glucose|Mg0.8|Na5,carbon:glucose,exponential,0.6538291980242759,,True,True,True,relative log2,False,,CAG::glucose|Mg0.8|Na5,RNA + Protein
+CAG::MURI_132,caglar2017,Wilke/Barrick (UT Austin),REL606,glucose|Mg8.0|Na5,Mg stress,exponential,0.6668628862625376,,True,True,True,relative log2,False,,CAG::glucose|Mg8.0|Na5,RNA + Protein
+CAG::MURI_133,caglar2017,Wilke/Barrick (UT Austin),REL606,glucose|Mg50.0|Na5,Mg stress,exponential,0.7391444308215955,,True,True,False,relative log2,False,,CAG::glucose|Mg50.0|Na5,RNA
+CAG::MURI_134,caglar2017,Wilke/Barrick (UT Austin),REL606,glucose|Mg200.0|Na5,Mg stress,exponential,0.7631548735001688,,True,True,True,relative log2,False,,CAG::glucose|Mg200.0|Na5,RNA + Protein
+CAG::MURI_135,caglar2017,Wilke/Barrick (UT Austin),REL606,glucose|Mg400.0|Na5,Mg stress,exponential,0.5015714732537511,,True,True,False,relative log2,False,,CAG::glucose|Mg400.0|Na5,RNA
+CAG::MURI_136,caglar2017,Wilke/Barrick (UT Austin),REL606,glucose|Mg0.08|Na5,Mg stress,stationary,,,False,True,True,relative log2,False,,CAG::glucose|Mg0.08|Na5,RNA + Protein
+CAG::MURI_137,caglar2017,Wilke/Barrick (UT Austin),REL606,glucose|Mg0.8|Na5,carbon:glucose,stationary,,,False,True,True,relative log2,False,,CAG::glucose|Mg0.8|Na5,RNA + Protein
+CAG::MURI_138,caglar2017,Wilke/Barrick (UT Austin),REL606,glucose|Mg8.0|Na5,Mg stress,stationary,,,False,True,True,relative log2,False,,CAG::glucose|Mg8.0|Na5,RNA + Protein
+CAG::MURI_139,caglar2017,Wilke/Barrick (UT Austin),REL606,glucose|Mg50.0|Na5,Mg stress,stationary,,,False,True,False,relative log2,False,,CAG::glucose|Mg50.0|Na5,RNA
+CAG::MURI_140,caglar2017,Wilke/Barrick (UT Austin),REL606,glucose|Mg200.0|Na5,Mg stress,stationary,,,False,True,True,relative log2,False,,CAG::glucose|Mg200.0|Na5,RNA + Protein
+CAG::MURI_141,caglar2017,Wilke/Barrick (UT Austin),REL606,glucose|Mg400.0|Na5,Mg stress,stationary,,,False,True,False,relative log2,False,,CAG::glucose|Mg400.0|Na5,RNA
+CAG::MURI_142,caglar2017,Wilke/Barrick (UT Austin),REL606,glucose|Mg0.005|Na5,Mg stress,exponential,0.6010457321379689,,True,True,False,relative log2,False,,CAG::glucose|Mg0.005|Na5,RNA
+CAG::MURI_143,caglar2017,Wilke/Barrick (UT Austin),REL606,glucose|Mg0.01|Na5,Mg stress,exponential,0.6465613096284495,,True,True,False,relative log2,False,,CAG::glucose|Mg0.01|Na5,RNA
+CAG::MURI_144,caglar2017,Wilke/Barrick (UT Austin),REL606,glucose|Mg0.02|Na5,Mg stress,exponential,0.6625176762697375,,True,True,False,relative log2,False,,CAG::glucose|Mg0.02|Na5,RNA
+CAG::MURI_145,caglar2017,Wilke/Barrick (UT Austin),REL606,glucose|Mg0.04|Na5,Mg stress,exponential,0.6890758241732792,,True,True,False,relative log2,False,,CAG::glucose|Mg0.04|Na5,RNA
+CAG::MURI_146,caglar2017,Wilke/Barrick (UT Austin),REL606,glucose|Mg0.08|Na5,Mg stress,exponential,0.7049653839255363,,True,True,False,relative log2,False,,CAG::glucose|Mg0.08|Na5,RNA
+CAG::MURI_147,caglar2017,Wilke/Barrick (UT Austin),REL606,glucose|Mg0.005|Na5,Mg stress,stationary,,,False,True,False,relative log2,False,,CAG::glucose|Mg0.005|Na5,RNA
+CAG::MURI_148,caglar2017,Wilke/Barrick (UT Austin),REL606,glucose|Mg0.01|Na5,Mg stress,stationary,,,False,True,False,relative log2,False,,CAG::glucose|Mg0.01|Na5,RNA
+CAG::MURI_149,caglar2017,Wilke/Barrick (UT Austin),REL606,glucose|Mg0.02|Na5,Mg stress,stationary,,,False,True,False,relative log2,False,,CAG::glucose|Mg0.02|Na5,RNA
+CAG::MURI_150,caglar2017,Wilke/Barrick (UT Austin),REL606,glucose|Mg0.04|Na5,Mg stress,stationary,,,False,True,False,relative log2,False,,CAG::glucose|Mg0.04|Na5,RNA
+CAG::MURI_151,caglar2017,Wilke/Barrick (UT Austin),REL606,glucose|Mg0.08|Na5,Mg stress,stationary,,,False,True,False,relative log2,False,,CAG::glucose|Mg0.08|Na5,RNA
+CAG::MURI_152,caglar2017,Wilke/Barrick (UT Austin),REL606,glucose|Mg0.005|Na5,Mg stress,exponential,0.6010457321379689,,True,True,False,relative log2,False,,CAG::glucose|Mg0.005|Na5,RNA
+CAG::MURI_153,caglar2017,Wilke/Barrick (UT Austin),REL606,glucose|Mg0.01|Na5,Mg stress,exponential,0.6465613096284495,,True,True,False,relative log2,False,,CAG::glucose|Mg0.01|Na5,RNA
+CAG::MURI_154,caglar2017,Wilke/Barrick (UT Austin),REL606,glucose|Mg0.02|Na5,Mg stress,exponential,0.6625176762697375,,True,True,False,relative log2,False,,CAG::glucose|Mg0.02|Na5,RNA
+CAG::MURI_155,caglar2017,Wilke/Barrick (UT Austin),REL606,glucose|Mg0.04|Na5,Mg stress,exponential,0.6890758241732792,,True,True,False,relative log2,False,,CAG::glucose|Mg0.04|Na5,RNA
+CAG::MURI_156,caglar2017,Wilke/Barrick (UT Austin),REL606,glucose|Mg0.08|Na5,Mg stress,exponential,0.7049653839255363,,True,True,False,relative log2,False,,CAG::glucose|Mg0.08|Na5,RNA
+CAG::MURI_157,caglar2017,Wilke/Barrick (UT Austin),REL606,glucose|Mg0.005|Na5,Mg stress,stationary,,,False,True,False,relative log2,False,,CAG::glucose|Mg0.005|Na5,RNA
+CAG::MURI_158,caglar2017,Wilke/Barrick (UT Austin),REL606,glucose|Mg0.01|Na5,Mg stress,stationary,,,False,True,False,relative log2,False,,CAG::glucose|Mg0.01|Na5,RNA
+CAG::MURI_159,caglar2017,Wilke/Barrick (UT Austin),REL606,glucose|Mg0.02|Na5,Mg stress,stationary,,,False,True,False,relative log2,False,,CAG::glucose|Mg0.02|Na5,RNA
+CAG::MURI_160,caglar2017,Wilke/Barrick (UT Austin),REL606,glucose|Mg0.04|Na5,Mg stress,stationary,,,False,True,False,relative log2,False,,CAG::glucose|Mg0.04|Na5,RNA
+CAG::MURI_161,caglar2017,Wilke/Barrick (UT Austin),REL606,glucose|Mg0.08|Na5,Mg stress,stationary,,,False,True,False,relative log2,False,,CAG::glucose|Mg0.08|Na5,RNA
+CAG::MURI_162,caglar2017,Wilke/Barrick (UT Austin),REL606,glucose|Mg0.005|Na5,Mg stress,exponential,0.6010457321379689,,True,True,False,relative log2,False,,CAG::glucose|Mg0.005|Na5,RNA
+CAG::MURI_163,caglar2017,Wilke/Barrick (UT Austin),REL606,glucose|Mg0.01|Na5,Mg stress,exponential,0.6465613096284495,,True,True,False,relative log2,False,,CAG::glucose|Mg0.01|Na5,RNA
+CAG::MURI_164,caglar2017,Wilke/Barrick (UT Austin),REL606,glucose|Mg0.02|Na5,Mg stress,exponential,0.6625176762697375,,True,True,False,relative log2,False,,CAG::glucose|Mg0.02|Na5,RNA
+CAG::MURI_165,caglar2017,Wilke/Barrick (UT Austin),REL606,glucose|Mg0.04|Na5,Mg stress,exponential,0.6890758241732792,,True,True,False,relative log2,False,,CAG::glucose|Mg0.04|Na5,RNA
+CAG::MURI_166,caglar2017,Wilke/Barrick (UT Austin),REL606,glucose|Mg0.08|Na5,Mg stress,exponential,0.7049653839255363,,True,True,False,relative log2,False,,CAG::glucose|Mg0.08|Na5,RNA
+CAG::MURI_167,caglar2017,Wilke/Barrick (UT Austin),REL606,glucose|Mg0.005|Na5,Mg stress,stationary,,,False,True,False,relative log2,False,,CAG::glucose|Mg0.005|Na5,RNA
+CAG::MURI_168,caglar2017,Wilke/Barrick (UT Austin),REL606,glucose|Mg0.01|Na5,Mg stress,stationary,,,False,True,False,relative log2,False,,CAG::glucose|Mg0.01|Na5,RNA
+CAG::MURI_169,caglar2017,Wilke/Barrick (UT Austin),REL606,glucose|Mg0.02|Na5,Mg stress,stationary,,,False,True,False,relative log2,False,,CAG::glucose|Mg0.02|Na5,RNA
+CAG::MURI_170,caglar2017,Wilke/Barrick (UT Austin),REL606,glucose|Mg0.04|Na5,Mg stress,stationary,,,False,True,False,relative log2,False,,CAG::glucose|Mg0.04|Na5,RNA
+CAG::MURI_171,caglar2017,Wilke/Barrick (UT Austin),REL606,glucose|Mg0.08|Na5,Mg stress,stationary,,,False,True,False,relative log2,False,,CAG::glucose|Mg0.08|Na5,RNA
+p1k_00003,precise1k,SBRG:Fur,MG1655,fur|wt_dpd,study:Fur,exponential,0.0,,True,True,False,,False,No,P1K::fur|wt_dpd,RNA
+p1k_00004,precise1k,SBRG:Fur,MG1655,fur|wt_dpd,study:Fur,exponential,0.0,,True,True,False,,False,No,P1K::fur|wt_dpd,RNA
+p1k_00005,precise1k,SBRG:Fur,MG1655,fur|wt_fe,study:Fur,exponential,1.06,,True,True,False,,False,No,P1K::fur|wt_fe,RNA
+p1k_00006,precise1k,SBRG:Fur,MG1655,fur|wt_fe,study:Fur,exponential,1.06,,True,True,False,,False,No,P1K::fur|wt_fe,RNA
+p1k_00007,precise1k,SBRG:Fur,MG1655,fur|delfur_dpd,study:Fur,exponential,0.0,,True,True,False,,False,No,P1K::fur|delfur_dpd,RNA
+p1k_00008,precise1k,SBRG:Fur,MG1655,fur|delfur_dpd,study:Fur,exponential,0.0,,True,True,False,,False,No,P1K::fur|delfur_dpd,RNA
+p1k_00009,precise1k,SBRG:Fur,MG1655,fur|delfur_fe2,study:Fur,exponential,0.62,,True,True,False,,False,No,P1K::fur|delfur_fe2,RNA
+p1k_00010,precise1k,SBRG:Fur,MG1655,fur|delfur_fe2,study:Fur,exponential,0.62,,True,True,False,,False,No,P1K::fur|delfur_fe2,RNA
+p1k_00019,precise1k,SBRG:Oxidative,MG1655,oxidative|wt_pq,study:Oxidative,exponential,0.0,,True,True,False,,False,No,P1K::oxidative|wt_pq,RNA
+p1k_00020,precise1k,SBRG:Oxidative,MG1655,oxidative|wt_pq,study:Oxidative,exponential,0.0,,True,True,False,,False,No,P1K::oxidative|wt_pq,RNA
+p1k_00021,precise1k,SBRG:Oxidative,MG1655,oxidative|deloxyr_pq,study:Oxidative,exponential,0.0,,True,True,False,,False,No,P1K::oxidative|deloxyr_pq,RNA
+p1k_00022,precise1k,SBRG:Oxidative,MG1655,oxidative|deloxyr_pq,study:Oxidative,exponential,0.0,,True,True,False,,False,No,P1K::oxidative|deloxyr_pq,RNA
+p1k_00023,precise1k,SBRG:Oxidative,MG1655,oxidative|delsoxr_pq,study:Oxidative,exponential,0.0,,True,True,False,,False,No,P1K::oxidative|delsoxr_pq,RNA
+p1k_00024,precise1k,SBRG:Oxidative,MG1655,oxidative|delsoxr_pq,study:Oxidative,exponential,0.0,,True,True,False,,False,No,P1K::oxidative|delsoxr_pq,RNA
+p1k_00025,precise1k,SBRG:Oxidative,MG1655,oxidative|delsoxs_pq,study:Oxidative,exponential,0.0,,True,True,False,,False,No,P1K::oxidative|delsoxs_pq,RNA
+p1k_00026,precise1k,SBRG:Oxidative,MG1655,oxidative|delsoxs_pq,study:Oxidative,exponential,0.0,,True,True,False,,False,No,P1K::oxidative|delsoxs_pq,RNA
+p1k_00056,precise1k,SBRG:Omics,BW25113,omics|bw_ac,study:Omics,exponential,0.2,,True,True,False,,False,No,P1K::omics|bw_ac,RNA
+p1k_00057,precise1k,SBRG:Omics,BW25113,omics|bw_ac,study:Omics,exponential,0.2,,True,True,False,,False,No,P1K::omics|bw_ac,RNA
+p1k_00058,precise1k,SBRG:Omics,BW25113,omics|bw_fum,study:Omics,exponential,0.31,,True,True,False,,False,No,P1K::omics|bw_fum,RNA
+p1k_00059,precise1k,SBRG:Omics,BW25113,omics|bw_fum,study:Omics,exponential,0.31,,True,True,False,,False,No,P1K::omics|bw_fum,RNA
+p1k_00060,precise1k,SBRG:Omics,BW25113,omics|bw_glc,study:Omics,exponential,0.61,,True,True,False,,False,No,P1K::omics|bw_glc,RNA
+p1k_00061,precise1k,SBRG:Omics,BW25113,omics|bw_glc,study:Omics,exponential,0.61,,True,True,False,,False,No,P1K::omics|bw_glc,RNA
+p1k_00062,precise1k,SBRG:Omics,BW25113,omics|bw_pyr,study:Omics,exponential,0.37,,True,True,False,,False,No,P1K::omics|bw_pyr,RNA
+p1k_00063,precise1k,SBRG:Omics,BW25113,omics|bw_pyr,study:Omics,exponential,0.37,,True,True,False,,False,No,P1K::omics|bw_pyr,RNA
+p1k_00064,precise1k,SBRG:OmpR,MG1655,ompr|wt_nacl,study:OmpR,exponential,0.0,,True,True,False,,False,No,P1K::ompr|wt_nacl,RNA
+p1k_00065,precise1k,SBRG:OmpR,MG1655,ompr|wt_nacl,study:OmpR,exponential,0.0,,True,True,False,,False,No,P1K::ompr|wt_nacl,RNA
+p1k_00066,precise1k,SBRG:OmpR,BW25113,ompr|bw_delompr_nacl,study:OmpR,exponential,0.0,,True,True,False,,False,No,P1K::ompr|bw_delompr_nacl,RNA
+p1k_00067,precise1k,SBRG:OmpR,BW25113,ompr|bw_delompr_nacl,study:OmpR,exponential,0.0,,True,True,False,,False,No,P1K::ompr|bw_delompr_nacl,RNA
+p1k_00082,precise1k,SBRG:Cra/Crp,MG1655,cra_crp|wt_ac,study:Cra/Crp,exponential,0.25,,True,True,False,,False,No,P1K::cra_crp|wt_ac,RNA
+p1k_00083,precise1k,SBRG:Cra/Crp,MG1655,cra_crp|wt_ac,study:Cra/Crp,exponential,0.25,,True,True,False,,False,No,P1K::cra_crp|wt_ac,RNA
+p1k_00084,precise1k,SBRG:Cra/Crp,MG1655,cra_crp|wt_fru,study:Cra/Crp,exponential,0.53,,True,True,False,,False,No,P1K::cra_crp|wt_fru,RNA
+p1k_00085,precise1k,SBRG:Cra/Crp,MG1655,cra_crp|wt_fru,study:Cra/Crp,exponential,0.53,,True,True,False,,False,No,P1K::cra_crp|wt_fru,RNA
+p1k_00086,precise1k,SBRG:Cra/Crp,MG1655,cra_crp|delcra_ac,study:Cra/Crp,exponential,0.08,,True,True,False,,False,No,P1K::cra_crp|delcra_ac,RNA
+p1k_00087,precise1k,SBRG:Cra/Crp,MG1655,cra_crp|delcra_ac,study:Cra/Crp,exponential,0.08,,True,True,False,,False,No,P1K::cra_crp|delcra_ac,RNA
+p1k_00088,precise1k,SBRG:Cra/Crp,MG1655,cra_crp|delcra_fru,study:Cra/Crp,exponential,0.69,,True,True,False,,False,No,P1K::cra_crp|delcra_fru,RNA
+p1k_00089,precise1k,SBRG:Cra/Crp,MG1655,cra_crp|delcra_fru,study:Cra/Crp,exponential,0.69,,True,True,False,,False,No,P1K::cra_crp|delcra_fru,RNA
+p1k_00090,precise1k,SBRG:Cra/Crp,MG1655,cra_crp|delcra_glc,study:Cra/Crp,exponential,0.67,,True,True,False,,False,No,P1K::cra_crp|delcra_glc,RNA
+p1k_00091,precise1k,SBRG:Cra/Crp,MG1655,cra_crp|delcra_glc,study:Cra/Crp,exponential,0.67,,True,True,False,,False,No,P1K::cra_crp|delcra_glc,RNA
+p1k_00094,precise1k,SBRG:RpoB Knock-in,MG1655,rpoB|wt_lb,study:RpoB Knock-in,exponential,1.42,,True,True,False,,False,No,P1K::rpoB|wt_lb,RNA
+p1k_00095,precise1k,SBRG:RpoB Knock-in,MG1655,rpoB|wt_lb,study:RpoB Knock-in,exponential,1.42,,True,True,False,,False,No,P1K::rpoB|wt_lb,RNA
+p1k_00098,precise1k,SBRG:RpoB Knock-in,MG1655,rpoB|rpoBE546V_lb,study:RpoB Knock-in,exponential,1.34,,True,True,False,,False,No,P1K::rpoB|rpoBE546V_lb,RNA
+p1k_00099,precise1k,SBRG:RpoB Knock-in,MG1655,rpoB|rpoBE546V_lb,study:RpoB Knock-in,exponential,1.34,,True,True,False,,False,No,P1K::rpoB|rpoBE546V_lb,RNA
+p1k_00100,precise1k,SBRG:RpoB Knock-in,MG1655,rpoB|rpoBE546V_glc,study:RpoB Knock-in,exponential,0.85,,True,True,False,,False,No,P1K::rpoB|rpoBE546V_glc,RNA
+p1k_00101,precise1k,SBRG:RpoB Knock-in,MG1655,rpoB|rpoBE672K_glc,study:RpoB Knock-in,exponential,0.88,,True,True,False,,False,No,P1K::rpoB|rpoBE672K_glc,RNA
+p1k_00102,precise1k,SBRG:RpoB Knock-in,MG1655,rpoB|rpoBE672K_glc,study:RpoB Knock-in,exponential,0.88,,True,True,False,,False,No,P1K::rpoB|rpoBE672K_glc,RNA
+p1k_00103,precise1k,SBRG:RpoB Knock-in,MG1655,rpoB|rpoBE672K_lb,study:RpoB Knock-in,exponential,1.4,,True,True,False,,False,No,P1K::rpoB|rpoBE672K_lb,RNA
+p1k_00104,precise1k,SBRG:RpoB Knock-in,MG1655,rpoB|rpoBE672K_lb,study:RpoB Knock-in,exponential,1.4,,True,True,False,,False,No,P1K::rpoB|rpoBE672K_lb,RNA
+p1k_00125,precise1k,SBRG:Glucose Evolution,MG1655,glu|glu_ale3,study:Glucose Evolution,exponential,1.01,,True,True,False,,False,Endpoint,P1K::glu|glu_ale3,RNA
+p1k_00126,precise1k,SBRG:Glucose Evolution,MG1655,glu|glu_ale4,study:Glucose Evolution,exponential,0.98,,True,True,False,,False,Endpoint,P1K::glu|glu_ale4,RNA
+p1k_00127,precise1k,SBRG:Glucose Evolution,MG1655,glu|glu_ale5,study:Glucose Evolution,exponential,1.01,,True,True,False,,False,Endpoint,P1K::glu|glu_ale5,RNA
+p1k_00128,precise1k,SBRG:Glucose Evolution,MG1655,glu|glu_ale6,study:Glucose Evolution,exponential,1.0,,True,True,False,,False,Endpoint,P1K::glu|glu_ale6,RNA
+p1k_00129,precise1k,SBRG:Glucose Evolution,MG1655,glu|glu_ale8,study:Glucose Evolution,exponential,0.99,,True,True,False,,False,Endpoint,P1K::glu|glu_ale8,RNA
+p1k_00130,precise1k,SBRG:Glucose Evolution,MG1655,glu|glu_ale9,study:Glucose Evolution,exponential,1.01,,True,True,False,,False,Endpoint,P1K::glu|glu_ale9,RNA
+p1k_00131,precise1k,SBRG:Glucose Evolution,MG1655,glu|glu_ale10,study:Glucose Evolution,exponential,1.02,,True,True,False,,False,Endpoint,P1K::glu|glu_ale10,RNA
+p1k_00132,precise1k,SBRG:42C Evolution,MG1655,42c|wt_42c,study:42C Evolution,exponential,0.82,,True,True,False,,False,No,P1K::42c|wt_42c,RNA
+p1k_00133,precise1k,SBRG:42C Evolution,MG1655,42c|42c_ale1,study:42C Evolution,exponential,0.95,,True,True,False,,False,Endpoint,P1K::42c|42c_ale1,RNA
+p1k_00134,precise1k,SBRG:42C Evolution,MG1655,42c|42c_ale2,study:42C Evolution,exponential,0.97,,True,True,False,,False,Endpoint,P1K::42c|42c_ale2,RNA
+p1k_00135,precise1k,SBRG:42C Evolution,MG1655,42c|42c_ale3,study:42C Evolution,exponential,0.92,,True,True,False,,False,Endpoint,P1K::42c|42c_ale3,RNA
+p1k_00136,precise1k,SBRG:42C Evolution,MG1655,42c|42c_ale4,study:42C Evolution,exponential,1.03,,True,True,False,,False,Endpoint,P1K::42c|42c_ale4,RNA
+p1k_00137,precise1k,SBRG:42C Evolution,MG1655,42c|42c_ale5,study:42C Evolution,exponential,0.94,,True,True,False,,False,Endpoint,P1K::42c|42c_ale5,RNA
+p1k_00138,precise1k,SBRG:42C Evolution,MG1655,42c|42c_ale6,study:42C Evolution,exponential,0.97,,True,True,False,,False,Endpoint,P1K::42c|42c_ale6,RNA
+p1k_00139,precise1k,SBRG:42C Evolution,MG1655,42c|42c_ale8,study:42C Evolution,exponential,0.95,,True,True,False,,False,Endpoint,P1K::42c|42c_ale8,RNA
+p1k_00140,precise1k,SBRG:42C Evolution,MG1655,42c|42c_ale9,study:42C Evolution,exponential,0.92,,True,True,False,,False,Endpoint,P1K::42c|42c_ale9,RNA
+p1k_00141,precise1k,SBRG:42C Evolution,MG1655,42c|42c_ale10,study:42C Evolution,exponential,0.98,,True,True,False,,False,Endpoint,P1K::42c|42c_ale10,RNA
+p1k_00142,precise1k,SBRG:Substrate-switching Evolution,MG1655,ssw|wt_ac,study:Substrate-switching Evolution,exponential,0.27,,True,True,False,,False,No,P1K::ssw|wt_ac,RNA
+p1k_00143,precise1k,SBRG:Substrate-switching Evolution,MG1655,ssw|wt_glc,study:Substrate-switching Evolution,exponential,0.73,,True,True,False,,False,No,P1K::ssw|wt_glc,RNA
+p1k_00144,precise1k,SBRG:Substrate-switching Evolution,MG1655,ssw|wt_glyc,study:Substrate-switching Evolution,exponential,0.45,,True,True,False,,False,No,P1K::ssw|wt_glyc,RNA
+p1k_00145,precise1k,SBRG:Substrate-switching Evolution,MG1655,ssw|wt_xyl,study:Substrate-switching Evolution,exponential,0.55,,True,True,False,,False,No,P1K::ssw|wt_xyl,RNA
+p1k_00146,precise1k,SBRG:Substrate-switching Evolution,MG1655,ssw|glc_ale1,study:Substrate-switching Evolution,exponential,0.96,,True,True,False,,False,Endpoint,P1K::ssw|glc_ale1,RNA
+p1k_00147,precise1k,SBRG:Substrate-switching Evolution,MG1655,ssw|glc_ale2,study:Substrate-switching Evolution,exponential,0.99,,True,True,False,,False,Endpoint,P1K::ssw|glc_ale2,RNA
+p1k_00148,precise1k,SBRG:Substrate-switching Evolution,MG1655,ssw|glc_ale3,study:Substrate-switching Evolution,exponential,0.97,,True,True,False,,False,Endpoint,P1K::ssw|glc_ale3,RNA
+p1k_00149,precise1k,SBRG:Substrate-switching Evolution,MG1655,ssw|glyc_ale1,study:Substrate-switching Evolution,exponential,0.73,,True,True,False,,False,Endpoint,P1K::ssw|glyc_ale1,RNA
+p1k_00150,precise1k,SBRG:Substrate-switching Evolution,MG1655,ssw|glyc_ale2,study:Substrate-switching Evolution,exponential,0.76,,True,True,False,,False,Endpoint,P1K::ssw|glyc_ale2,RNA
+p1k_00151,precise1k,SBRG:Substrate-switching Evolution,MG1655,ssw|xyl_ale1,study:Substrate-switching Evolution,exponential,0.76,,True,True,False,,False,Endpoint,P1K::ssw|xyl_ale1,RNA
+p1k_00152,precise1k,SBRG:Substrate-switching Evolution,MG1655,ssw|xyl_ale2,study:Substrate-switching Evolution,exponential,0.74,,True,True,False,,False,Endpoint,P1K::ssw|xyl_ale2,RNA
+p1k_00153,precise1k,SBRG:Substrate-switching Evolution,MG1655,ssw|xyl_ale3,study:Substrate-switching Evolution,exponential,0.71,,True,True,False,,False,Endpoint,P1K::ssw|xyl_ale3,RNA
+p1k_00154,precise1k,SBRG:Substrate-switching Evolution,MG1655,ssw|glc_ac_ac2,study:Substrate-switching Evolution,exponential,0.39,,True,True,False,,False,Endpoint,P1K::ssw|glc_ac_ac2,RNA
+p1k_00155,precise1k,SBRG:Substrate-switching Evolution,MG1655,ssw|glc_ac_glc1,study:Substrate-switching Evolution,exponential,0.89,,True,True,False,,False,Endpoint,P1K::ssw|glc_ac_glc1,RNA
+p1k_00157,precise1k,SBRG:Substrate-switching Evolution,MG1655,ssw|glc_glyc_glc,study:Substrate-switching Evolution,exponential,0.93,,True,True,False,,False,Endpoint,P1K::ssw|glc_glyc_glc,RNA
+p1k_00158,precise1k,SBRG:Substrate-switching Evolution,MG1655,ssw|glc_glyc_glyc,study:Substrate-switching Evolution,exponential,0.85,,True,True,False,,False,Endpoint,P1K::ssw|glc_glyc_glyc,RNA
+p1k_00159,precise1k,SBRG:Substrate-switching Evolution,MG1655,ssw|glc_xyl_glc,study:Substrate-switching Evolution,exponential,0.96,,True,True,False,,False,Endpoint,P1K::ssw|glc_xyl_glc,RNA
+p1k_00160,precise1k,SBRG:Substrate-switching Evolution,MG1655,ssw|glc_xyl_xyl,study:Substrate-switching Evolution,exponential,0.75,,True,True,False,,False,Endpoint,P1K::ssw|glc_xyl_xyl,RNA
+p1k_00161,precise1k,SBRG:ICA,MG1655,ica|wt_glc,study:ICA,exponential,0.58,,True,True,False,,False,No,P1K::ica|wt_glc,RNA
+p1k_00162,precise1k,SBRG:ICA,MG1655,ica|wt_glc,study:ICA,exponential,0.58,,True,True,False,,False,No,P1K::ica|wt_glc,RNA
+p1k_00163,precise1k,SBRG:ICA,MG1655,ica|wt_glc,study:ICA,exponential,0.66,,True,True,False,,False,No,P1K::ica|wt_glc,RNA
+p1k_00164,precise1k,SBRG:ICA,MG1655,ica|wt_glc,study:ICA,exponential,0.66,,True,True,False,,False,No,P1K::ica|wt_glc,RNA
+p1k_00165,precise1k,SBRG:ICA,MG1655,ica|arg_sbt,study:ICA,exponential,0.27,,True,True,False,,False,No,P1K::ica|arg_sbt,RNA
+p1k_00166,precise1k,SBRG:ICA,MG1655,ica|arg_sbt,study:ICA,exponential,0.27,,True,True,False,,False,No,P1K::ica|arg_sbt,RNA
+p1k_00167,precise1k,SBRG:ICA,MG1655,ica|cytd_rib,study:ICA,exponential,0.31,,True,True,False,,False,No,P1K::ica|cytd_rib,RNA
+p1k_00168,precise1k,SBRG:ICA,MG1655,ica|cytd_rib,study:ICA,exponential,0.31,,True,True,False,,False,No,P1K::ica|cytd_rib,RNA
+p1k_00169,precise1k,SBRG:ICA,MG1655,ica|gth,study:ICA,exponential,0.07,,True,True,False,,False,No,P1K::ica|gth,RNA
+p1k_00170,precise1k,SBRG:ICA,MG1655,ica|gth,study:ICA,exponential,0.07,,True,True,False,,False,No,P1K::ica|gth,RNA
+p1k_00171,precise1k,SBRG:ICA,MG1655,ica|leu_glcr,study:ICA,exponential,0.29,,True,True,False,,False,No,P1K::ica|leu_glcr,RNA
+p1k_00172,precise1k,SBRG:ICA,MG1655,ica|leu_glcr,study:ICA,exponential,0.29,,True,True,False,,False,No,P1K::ica|leu_glcr,RNA
+p1k_00173,precise1k,SBRG:ICA,MG1655,ica|met_glc,study:ICA,exponential,0.74,,True,True,False,,False,No,P1K::ica|met_glc,RNA
+p1k_00174,precise1k,SBRG:ICA,MG1655,ica|met_glc,study:ICA,exponential,0.74,,True,True,False,,False,No,P1K::ica|met_glc,RNA
+p1k_00175,precise1k,SBRG:ICA,MG1655,ica|no3_anaero,study:ICA,exponential,0.35,,True,True,False,,False,No,P1K::ica|no3_anaero,RNA
+p1k_00176,precise1k,SBRG:ICA,MG1655,ica|no3_anaero,study:ICA,exponential,0.35,,True,True,False,,False,No,P1K::ica|no3_anaero,RNA
+p1k_00177,precise1k,SBRG:ICA,MG1655,ica|phe_acgam,study:ICA,exponential,0.63,,True,True,False,,False,No,P1K::ica|phe_acgam,RNA
+p1k_00178,precise1k,SBRG:ICA,MG1655,ica|phe_acgam,study:ICA,exponential,0.63,,True,True,False,,False,No,P1K::ica|phe_acgam,RNA
+p1k_00179,precise1k,SBRG:ICA,MG1655,ica|thm_gal,study:ICA,exponential,0.34,,True,True,False,,False,No,P1K::ica|thm_gal,RNA
+p1k_00180,precise1k,SBRG:ICA,MG1655,ica|thm_gal,study:ICA,exponential,0.34,,True,True,False,,False,No,P1K::ica|thm_gal,RNA
+p1k_00181,precise1k,SBRG:ICA,MG1655,ica|tyr_glcn,study:ICA,exponential,0.57,,True,True,False,,False,No,P1K::ica|tyr_glcn,RNA
+p1k_00182,precise1k,SBRG:ICA,MG1655,ica|tyr_glcn,study:ICA,exponential,0.57,,True,True,False,,False,No,P1K::ica|tyr_glcn,RNA
+p1k_00183,precise1k,SBRG:ICA,MG1655,ica|ura_pyr,study:ICA,exponential,0.27,,True,True,False,,False,No,P1K::ica|ura_pyr,RNA
+p1k_00184,precise1k,SBRG:ICA,MG1655,ica|ura_pyr,study:ICA,exponential,0.27,,True,True,False,,False,No,P1K::ica|ura_pyr,RNA
+p1k_00185,precise1k,SBRG:ICA,MG1655,ica|wt_glc,study:ICA,exponential,0.63,,True,True,False,,False,No,P1K::ica|wt_glc,RNA
+p1k_00186,precise1k,SBRG:ICA,MG1655,ica|wt_glc,study:ICA,exponential,0.63,,True,True,False,,False,No,P1K::ica|wt_glc,RNA
+p1k_00187,precise1k,SBRG:ICA,BW25113,ica|bw_delpurR_cytd,study:ICA,exponential,0.66,,True,True,False,,False,No,P1K::ica|bw_delpurR_cytd,RNA
+p1k_00188,precise1k,SBRG:ICA,BW25113,ica|bw_delpurR_cytd,study:ICA,exponential,0.66,,True,True,False,,False,No,P1K::ica|bw_delpurR_cytd,RNA
+p1k_00189,precise1k,SBRG:ICA,MG1655,ica|ade_glc,study:ICA,exponential,0.78,,True,True,False,,False,No,P1K::ica|ade_glc,RNA
+p1k_00190,precise1k,SBRG:ICA,MG1655,ica|ade_glc,study:ICA,exponential,0.78,,True,True,False,,False,No,P1K::ica|ade_glc,RNA
+p1k_00191,precise1k,SBRG:yTF,MG1655,ytf|wt_glc,study:yTF,exponential,0.69,,True,True,False,,False,No,P1K::ytf|wt_glc,RNA
+p1k_00192,precise1k,SBRG:yTF,MG1655,ytf|wt_glc,study:yTF,exponential,0.68,,True,True,False,,False,No,P1K::ytf|wt_glc,RNA
+p1k_00193,precise1k,SBRG:yTF,MG1655,ytf|delyafC,study:yTF,exponential,0.66,,True,True,False,,False,No,P1K::ytf|delyafC,RNA
+p1k_00194,precise1k,SBRG:yTF,MG1655,ytf|delyafC,study:yTF,exponential,0.66,,True,True,False,,False,No,P1K::ytf|delyafC,RNA
+p1k_00195,precise1k,SBRG:yTF,MG1655,ytf|delyeiE,study:yTF,exponential,0.68,,True,True,False,,False,No,P1K::ytf|delyeiE,RNA
+p1k_00196,precise1k,SBRG:yTF,MG1655,ytf|delyeiE,study:yTF,exponential,0.67,,True,True,False,,False,No,P1K::ytf|delyeiE,RNA
+p1k_00197,precise1k,SBRG:yTF,MG1655,ytf|delyiaJ,study:yTF,exponential,0.66,,True,True,False,,False,No,P1K::ytf|delyiaJ,RNA
+p1k_00198,precise1k,SBRG:yTF,MG1655,ytf|delyiaJ,study:yTF,exponential,0.66,,True,True,False,,False,No,P1K::ytf|delyiaJ,RNA
+p1k_00199,precise1k,SBRG:yTF,MG1655,ytf|delyieP,study:yTF,exponential,0.67,,True,True,False,,False,No,P1K::ytf|delyieP,RNA
+p1k_00200,precise1k,SBRG:yTF,MG1655,ytf|delyieP,study:yTF,exponential,0.66,,True,True,False,,False,No,P1K::ytf|delyieP,RNA
+p1k_00201,precise1k,SBRG:yTF,MG1655,ytf|wt_ph5,study:yTF,exponential,0.49,,True,True,False,,False,No,P1K::ytf|wt_ph5,RNA
+p1k_00202,precise1k,SBRG:yTF,MG1655,ytf|wt_ph5,study:yTF,exponential,0.48,,True,True,False,,False,No,P1K::ytf|wt_ph5,RNA
+p1k_00203,precise1k,SBRG:yTF,MG1655,ytf|wt_ph8,study:yTF,exponential,0.65,,True,True,False,,False,No,P1K::ytf|wt_ph8,RNA
+p1k_00204,precise1k,SBRG:yTF,MG1655,ytf|wt_ph8,study:yTF,exponential,0.65,,True,True,False,,False,No,P1K::ytf|wt_ph8,RNA
+p1k_00205,precise1k,SBRG:yTF,MG1655,ytf|delybaO,study:yTF,exponential,0.62,,True,True,False,,False,No,P1K::ytf|delybaO,RNA
+p1k_00206,precise1k,SBRG:yTF,MG1655,ytf|delybaO,study:yTF,exponential,0.62,,True,True,False,,False,No,P1K::ytf|delybaO,RNA
+p1k_00207,precise1k,SBRG:yTF,MG1655,ytf|delybaQ,study:yTF,exponential,0.65,,True,True,False,,False,No,P1K::ytf|delybaQ,RNA
+p1k_00208,precise1k,SBRG:yTF,MG1655,ytf|delybaQ,study:yTF,exponential,0.66,,True,True,False,,False,No,P1K::ytf|delybaQ,RNA
+p1k_00209,precise1k,SBRG:yTF,MG1655,ytf|delybiH,study:yTF,exponential,0.66,,True,True,False,,False,No,P1K::ytf|delybiH,RNA
+p1k_00210,precise1k,SBRG:yTF,MG1655,ytf|delybiH,study:yTF,exponential,0.67,,True,True,False,,False,No,P1K::ytf|delybiH,RNA
+p1k_00211,precise1k,SBRG:yTF,MG1655,ytf|delydcI_ph5,study:yTF,exponential,0.38,,True,True,False,,False,No,P1K::ytf|delydcI_ph5,RNA
+p1k_00212,precise1k,SBRG:yTF,MG1655,ytf|delydcI_ph5,study:yTF,exponential,0.39,,True,True,False,,False,No,P1K::ytf|delydcI_ph5,RNA
+p1k_00213,precise1k,SBRG:yTF,MG1655,ytf|delydcI_ph8,study:yTF,exponential,0.52,,True,True,False,,False,No,P1K::ytf|delydcI_ph8,RNA
+p1k_00214,precise1k,SBRG:yTF,MG1655,ytf|delydcI_ph8,study:yTF,exponential,0.52,,True,True,False,,False,No,P1K::ytf|delydcI_ph8,RNA
+p1k_00215,precise1k,SBRG:yTF,MG1655,ytf|delyddM,study:yTF,exponential,0.65,,True,True,False,,False,No,P1K::ytf|delyddM,RNA
+p1k_00216,precise1k,SBRG:yTF,MG1655,ytf|delyddM,study:yTF,exponential,0.65,,True,True,False,,False,No,P1K::ytf|delyddM,RNA
+p1k_00217,precise1k,SBRG:yTF,MG1655,ytf|delyheO,study:yTF,exponential,0.66,,True,True,False,,False,No,P1K::ytf|delyheO,RNA
+p1k_00218,precise1k,SBRG:yTF,MG1655,ytf|delyheO,study:yTF,exponential,0.65,,True,True,False,,False,No,P1K::ytf|delyheO,RNA
+p1k_00221,precise1k,SBRG:False Positives,BW25113,fps|fps_thrA_ale1,study:False Positives,exponential,0.54,,True,True,False,,False,Endpoint,P1K::fps|fps_thrA_ale1,RNA
+p1k_00222,precise1k,SBRG:False Positives,BW25113,fps|fps_thrA_ale1,study:False Positives,exponential,0.54,,True,True,False,,False,Endpoint,P1K::fps|fps_thrA_ale1,RNA
+p1k_00223,precise1k,SBRG:False Positives,BW25113,fps|fps_thrA_ale2,study:False Positives,exponential,0.52,,True,True,False,,False,Endpoint,P1K::fps|fps_thrA_ale2,RNA
+p1k_00224,precise1k,SBRG:False Positives,BW25113,fps|fps_thrA_ale2,study:False Positives,exponential,0.52,,True,True,False,,False,Endpoint,P1K::fps|fps_thrA_ale2,RNA
+p1k_00225,precise1k,SBRG:False Positives,BW25113,fps|fps_serB_ale1,study:False Positives,exponential,0.5,,True,True,False,,False,Endpoint,P1K::fps|fps_serB_ale1,RNA
+p1k_00226,precise1k,SBRG:False Positives,BW25113,fps|fps_serB_ale1,study:False Positives,exponential,0.5,,True,True,False,,False,Endpoint,P1K::fps|fps_serB_ale1,RNA
+p1k_00227,precise1k,SBRG:False Positives,BW25113,fps|fps_serB_ale4,study:False Positives,exponential,0.5,,True,True,False,,False,Endpoint,P1K::fps|fps_serB_ale4,RNA
+p1k_00228,precise1k,SBRG:False Positives,BW25113,fps|fps_serB_ale4,study:False Positives,exponential,0.5,,True,True,False,,False,Endpoint,P1K::fps|fps_serB_ale4,RNA
+p1k_00229,precise1k,SBRG:False Positives,BW25113,fps|fps_ptsI_ale1,study:False Positives,exponential,0.41,,True,True,False,,False,Endpoint,P1K::fps|fps_ptsI_ale1,RNA
+p1k_00230,precise1k,SBRG:False Positives,BW25113,fps|fps_ptsI_ale1,study:False Positives,exponential,0.41,,True,True,False,,False,Endpoint,P1K::fps|fps_ptsI_ale1,RNA
+p1k_00231,precise1k,SBRG:False Positives,BW25113,fps|fps_ptsI_ale3,study:False Positives,exponential,0.39,,True,True,False,,False,Endpoint,P1K::fps|fps_ptsI_ale3,RNA
+p1k_00232,precise1k,SBRG:False Positives,BW25113,fps|fps_ptsI_ale3,study:False Positives,exponential,0.39,,True,True,False,,False,Endpoint,P1K::fps|fps_ptsI_ale3,RNA
+p1k_00233,precise1k,SBRG:Enzyme Promiscuity,MG1655,pal|lyx_ale2_f6,study:Enzyme Promiscuity,exponential,0.25,,True,True,False,,False,Midpoint,P1K::pal|lyx_ale2_f6,RNA
+p1k_00234,precise1k,SBRG:Enzyme Promiscuity,MG1655,pal|lyx_ale2,study:Enzyme Promiscuity,exponential,0.45,,True,True,False,,False,Endpoint,P1K::pal|lyx_ale2,RNA
+p1k_00235,precise1k,SBRG:Enzyme Promiscuity,MG1655,pal|lyx_ale2,study:Enzyme Promiscuity,exponential,0.45,,True,True,False,,False,Endpoint,P1K::pal|lyx_ale2,RNA
+p1k_00236,precise1k,SBRG:Enzyme Promiscuity,MG1655,pal|lyx_ale4,study:Enzyme Promiscuity,exponential,0.53,,True,True,False,,False,Endpoint,P1K::pal|lyx_ale4,RNA
+p1k_00237,precise1k,SBRG:Enzyme Promiscuity,MG1655,pal|lyx_ale4,study:Enzyme Promiscuity,exponential,0.53,,True,True,False,,False,Endpoint,P1K::pal|lyx_ale4,RNA
+p1k_00238,precise1k,SBRG:Enzyme Promiscuity,MG1655,pal|5drib_ale10_f18,study:Enzyme Promiscuity,exponential,0.3,,True,True,False,,False,Midpoint,P1K::pal|5drib_ale10_f18,RNA
+p1k_00239,precise1k,SBRG:Enzyme Promiscuity,MG1655,pal|5drib_ale10_f18,study:Enzyme Promiscuity,exponential,0.3,,True,True,False,,False,Midpoint,P1K::pal|5drib_ale10_f18,RNA
+p1k_00240,precise1k,SBRG:Enzyme Promiscuity,MG1655,pal|5drib_ale10,study:Enzyme Promiscuity,exponential,0.43,,True,True,False,,False,Endpoint,P1K::pal|5drib_ale10,RNA
+p1k_00241,precise1k,SBRG:Enzyme Promiscuity,MG1655,pal|arab_ale14_f9,study:Enzyme Promiscuity,exponential,0.27,,True,True,False,,False,Midpoint,P1K::pal|arab_ale14_f9,RNA
+p1k_00242,precise1k,SBRG:Enzyme Promiscuity,MG1655,pal|arab_ale14_f9,study:Enzyme Promiscuity,exponential,0.27,,True,True,False,,False,Midpoint,P1K::pal|arab_ale14_f9,RNA
+p1k_00243,precise1k,SBRG:Enzyme Promiscuity,MG1655,pal|arab_ale14,study:Enzyme Promiscuity,exponential,0.42,,True,True,False,,False,Endpoint,P1K::pal|arab_ale14,RNA
+p1k_00244,precise1k,SBRG:Enzyme Promiscuity,MG1655,pal|arab_ale14,study:Enzyme Promiscuity,exponential,0.42,,True,True,False,,False,Endpoint,P1K::pal|arab_ale14,RNA
+p1k_00245,precise1k,SBRG:Enzyme Promiscuity,MG1655,pal|arab_ale16,study:Enzyme Promiscuity,exponential,0.56,,True,True,False,,False,Endpoint,P1K::pal|arab_ale16,RNA
+p1k_00246,precise1k,SBRG:Enzyme Promiscuity,MG1655,pal|arab_ale16,study:Enzyme Promiscuity,exponential,0.56,,True,True,False,,False,Endpoint,P1K::pal|arab_ale16,RNA
+p1k_00247,precise1k,SBRG:Enzyme Promiscuity,MG1655,pal|tartr_ale26_f10,study:Enzyme Promiscuity,exponential,0.16,,True,True,False,,False,Midpoint,P1K::pal|tartr_ale26_f10,RNA
+p1k_00248,precise1k,SBRG:Enzyme Promiscuity,MG1655,pal|tartr_ale26_f10,study:Enzyme Promiscuity,exponential,0.16,,True,True,False,,False,Midpoint,P1K::pal|tartr_ale26_f10,RNA
+p1k_00249,precise1k,SBRG:Enzyme Promiscuity,MG1655,pal|tartr_ale26,study:Enzyme Promiscuity,exponential,0.28,,True,True,False,,False,Endpoint,P1K::pal|tartr_ale26,RNA
+p1k_00250,precise1k,SBRG:Enzyme Promiscuity,MG1655,pal|tartr_ale26,study:Enzyme Promiscuity,exponential,0.28,,True,True,False,,False,Endpoint,P1K::pal|tartr_ale26,RNA
+p1k_00251,precise1k,SBRG:Enzyme Promiscuity,MG1655,pal|tartr_ale28_f10,study:Enzyme Promiscuity,exponential,0.22,,True,True,False,,False,Midpoint,P1K::pal|tartr_ale28_f10,RNA
+p1k_00252,precise1k,SBRG:Enzyme Promiscuity,MG1655,pal|tartr_ale28_f10,study:Enzyme Promiscuity,exponential,0.22,,True,True,False,,False,Midpoint,P1K::pal|tartr_ale28_f10,RNA
+p1k_00253,precise1k,SBRG:Enzyme Promiscuity,MG1655,pal|tartr_ale28,study:Enzyme Promiscuity,exponential,0.41,,True,True,False,,False,Endpoint,P1K::pal|tartr_ale28,RNA
+p1k_00254,precise1k,SBRG:Enzyme Promiscuity,MG1655,pal|tartr_ale28,study:Enzyme Promiscuity,exponential,0.41,,True,True,False,,False,Endpoint,P1K::pal|tartr_ale28,RNA
+p1k_00259,precise1k,SBRG:Pseudogene Repair,MG1655,efeU|menFentC_ale39,study:Pseudogene Repair,exponential,0.98,,True,True,False,,False,Endpoint,P1K::efeU|menFentC_ale39,RNA
+p1k_00260,precise1k,SBRG:Pseudogene Repair,MG1655,efeU|menFentC_ale39,study:Pseudogene Repair,exponential,0.98,,True,True,False,,False,Endpoint,P1K::efeU|menFentC_ale39,RNA
+p1k_00261,precise1k,SBRG:Pseudogene Repair,MG1655,efeU|menFentC_ale29,study:Pseudogene Repair,exponential,0.9,,True,True,False,,False,Endpoint,P1K::efeU|menFentC_ale29,RNA
+p1k_00262,precise1k,SBRG:Pseudogene Repair,MG1655,efeU|menFentC_ale29,study:Pseudogene Repair,exponential,0.9,,True,True,False,,False,Endpoint,P1K::efeU|menFentC_ale29,RNA
+p1k_00263,precise1k,SBRG:Pseudogene Repair,MG1655,efeU|menFentC_ale30,study:Pseudogene Repair,exponential,0.95,,True,True,False,,False,Endpoint,P1K::efeU|menFentC_ale30,RNA
+p1k_00264,precise1k,SBRG:Pseudogene Repair,MG1655,efeU|menFentC_ale30,study:Pseudogene Repair,exponential,0.95,,True,True,False,,False,Endpoint,P1K::efeU|menFentC_ale30,RNA
+p1k_00265,precise1k,SBRG:Pseudogene Repair,MG1655,efeU|menFentCubiC_ale36,study:Pseudogene Repair,exponential,0.58,,True,True,False,,False,Endpoint,P1K::efeU|menFentCubiC_ale36,RNA
+p1k_00266,precise1k,SBRG:Pseudogene Repair,MG1655,efeU|menFentCubiC_ale36,study:Pseudogene Repair,exponential,0.58,,True,True,False,,False,Endpoint,P1K::efeU|menFentCubiC_ale36,RNA
+p1k_00267,precise1k,SBRG:Pseudogene Repair,MG1655,efeU|menFentCubiC_ale37,study:Pseudogene Repair,exponential,0.46,,True,True,False,,False,Endpoint,P1K::efeU|menFentCubiC_ale37,RNA
+p1k_00268,precise1k,SBRG:Pseudogene Repair,MG1655,efeU|menFentCubiC_ale37,study:Pseudogene Repair,exponential,0.46,,True,True,False,,False,Endpoint,P1K::efeU|menFentCubiC_ale37,RNA
+p1k_00269,precise1k,SBRG:Pseudogene Repair,MG1655,efeU|menFentCubiC_ale38,study:Pseudogene Repair,exponential,0.58,,True,True,False,,False,Endpoint,P1K::efeU|menFentCubiC_ale38,RNA
+p1k_00270,precise1k,SBRG:Pseudogene Repair,MG1655,efeU|menFentCubiC_ale38,study:Pseudogene Repair,exponential,0.58,,True,True,False,,False,Endpoint,P1K::efeU|menFentCubiC_ale38,RNA
+p1k_00271,precise1k,SBRG:Miscellaneous #2,MG1655,misc2|salc_glc,study:Miscellaneous #2,exponential,0.22,,True,True,False,,False,No,P1K::misc2|salc_glc,RNA
+p1k_00272,precise1k,SBRG:Miscellaneous #2,MG1655,misc2|salc_glc,study:Miscellaneous #2,exponential,0.22,,True,True,False,,False,No,P1K::misc2|salc_glc,RNA
+p1k_00273,precise1k,SBRG:Miscellaneous #2,MG1655,misc2|dbcn_glc,study:Miscellaneous #2,exponential,0.32,,True,True,False,,False,No,P1K::misc2|dbcn_glc,RNA
+p1k_00274,precise1k,SBRG:Miscellaneous #2,MG1655,misc2|dbcn_glc,study:Miscellaneous #2,exponential,0.32,,True,True,False,,False,No,P1K::misc2|dbcn_glc,RNA
+p1k_00275,precise1k,SBRG:Miscellaneous #2,MG1655,misc2|tyr_glc,study:Miscellaneous #2,exponential,0.77,,True,True,False,,False,No,P1K::misc2|tyr_glc,RNA
+p1k_00276,precise1k,SBRG:Miscellaneous #2,MG1655,misc2|tyr_glc,study:Miscellaneous #2,exponential,0.77,,True,True,False,,False,No,P1K::misc2|tyr_glc,RNA
+p1k_00277,precise1k,SBRG:Miscellaneous #2,MG1655,misc2|arg_cytd,study:Miscellaneous #2,exponential,0.67,,True,True,False,,False,No,P1K::misc2|arg_cytd,RNA
+p1k_00278,precise1k,SBRG:Miscellaneous #2,MG1655,misc2|arg_cytd,study:Miscellaneous #2,exponential,0.67,,True,True,False,,False,No,P1K::misc2|arg_cytd,RNA
+p1k_00279,precise1k,SBRG:Miscellaneous #2,MG1655,misc2|delyheO_pyr,study:Miscellaneous #2,exponential,0.302,,True,True,False,,False,No,P1K::misc2|delyheO_pyr,RNA
+p1k_00280,precise1k,SBRG:Miscellaneous #2,MG1655,misc2|delyheO_pyr,study:Miscellaneous #2,exponential,0.302,,True,True,False,,False,No,P1K::misc2|delyheO_pyr,RNA
+p1k_00293,precise1k,SBRG:Naphthoquinone,MG1655,nquinone|delpdhR,study:Naphthoquinone,exponential,0.7,,True,True,False,,False,No,P1K::nquinone|delpdhR,RNA
+p1k_00294,precise1k,SBRG:Naphthoquinone,MG1655,nquinone|delpdhR,study:Naphthoquinone,exponential,0.7,,True,True,False,,False,No,P1K::nquinone|delpdhR,RNA
+p1k_00387,precise1k,SBRG:HOT ALE,MG1655,hot_tale|42c_ale3_30c,study:HOT ALE,exponential,0.61943,,True,True,False,,False,Endpoint,P1K::hot_tale|42c_ale3_30c,RNA
+p1k_00388,precise1k,SBRG:HOT ALE,MG1655,hot_tale|42c_ale3_30c,study:HOT ALE,exponential,0.610159,,True,True,False,,False,Endpoint,P1K::hot_tale|42c_ale3_30c,RNA
+p1k_00389,precise1k,SBRG:HOT ALE,MG1655,hot_tale|42c_ale3_37c,study:HOT ALE,exponential,0.957325,,True,True,False,,False,Endpoint,P1K::hot_tale|42c_ale3_37c,RNA
+p1k_00390,precise1k,SBRG:HOT ALE,MG1655,hot_tale|42c_ale3_37c,study:HOT ALE,exponential,0.958287,,True,True,False,,False,Endpoint,P1K::hot_tale|42c_ale3_37c,RNA
+p1k_00391,precise1k,SBRG:HOT ALE,MG1655,hot_tale|42c_ale3_44c,study:HOT ALE,exponential,0.558411,,True,True,False,,False,Endpoint,P1K::hot_tale|42c_ale3_44c,RNA
+p1k_00392,precise1k,SBRG:HOT ALE,MG1655,hot_tale|42c_ale3_44c,study:HOT ALE,exponential,0.571729,,True,True,False,,False,Endpoint,P1K::hot_tale|42c_ale3_44c,RNA
+p1k_00393,precise1k,SBRG:HOT ALE,MG1655,hot_tale|hot_ale3_mid_30c,study:HOT ALE,exponential,0.43315,,True,True,False,,False,Midpoint,P1K::hot_tale|hot_ale3_mid_30c,RNA
+p1k_00394,precise1k,SBRG:HOT ALE,MG1655,hot_tale|hot_ale3_mid_30c,study:HOT ALE,exponential,0.423586,,True,True,False,,False,Midpoint,P1K::hot_tale|hot_ale3_mid_30c,RNA
+p1k_00395,precise1k,SBRG:HOT ALE,MG1655,hot_tale|hot_ale3_mid_37c,study:HOT ALE,exponential,0.846304,,True,True,False,,False,Midpoint,P1K::hot_tale|hot_ale3_mid_37c,RNA
+p1k_00396,precise1k,SBRG:HOT ALE,MG1655,hot_tale|hot_ale3_mid_37c,study:HOT ALE,exponential,0.833011,,True,True,False,,False,Midpoint,P1K::hot_tale|hot_ale3_mid_37c,RNA
+p1k_00397,precise1k,SBRG:HOT ALE,MG1655,hot_tale|hot_ale3_mid_44c,study:HOT ALE,exponential,0.66749,,True,True,False,,False,Midpoint,P1K::hot_tale|hot_ale3_mid_44c,RNA
+p1k_00398,precise1k,SBRG:HOT ALE,MG1655,hot_tale|hot_ale3_mid_44c,study:HOT ALE,exponential,0.686846,,True,True,False,,False,Midpoint,P1K::hot_tale|hot_ale3_mid_44c,RNA
+p1k_00399,precise1k,SBRG:HOT ALE,MG1655,hot_tale|hot_ale3_30c,study:HOT ALE,exponential,0.395072,,True,True,False,,False,Endpoint,P1K::hot_tale|hot_ale3_30c,RNA
+p1k_00400,precise1k,SBRG:HOT ALE,MG1655,hot_tale|hot_ale3_30c,study:HOT ALE,exponential,0.405645,,True,True,False,,False,Endpoint,P1K::hot_tale|hot_ale3_30c,RNA
+p1k_00401,precise1k,SBRG:HOT ALE,MG1655,hot_tale|hot_ale3_37c,study:HOT ALE,exponential,0.847425,,True,True,False,,False,Endpoint,P1K::hot_tale|hot_ale3_37c,RNA
+p1k_00402,precise1k,SBRG:HOT ALE,MG1655,hot_tale|hot_ale3_37c,study:HOT ALE,exponential,0.818568,,True,True,False,,False,Endpoint,P1K::hot_tale|hot_ale3_37c,RNA
+p1k_00403,precise1k,SBRG:HOT ALE,MG1655,hot_tale|hot_ale3_44c,study:HOT ALE,exponential,0.694697,,True,True,False,,False,Endpoint,P1K::hot_tale|hot_ale3_44c,RNA
+p1k_00404,precise1k,SBRG:HOT ALE,MG1655,hot_tale|hot_ale3_44c,study:HOT ALE,exponential,0.686675,,True,True,False,,False,Endpoint,P1K::hot_tale|hot_ale3_44c,RNA
+p1k_00405,precise1k,SBRG:HOT ALE,MG1655,hot_tale|hot_ale4_30c,study:HOT ALE,exponential,0.673874,,True,True,False,,False,Endpoint,P1K::hot_tale|hot_ale4_30c,RNA
+p1k_00406,precise1k,SBRG:HOT ALE,MG1655,hot_tale|hot_ale4_30c,study:HOT ALE,exponential,0.67467,,True,True,False,,False,Endpoint,P1K::hot_tale|hot_ale4_30c,RNA
+p1k_00407,precise1k,SBRG:HOT ALE,MG1655,hot_tale|hot_ale4_37c,study:HOT ALE,exponential,0.983847,,True,True,False,,False,Endpoint,P1K::hot_tale|hot_ale4_37c,RNA
+p1k_00408,precise1k,SBRG:HOT ALE,MG1655,hot_tale|hot_ale4_37c,study:HOT ALE,exponential,0.989487,,True,True,False,,False,Endpoint,P1K::hot_tale|hot_ale4_37c,RNA
+p1k_00409,precise1k,SBRG:HOT ALE,MG1655,hot_tale|hot_ale4_44c,study:HOT ALE,exponential,0.82624,,True,True,False,,False,Endpoint,P1K::hot_tale|hot_ale4_44c,RNA
+p1k_00410,precise1k,SBRG:HOT ALE,MG1655,hot_tale|hot_ale4_44c,study:HOT ALE,exponential,0.798433,,True,True,False,,False,Endpoint,P1K::hot_tale|hot_ale4_44c,RNA
+p1k_00411,precise1k,SBRG:HOT ALE,MG1655,hot_tale|hot_ale8_30c,study:HOT ALE,exponential,0.596872,,True,True,False,,False,Endpoint,P1K::hot_tale|hot_ale8_30c,RNA
+p1k_00412,precise1k,SBRG:HOT ALE,MG1655,hot_tale|hot_ale8_30c,study:HOT ALE,exponential,0.596703,,True,True,False,,False,Endpoint,P1K::hot_tale|hot_ale8_30c,RNA
+p1k_00413,precise1k,SBRG:HOT ALE,MG1655,hot_tale|hot_ale8_37c,study:HOT ALE,exponential,0.980013,,True,True,False,,False,Endpoint,P1K::hot_tale|hot_ale8_37c,RNA
+p1k_00414,precise1k,SBRG:HOT ALE,MG1655,hot_tale|hot_ale8_37c,study:HOT ALE,exponential,0.9666,,True,True,False,,False,Endpoint,P1K::hot_tale|hot_ale8_37c,RNA
+p1k_00415,precise1k,SBRG:HOT ALE,MG1655,hot_tale|hot_ale8_44c,study:HOT ALE,exponential,0.784021,,True,True,False,,False,Endpoint,P1K::hot_tale|hot_ale8_44c,RNA
+p1k_00416,precise1k,SBRG:HOT ALE,MG1655,hot_tale|hot_ale8_44c,study:HOT ALE,exponential,0.734168,,True,True,False,,False,Endpoint,P1K::hot_tale|hot_ale8_44c,RNA
+p1k_00417,precise1k,SBRG:HOT ALE,MG1655,hot_tale|hot_ale9_mid_30c,study:HOT ALE,exponential,0.563889,,True,True,False,,False,Midpoint,P1K::hot_tale|hot_ale9_mid_30c,RNA
+p1k_00418,precise1k,SBRG:HOT ALE,MG1655,hot_tale|hot_ale9_mid_30c,study:HOT ALE,exponential,0.574422,,True,True,False,,False,Midpoint,P1K::hot_tale|hot_ale9_mid_30c,RNA
+p1k_00419,precise1k,SBRG:HOT ALE,MG1655,hot_tale|hot_ale9_30c,study:HOT ALE,exponential,0.655026,,True,True,False,,False,Endpoint,P1K::hot_tale|hot_ale9_30c,RNA
+p1k_00420,precise1k,SBRG:HOT ALE,MG1655,hot_tale|hot_ale9_30c,study:HOT ALE,exponential,0.647816,,True,True,False,,False,Endpoint,P1K::hot_tale|hot_ale9_30c,RNA
+p1k_00421,precise1k,SBRG:HOT ALE,MG1655,hot_tale|hot_ale9_mid_37c,study:HOT ALE,exponential,0.98485,,True,True,False,,False,Midpoint,P1K::hot_tale|hot_ale9_mid_37c,RNA
+p1k_00422,precise1k,SBRG:HOT ALE,MG1655,hot_tale|hot_ale9_mid_37c,study:HOT ALE,exponential,1.00164,,True,True,False,,False,Midpoint,P1K::hot_tale|hot_ale9_mid_37c,RNA
+p1k_00423,precise1k,SBRG:HOT ALE,MG1655,hot_tale|hot_ale9_37c,study:HOT ALE,exponential,0.984553,,True,True,False,,False,Endpoint,P1K::hot_tale|hot_ale9_37c,RNA
+p1k_00424,precise1k,SBRG:HOT ALE,MG1655,hot_tale|hot_ale9_37c,study:HOT ALE,exponential,0.991579,,True,True,False,,False,Endpoint,P1K::hot_tale|hot_ale9_37c,RNA
+p1k_00425,precise1k,SBRG:HOT ALE,MG1655,hot_tale|hot_ale9_mid_44c,study:HOT ALE,exponential,0.782586,,True,True,False,,False,Midpoint,P1K::hot_tale|hot_ale9_mid_44c,RNA
+p1k_00426,precise1k,SBRG:HOT ALE,MG1655,hot_tale|hot_ale9_mid_44c,study:HOT ALE,exponential,0.722815,,True,True,False,,False,Midpoint,P1K::hot_tale|hot_ale9_mid_44c,RNA
+p1k_00427,precise1k,SBRG:HOT ALE,MG1655,hot_tale|hot_ale9_44c,study:HOT ALE,exponential,0.818413,,True,True,False,,False,Endpoint,P1K::hot_tale|hot_ale9_44c,RNA
+p1k_00428,precise1k,SBRG:HOT ALE,MG1655,hot_tale|hot_ale9_44c,study:HOT ALE,exponential,0.815102,,True,True,False,,False,Endpoint,P1K::hot_tale|hot_ale9_44c,RNA
+p1k_00429,precise1k,SBRG:HOT ALE,MG1655,hot_tale|hot_ale10_30c,study:HOT ALE,exponential,0.490509,,True,True,False,,False,Endpoint,P1K::hot_tale|hot_ale10_30c,RNA
+p1k_00430,precise1k,SBRG:HOT ALE,MG1655,hot_tale|hot_ale10_30c,study:HOT ALE,exponential,0.495412,,True,True,False,,False,Endpoint,P1K::hot_tale|hot_ale10_30c,RNA
+p1k_00431,precise1k,SBRG:HOT ALE,MG1655,hot_tale|hot_ale10_37c,study:HOT ALE,exponential,0.859689,,True,True,False,,False,Endpoint,P1K::hot_tale|hot_ale10_37c,RNA
+p1k_00432,precise1k,SBRG:HOT ALE,MG1655,hot_tale|hot_ale10_37c,study:HOT ALE,exponential,0.859424,,True,True,False,,False,Endpoint,P1K::hot_tale|hot_ale10_37c,RNA
+p1k_00433,precise1k,SBRG:HOT ALE,MG1655,hot_tale|hot_ale10_44c,study:HOT ALE,exponential,0.594501,,True,True,False,,False,Endpoint,P1K::hot_tale|hot_ale10_44c,RNA
+p1k_00434,precise1k,SBRG:HOT ALE,MG1655,hot_tale|hot_ale10_44c,study:HOT ALE,exponential,0.606063,,True,True,False,,False,Endpoint,P1K::hot_tale|hot_ale10_44c,RNA
+p1k_00435,precise1k,SBRG:HOT ALE,MG1655,hot_tale|hot_ale16_30c,study:HOT ALE,exponential,0.549663,,True,True,False,,False,Endpoint,P1K::hot_tale|hot_ale16_30c,RNA
+p1k_00436,precise1k,SBRG:HOT ALE,MG1655,hot_tale|hot_ale16_30c,study:HOT ALE,exponential,0.573156,,True,True,False,,False,Endpoint,P1K::hot_tale|hot_ale16_30c,RNA
+p1k_00437,precise1k,SBRG:HOT ALE,MG1655,hot_tale|hot_ale16_37c,study:HOT ALE,exponential,0.979732,,True,True,False,,False,Endpoint,P1K::hot_tale|hot_ale16_37c,RNA
+p1k_00438,precise1k,SBRG:HOT ALE,MG1655,hot_tale|hot_ale16_37c,study:HOT ALE,exponential,0.962877,,True,True,False,,False,Endpoint,P1K::hot_tale|hot_ale16_37c,RNA
+p1k_00439,precise1k,SBRG:HOT ALE,MG1655,hot_tale|hot_ale16_44c,study:HOT ALE,exponential,0.907452,,True,True,False,,False,Endpoint,P1K::hot_tale|hot_ale16_44c,RNA
+p1k_00440,precise1k,SBRG:HOT ALE,MG1655,hot_tale|hot_ale16_44c,study:HOT ALE,exponential,0.887378,,True,True,False,,False,Endpoint,P1K::hot_tale|hot_ale16_44c,RNA
+p1k_00441,precise1k,SBRG:pdhR-ALE,GMOS,pdhr_ale|pdhR-13_51,study:pdhR-ALE,exponential,0.9,,True,True,False,,False,Endpoint,P1K::pdhr_ale|pdhR-13_51,RNA
+p1k_00442,precise1k,SBRG:pdhR-ALE,GMOS,pdhr_ale|pdhR-13_51,study:pdhR-ALE,exponential,0.9,,True,True,False,,False,Endpoint,P1K::pdhr_ale|pdhR-13_51,RNA
+p1k_00443,precise1k,SBRG:pdhR-ALE,GMOS,pdhr_ale|pdhR-14_46,study:pdhR-ALE,exponential,0.9,,True,True,False,,False,Endpoint,P1K::pdhr_ale|pdhR-14_46,RNA
+p1k_00444,precise1k,SBRG:pdhR-ALE,GMOS,pdhr_ale|pdhR-14_46,study:pdhR-ALE,exponential,0.9,,True,True,False,,False,Endpoint,P1K::pdhr_ale|pdhR-14_46,RNA
+p1k_00445,precise1k,SBRG:pdhR-ALE,GMOS,pdhr_ale|pdhR-15_51,study:pdhR-ALE,exponential,0.95,,True,True,False,,False,Endpoint,P1K::pdhr_ale|pdhR-15_51,RNA
+p1k_00446,precise1k,SBRG:pdhR-ALE,GMOS,pdhr_ale|pdhR-15_51,study:pdhR-ALE,exponential,0.95,,True,True,False,,False,Endpoint,P1K::pdhr_ale|pdhR-15_51,RNA
+p1k_00447,precise1k,SBRG:pdhR-ALE,GMOS,pdhr_ale|pdhR-16_49,study:pdhR-ALE,exponential,0.95,,True,True,False,,False,Endpoint,P1K::pdhr_ale|pdhR-16_49,RNA
+p1k_00448,precise1k,SBRG:pdhR-ALE,GMOS,pdhr_ale|pdhR-16_49,study:pdhR-ALE,exponential,0.95,,True,True,False,,False,Endpoint,P1K::pdhr_ale|pdhR-16_49,RNA
+p1k_00616,precise1k,SBRG:pColi,MG1655,pcoli|atASMT_325G,study:pColi,exponential,0.52856952,,True,True,False,,False,No,P1K::pcoli|atASMT_325G,RNA
+p1k_00617,precise1k,SBRG:pColi,MG1655,pcoli|atASMT_325G,study:pColi,exponential,0.53230296,,True,True,False,,False,No,P1K::pcoli|atASMT_325G,RNA
+p1k_00618,precise1k,SBRG:pColi,MG1655,pcoli|bpTDC,study:pColi,exponential,0.669764005,,True,True,False,,False,No,P1K::pcoli|bpTDC,RNA
+p1k_00619,precise1k,SBRG:pColi,MG1655,pcoli|bpTDC,study:pColi,exponential,0.642599122,,True,True,False,,False,No,P1K::pcoli|bpTDC,RNA
+p1k_00620,precise1k,SBRG:pColi,MG1655,pcoli|BRCA,study:pColi,exponential,0.581244023,,True,True,False,,False,No,P1K::pcoli|BRCA,RNA
+p1k_00621,precise1k,SBRG:pColi,MG1655,pcoli|BRCA,study:pColi,exponential,0.580883044,,True,True,False,,False,No,P1K::pcoli|BRCA,RNA
+p1k_00622,precise1k,SBRG:pColi,MG1655,pcoli|BRCActrl,study:pColi,exponential,0.540660396,,True,True,False,,False,No,P1K::pcoli|BRCActrl,RNA
+p1k_00623,precise1k,SBRG:pColi,MG1655,pcoli|BRCActrl,study:pColi,exponential,0.539515622,,True,True,False,,False,No,P1K::pcoli|BRCActrl,RNA
+p1k_00624,precise1k,SBRG:pColi,MG1655,pcoli|BRCAswap,study:pColi,exponential,0.574739754,,True,True,False,,False,No,P1K::pcoli|BRCAswap,RNA
+p1k_00625,precise1k,SBRG:pColi,MG1655,pcoli|BRCAswap,study:pColi,exponential,0.573701226,,True,True,False,,False,No,P1K::pcoli|BRCAswap,RNA
+p1k_00626,precise1k,SBRG:pColi,MG1655,pcoli|btAANAT,study:pColi,exponential,0.611559596,,True,True,False,,False,No,P1K::pcoli|btAANAT,RNA
+p1k_00627,precise1k,SBRG:pColi,MG1655,pcoli|btAANAT,study:pColi,exponential,0.59937543,,True,True,False,,False,No,P1K::pcoli|btAANAT,RNA
+p1k_00628,precise1k,SBRG:pColi,MG1655,pcoli|btASMT,study:pColi,exponential,0.613998484,,True,True,False,,False,No,P1K::pcoli|btASMT,RNA
+p1k_00629,precise1k,SBRG:pColi,MG1655,pcoli|btASMT,study:pColi,exponential,0.618937178,,True,True,False,,False,No,P1K::pcoli|btASMT,RNA
+p1k_00630,precise1k,SBRG:pColi,MG1655,pcoli|CC1,study:pColi,exponential,0.642599122,,True,True,False,,False,No,P1K::pcoli|CC1,RNA
+p1k_00631,precise1k,SBRG:pColi,MG1655,pcoli|CC1,study:pColi,exponential,0.596039008,,True,True,False,,False,No,P1K::pcoli|CC1,RNA
+p1k_00632,precise1k,SBRG:pColi,MG1655,pcoli|ccCOMT,study:pColi,exponential,0.655445869,,True,True,False,,False,No,P1K::pcoli|ccCOMT,RNA
+p1k_00633,precise1k,SBRG:pColi,MG1655,pcoli|ccCOMT,study:pColi,exponential,0.65974844,,True,True,False,,False,No,P1K::pcoli|ccCOMT,RNA
+p1k_00634,precise1k,SBRG:pColi,MG1655,pcoli|ckDDC,study:pColi,exponential,0.623536894,,True,True,False,,False,No,P1K::pcoli|ckDDC,RNA
+p1k_00635,precise1k,SBRG:pColi,MG1655,pcoli|ckDDC,study:pColi,exponential,0.618030559,,True,True,False,,False,No,P1K::pcoli|ckDDC,RNA
+p1k_00636,precise1k,SBRG:pColi,MG1655,pcoli|CNTF_belt,study:pColi,exponential,0.573718751,,True,True,False,,False,No,P1K::pcoli|CNTF_belt,RNA
+p1k_00637,precise1k,SBRG:pColi,MG1655,pcoli|CNTF_belt,study:pColi,exponential,0.572101865,,True,True,False,,False,No,P1K::pcoli|CNTF_belt,RNA
+p1k_00638,precise1k,SBRG:pColi,MG1655,pcoli|cobPNMT,study:pColi,exponential,0.591134185,,True,True,False,,False,No,P1K::pcoli|cobPNMT,RNA
+p1k_00639,precise1k,SBRG:pColi,MG1655,pcoli|cobPNMT,study:pColi,exponential,0.596333263,,True,True,False,,False,No,P1K::pcoli|cobPNMT,RNA
+p1k_00640,precise1k,SBRG:pColi,MG1655,pcoli|cvPhhB,study:pColi,exponential,0.655750893,,True,True,False,,False,No,P1K::pcoli|cvPhhB,RNA
+p1k_00641,precise1k,SBRG:pColi,MG1655,pcoli|cvPhhB,study:pColi,exponential,0.644655123,,True,True,False,,False,No,P1K::pcoli|cvPhhB,RNA
+p1k_00642,precise1k,SBRG:pColi,MG1655,pcoli|ggAANAT,study:pColi,exponential,0.621184132,,True,True,False,,False,No,P1K::pcoli|ggAANAT,RNA
+p1k_00643,precise1k,SBRG:pColi,MG1655,pcoli|ggAANAT,study:pColi,exponential,0.62252203,,True,True,False,,False,No,P1K::pcoli|ggAANAT,RNA
+p1k_00644,precise1k,SBRG:pColi,MG1655,pcoli|ggTPH,study:pColi,exponential,0.506740011,,True,True,False,,False,No,P1K::pcoli|ggTPH,RNA
+p1k_00645,precise1k,SBRG:pColi,MG1655,pcoli|ggTPH,study:pColi,exponential,0.484818356,,True,True,False,,False,No,P1K::pcoli|ggTPH,RNA
+p1k_00646,precise1k,SBRG:pColi,MG1655,pcoli|hsAANAT,study:pColi,exponential,0.404375526,,True,True,False,,False,No,P1K::pcoli|hsAANAT,RNA
+p1k_00647,precise1k,SBRG:pColi,MG1655,pcoli|hsAANAT,study:pColi,exponential,0.394807263,,True,True,False,,False,No,P1K::pcoli|hsAANAT,RNA
+p1k_00648,precise1k,SBRG:pColi,MG1655,pcoli|hsASMT,study:pColi,exponential,0.61649683,,True,True,False,,False,No,P1K::pcoli|hsASMT,RNA
+p1k_00649,precise1k,SBRG:pColi,MG1655,pcoli|hsASMT,study:pColi,exponential,0.623535177,,True,True,False,,False,No,P1K::pcoli|hsASMT,RNA
+p1k_00650,precise1k,SBRG:pColi,MG1655,pcoli|hsPNMT_mb,study:pColi,exponential,0.616309201,,True,True,False,,False,No,P1K::pcoli|hsPNMT_mb,RNA
+p1k_00651,precise1k,SBRG:pColi,MG1655,pcoli|hsPNMT_mb,study:pColi,exponential,0.628528332,,True,True,False,,False,No,P1K::pcoli|hsPNMT_mb,RNA
+p1k_00652,precise1k,SBRG:pColi,MG1655,pcoli|hsTPH,study:pColi,exponential,0.599402417,,True,True,False,,False,No,P1K::pcoli|hsTPH,RNA
+p1k_00653,precise1k,SBRG:pColi,MG1655,pcoli|hsTPH,study:pColi,exponential,0.599708494,,True,True,False,,False,No,P1K::pcoli|hsTPH,RNA
+p1k_00654,precise1k,SBRG:pColi,MG1655,pcoli|hsTPH_E2K,study:pColi,exponential,0.533112169,,True,True,False,,False,No,P1K::pcoli|hsTPH_E2K,RNA
+p1k_00655,precise1k,SBRG:pColi,MG1655,pcoli|hsTPH_E2K,study:pColi,exponential,0.538436151,,True,True,False,,False,No,P1K::pcoli|hsTPH_E2K,RNA
+p1k_00656,precise1k,SBRG:pColi,MG1655,pcoli|hsTPH_E2K_N91I_P99C,study:pColi,exponential,0.587631349,,True,True,False,,False,No,P1K::pcoli|hsTPH_E2K_N91I_P99C,RNA
+p1k_00657,precise1k,SBRG:pColi,MG1655,pcoli|hsTPH_E2K_N91I_P99C,study:pColi,exponential,0.585367081,,True,True,False,,False,No,P1K::pcoli|hsTPH_E2K_N91I_P99C,RNA
+p1k_00658,precise1k,SBRG:pColi,MG1655,pcoli|hsTPH_N158trunc,study:pColi,exponential,0.52644502,,True,True,False,,False,No,P1K::pcoli|hsTPH_N158trunc,RNA
+p1k_00659,precise1k,SBRG:pColi,MG1655,pcoli|hsTPH_N158trunc,study:pColi,exponential,0.51982993,,True,True,False,,False,No,P1K::pcoli|hsTPH_N158trunc,RNA
+p1k_00660,precise1k,SBRG:pColi,MG1655,pcoli|hsTPH_N174trunc,study:pColi,exponential,0.567885536,,True,True,False,,False,No,P1K::pcoli|hsTPH_N174trunc,RNA
+p1k_00661,precise1k,SBRG:pColi,MG1655,pcoli|hsTPH_N174trunc,study:pColi,exponential,0.565559966,,True,True,False,,False,No,P1K::pcoli|hsTPH_N174trunc,RNA
+p1k_00662,precise1k,SBRG:pColi,MG1655,pcoli|hsTPH_Ntermtrunc,study:pColi,exponential,0.655567487,,True,True,False,,False,No,P1K::pcoli|hsTPH_Ntermtrunc,RNA
+p1k_00663,precise1k,SBRG:pColi,MG1655,pcoli|hsTPH_Ntermtrunc,study:pColi,exponential,0.657993133,,True,True,False,,False,No,P1K::pcoli|hsTPH_Ntermtrunc,RNA
+p1k_00664,precise1k,SBRG:pColi,MG1655,pcoli|hsTPH1,study:pColi,exponential,0.550380259,,True,True,False,,False,No,P1K::pcoli|hsTPH1,RNA
+p1k_00665,precise1k,SBRG:pColi,MG1655,pcoli|hsTPH1,study:pColi,exponential,0.541407086,,True,True,False,,False,No,P1K::pcoli|hsTPH1,RNA
+p1k_00666,precise1k,SBRG:pColi,MG1655,pcoli|MBP,study:pColi,exponential,0.691316347,,True,True,False,,False,No,P1K::pcoli|MBP,RNA
+p1k_00667,precise1k,SBRG:pColi,MG1655,pcoli|MBP,study:pColi,exponential,0.698990644,,True,True,False,,False,No,P1K::pcoli|MBP,RNA
+p1k_00668,precise1k,SBRG:pColi,MG1655,pcoli|msCOMT,study:pColi,exponential,0.723878287,,True,True,False,,False,No,P1K::pcoli|msCOMT,RNA
+p1k_00669,precise1k,SBRG:pColi,MG1655,pcoli|msCOMT,study:pColi,exponential,0.740024665,,True,True,False,,False,No,P1K::pcoli|msCOMT,RNA
+p1k_00670,precise1k,SBRG:pColi,MG1655,pcoli|ocAANAT,study:pColi,exponential,0.643697206,,True,True,False,,False,No,P1K::pcoli|ocAANAT,RNA
+p1k_00671,precise1k,SBRG:pColi,MG1655,pcoli|ocAANAT,study:pColi,exponential,0.641931589,,True,True,False,,False,No,P1K::pcoli|ocAANAT,RNA
+p1k_00672,precise1k,SBRG:pColi,MG1655,pcoli|osTDC_K374H,study:pColi,exponential,0.60659473,,True,True,False,,False,No,P1K::pcoli|osTDC_K374H,RNA
+p1k_00673,precise1k,SBRG:pColi,MG1655,pcoli|osTDC_K374H,study:pColi,exponential,0.604326957,,True,True,False,,False,No,P1K::pcoli|osTDC_K374H,RNA
+p1k_00674,precise1k,SBRG:pColi,MG1655,pcoli|osTDC_K374L,study:pColi,exponential,0.708431312,,True,True,False,,False,No,P1K::pcoli|osTDC_K374L,RNA
+p1k_00675,precise1k,SBRG:pColi,MG1655,pcoli|osTDC_K374L,study:pColi,exponential,0.70883001,,True,True,False,,False,No,P1K::pcoli|osTDC_K374L,RNA
+p1k_00676,precise1k,SBRG:pColi,MG1655,pcoli|osTDC_K374Q,study:pColi,exponential,0.550405046,,True,True,False,,False,No,P1K::pcoli|osTDC_K374Q,RNA
+p1k_00677,precise1k,SBRG:pColi,MG1655,pcoli|osTDC_K374Q,study:pColi,exponential,0.541095779,,True,True,False,,False,No,P1K::pcoli|osTDC_K374Q,RNA
+p1k_00678,precise1k,SBRG:pColi,MG1655,pcoli|osTDC_L360V,study:pColi,exponential,0.62758389,,True,True,False,,False,No,P1K::pcoli|osTDC_L360V,RNA
+p1k_00679,precise1k,SBRG:pColi,MG1655,pcoli|osTDC_L360V,study:pColi,exponential,0.638521686,,True,True,False,,False,No,P1K::pcoli|osTDC_L360V,RNA
+p1k_00680,precise1k,SBRG:pColi,MG1655,pcoli|pmTPH,study:pColi,exponential,0.731386795,,True,True,False,,False,No,P1K::pcoli|pmTPH,RNA
+p1k_00681,precise1k,SBRG:pColi,MG1655,pcoli|pmTPH,study:pColi,exponential,0.716795538,,True,True,False,,False,No,P1K::pcoli|pmTPH,RNA
+p1k_00682,precise1k,SBRG:pColi,MG1655,pcoli|RFC,study:pColi,exponential,0.507175973,,True,True,False,,False,No,P1K::pcoli|RFC,RNA
+p1k_00683,precise1k,SBRG:pColi,MG1655,pcoli|RFC,study:pColi,exponential,0.501488162,,True,True,False,,False,No,P1K::pcoli|RFC,RNA
+p1k_00684,precise1k,SBRG:pColi,MG1655,pcoli|RFCctrl,study:pColi,exponential,0.403513176,,True,True,False,,False,No,P1K::pcoli|RFCctrl,RNA
+p1k_00685,precise1k,SBRG:pColi,MG1655,pcoli|RFCctrl,study:pColi,exponential,0.370645637,,True,True,False,,False,No,P1K::pcoli|RFCctrl,RNA
+p1k_00686,precise1k,SBRG:pColi,MG1655,pcoli|RFCnopause,study:pColi,exponential,0.450330052,,True,True,False,,False,No,P1K::pcoli|RFCnopause,RNA
+p1k_00687,precise1k,SBRG:pColi,MG1655,pcoli|RFCnopause,study:pColi,exponential,0.465934213,,True,True,False,,False,No,P1K::pcoli|RFCnopause,RNA
+p1k_00688,precise1k,SBRG:pColi,MG1655,pcoli|RFCpluspause,study:pColi,exponential,0.480230975,,True,True,False,,False,No,P1K::pcoli|RFCpluspause,RNA
+p1k_00689,precise1k,SBRG:pColi,MG1655,pcoli|RFCpluspause,study:pColi,exponential,0.508961689,,True,True,False,,False,No,P1K::pcoli|RFCpluspause,RNA
+p1k_00690,precise1k,SBRG:pColi,MG1655,pcoli|rnCOMT_sol,study:pColi,exponential,0.404833048,,True,True,False,,False,No,P1K::pcoli|rnCOMT_sol,RNA
+p1k_00691,precise1k,SBRG:pColi,MG1655,pcoli|rnCOMT_sol,study:pColi,exponential,0.361414108,,True,True,False,,False,No,P1K::pcoli|rnCOMT_sol,RNA
+p1k_00692,precise1k,SBRG:pColi,MG1655,pcoli|rnPNMT,study:pColi,exponential,0.692275341,,True,True,False,,False,No,P1K::pcoli|rnPNMT,RNA
+p1k_00693,precise1k,SBRG:pColi,MG1655,pcoli|rnPNMT,study:pColi,exponential,0.688542711,,True,True,False,,False,No,P1K::pcoli|rnPNMT,RNA
+p1k_00694,precise1k,SBRG:pColi,MG1655,pcoli|rnTDC,study:pColi,exponential,0.583596776,,True,True,False,,False,No,P1K::pcoli|rnTDC,RNA
+p1k_00695,precise1k,SBRG:pColi,MG1655,pcoli|rnTDC,study:pColi,exponential,0.565134804,,True,True,False,,False,No,P1K::pcoli|rnTDC,RNA
+p1k_00696,precise1k,SBRG:pColi,MG1655,pcoli|rnTDC_trunc,study:pColi,exponential,0.69278473,,True,True,False,,False,No,P1K::pcoli|rnTDC_trunc,RNA
+p1k_00697,precise1k,SBRG:pColi,MG1655,pcoli|rnTDC_trunc,study:pColi,exponential,0.677318521,,True,True,False,,False,No,P1K::pcoli|rnTDC_trunc,RNA
+p1k_00698,precise1k,SBRG:pColi,MG1655,pcoli|saCOMT_T2A,study:pColi,exponential,0.5837686,,True,True,False,,False,No,P1K::pcoli|saCOMT_T2A,RNA
+p1k_00699,precise1k,SBRG:pColi,MG1655,pcoli|saCOMT_T2A,study:pColi,exponential,0.57610262,,True,True,False,,False,No,P1K::pcoli|saCOMT_T2A,RNA
+p1k_00700,precise1k,SBRG:pColi,MG1655,pcoli|sfCOMT,study:pColi,exponential,0.638292061,,True,True,False,,False,No,P1K::pcoli|sfCOMT,RNA
+p1k_00701,precise1k,SBRG:pColi,MG1655,pcoli|sfCOMT,study:pColi,exponential,0.641809205,,True,True,False,,False,No,P1K::pcoli|sfCOMT,RNA
+p1k_00702,precise1k,SBRG:pColi,MG1655,pcoli|sgAANAT_D63G,study:pColi,exponential,0.594046988,,True,True,False,,False,No,P1K::pcoli|sgAANAT_D63G,RNA
+p1k_00703,precise1k,SBRG:pColi,MG1655,pcoli|sgAANAT_D63G,study:pColi,exponential,0.585148672,,True,True,False,,False,No,P1K::pcoli|sgAANAT_D63G,RNA
+p1k_00704,precise1k,SBRG:pColi,MG1655,pcoli|ssDDC,study:pColi,exponential,0.590439296,,True,True,False,,False,No,P1K::pcoli|ssDDC,RNA
+p1k_00705,precise1k,SBRG:pColi,MG1655,pcoli|ssDDC,study:pColi,exponential,0.5890693,,True,True,False,,False,No,P1K::pcoli|ssDDC,RNA
+p1k_00706,precise1k,SBRG:pColi,MG1655,pcoli|TP53B,study:pColi,exponential,0.471959287,,True,True,False,,False,No,P1K::pcoli|TP53B,RNA
+p1k_00707,precise1k,SBRG:pColi,MG1655,pcoli|TP53B,study:pColi,exponential,0.488004983,,True,True,False,,False,No,P1K::pcoli|TP53B,RNA
+p1k_00708,precise1k,SBRG:pColi,MG1655,pcoli|WT,study:pColi,exponential,0.64388282,,True,True,False,,False,No,P1K::pcoli|WT,RNA
+p1k_00709,precise1k,SBRG:pColi,MG1655,pcoli|WT,study:pColi,exponential,0.588549893,,True,True,False,,False,No,P1K::pcoli|WT,RNA

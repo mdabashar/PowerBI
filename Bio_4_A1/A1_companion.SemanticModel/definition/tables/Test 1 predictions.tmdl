@@ -1,0 +1,114 @@
+table 'Test 1 predictions'
+	lineageTag: 6d048bde-8118-423c-8707-b889dbb2759c
+
+	/// Measured growth rate, in 1/h. Shown only for a single stored row, never summed or averaged.
+	measure 'Test 1 measured' = IF(COUNTROWS('Test 1 predictions') = 1, MIN('Test 1 predictions'[y]))
+		formatString: 0.000
+		lineageTag: a98c0879-e5b9-4a6f-bc6b-6cdcad41be1d
+
+	/// Predicted growth rate, in 1/h. Shown only for a single stored row, never summed or averaged.
+	measure 'Test 1 predicted' = IF(COUNTROWS('Test 1 predictions') = 1, MIN('Test 1 predictions'[pred]))
+		formatString: 0.000
+		lineageTag: 208a1b1e-2e2d-47b8-a9a1-454784cfc33f
+
+	/// Predicted minus measured, in 1/h. Shown only for a single stored row, never summed or averaged.
+	measure 'Test 1 error' = IF(COUNTROWS('Test 1 predictions') = 1, MIN('Test 1 predictions'[error]))
+		formatString: 0.000
+		lineageTag: 702ff9d9-6ab5-424b-bd86-d6e523d76d89
+
+	column cohort
+		dataType: string
+		lineageTag: c4363b34-662a-4724-a9c3-c6ceef1ae0bb
+		summarizeBy: none
+		sourceColumn: cohort
+
+	column series
+		dataType: string
+		lineageTag: ec35d24f-4f7e-4a58-bd3c-0de4603661e7
+		summarizeBy: none
+		sourceColumn: series
+
+	column sample_id
+		dataType: string
+		lineageTag: 64b75c30-1288-4206-8ff0-03d1317ec75d
+		summarizeBy: none
+		sourceColumn: sample_id
+
+	column model
+		dataType: string
+		lineageTag: 6cc68252-1725-47b1-8ac4-81e050a6e369
+		summarizeBy: none
+		sourceColumn: model
+
+	column model_label
+		dataType: string
+		lineageTag: 285157ed-3021-48f8-9560-378e50a7c988
+		summarizeBy: none
+		sourceColumn: model_label
+
+	column model_class
+		dataType: string
+		lineageTag: 8cd5c844-2993-40b6-b9c6-4e52b90df568
+		summarizeBy: none
+		sourceColumn: model_class
+
+	column phi_R
+		dataType: double
+		lineageTag: c34b9d3a-b6ec-4d79-9803-1735e75f1fc8
+		summarizeBy: none
+		sourceColumn: phi_R
+
+	column y
+		dataType: double
+		lineageTag: fc73d7fd-42bd-49d7-a517-a67abc1ce7bb
+		summarizeBy: none
+		sourceColumn: y
+
+	column pred
+		dataType: double
+		lineageTag: baf7a63f-a46e-43bd-aff9-53c041b2f5a9
+		summarizeBy: none
+		sourceColumn: pred
+
+	column error
+		dataType: double
+		lineageTag: 4c1b5e2e-678a-4c58-9049-c368d0715afe
+		summarizeBy: none
+		sourceColumn: error
+
+	column ae
+		dataType: double
+		lineageTag: fa6fc4c2-c349-4c0f-a31b-eced4c969490
+		summarizeBy: none
+		sourceColumn: ae
+
+	column 'Group order'
+		dataType: int64
+		isHidden
+		lineageTag: e1338a7c-270e-4840-8726-714fb637ffb5
+		summarizeBy: none
+		sourceColumn: Group order
+
+	column 'Point group'
+		dataType: string
+		lineageTag: 169fec91-5217-49d1-ac33-dca3d48253cb
+		summarizeBy: none
+		sourceColumn: Point group
+		sortByColumn: 'Group order'
+
+	partition 'Test 1 predictions' = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "08_external1_predictions.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Blanks = Table.ReplaceValue(Promoted, "", null, Replacer.ReplaceValue, Table.ColumnNames(Promoted)),
+				    Typed = Table.TransformColumnTypes(Blanks, {{"cohort", type text}, {"series", type text}, {"sample_id", type text}, {"model", type text}, {"model_label", type text}, {"model_class", type text}, {"phi_R", type number}, {"y", type number}, {"pred", type number}, {"error", type number}, {"ae", type number}}, "en-US"),
+				    Added1 = Table.AddColumn(Typed, "Group order", each List.PositionOf({"li_2014", "peebo_2015", "valgepea_2013"}, [cohort]) + 1, Int64.Type),
+				    Added2 = Table.AddColumn(Added1, "Point group", each Record.Field([schmidt2016 = "Schmidt 2016", mori2021 = "Mori 2021", li_2014 = "Li 2014", peebo_2015 = "Peebo 2015", valgepea_2013 = "Valgepea 2013", caglar2017 = "Caglar 2017", precise1k = "PRECISE-1K"], [cohort]), type text),
+				    LinePoints = Table.FromRecords(List.Transform({0..44}, each [sample_id = "y = x at " & Number.ToText(_ * 0.05, "0.00", "en-US"), model_label = "y = x line", y = _ * 0.05, pred = _ * 0.05, #"Group order" = 0, #"Point group" = "y = x line"])),
+				    Combined = Table.Combine({Added2, LinePoints}),
+				    Retyped = Table.TransformColumnTypes(Combined, {{"cohort", type text}, {"series", type text}, {"sample_id", type text}, {"model", type text}, {"model_label", type text}, {"model_class", type text}, {"phi_R", type number}, {"y", type number}, {"pred", type number}, {"error", type number}, {"ae", type number}, {"Group order", Int64.Type}, {"Point group", type text}}, "en-US")
+				in
+				    Retyped
+

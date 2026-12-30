@@ -1,0 +1,127 @@
+table 'Test 2 predictions'
+	lineageTag: 9b010d9f-5634-44fe-8f82-0d18f9bbd704
+
+	/// Measured growth rate, in 1/h. Shown only for a single stored row, never summed or averaged.
+	measure 'Test 2 measured' = IF(COUNTROWS('Test 2 predictions') = 1, MIN('Test 2 predictions'[y]))
+		formatString: 0.000
+		lineageTag: 9a06f107-a44b-4600-a37d-b92ec5c553f7
+
+	/// Predicted growth rate, in 1/h. Shown only for a single stored row, never summed or averaged.
+	measure 'Test 2 predicted' = IF(COUNTROWS('Test 2 predictions') = 1, MIN('Test 2 predictions'[pred]))
+		formatString: 0.000
+		lineageTag: 2844aeeb-e431-4617-ae14-bf031f64cd7e
+
+	/// Predicted minus measured, in 1/h. Shown only for a single stored row, never summed or averaged.
+	measure 'Test 2 error' = IF(COUNTROWS('Test 2 predictions') = 1, MIN('Test 2 predictions'[error]))
+		formatString: 0.000
+		lineageTag: e662cbb0-6167-4e33-994f-12a46315aab9
+
+	column features
+		dataType: string
+		lineageTag: 8a945c96-4501-4c5d-98c4-5e9843d91a97
+		summarizeBy: none
+		sourceColumn: features
+
+	column set
+		dataType: string
+		lineageTag: 83e04381-bb40-47bf-bb12-e2206d437d67
+		summarizeBy: none
+		sourceColumn: set
+
+	column unit
+		dataType: string
+		lineageTag: 0bcd13c5-bc36-4bae-8529-55d7d80efb51
+		summarizeBy: none
+		sourceColumn: unit
+
+	column n_rep
+		dataType: int64
+		lineageTag: 7c858647-19eb-4ac5-8363-e8a5fd8898b7
+		summarizeBy: none
+		sourceColumn: n_rep
+
+	column model
+		dataType: string
+		lineageTag: 525c284a-737d-4668-8967-8276dd6891e0
+		summarizeBy: none
+		sourceColumn: model
+
+	column model_label
+		dataType: string
+		lineageTag: 79df17a9-2f7f-4ea9-a862-6aa3c633ae9c
+		summarizeBy: none
+		sourceColumn: model_label
+
+	column model_class
+		dataType: string
+		lineageTag: b2928506-9fd1-4356-818b-dceed41713b7
+		summarizeBy: none
+		sourceColumn: model_class
+
+	column phi_R
+		dataType: double
+		lineageTag: ac985b43-ae8e-418a-8b5a-d40c63816de0
+		summarizeBy: none
+		sourceColumn: phi_R
+
+	column y
+		dataType: double
+		lineageTag: 9e741454-b283-45e8-ae18-02b8654a0d96
+		summarizeBy: none
+		sourceColumn: y
+
+	column pred
+		dataType: double
+		lineageTag: 058b7986-1840-4849-b19b-b55d9f8917da
+		summarizeBy: none
+		sourceColumn: pred
+
+	column error
+		dataType: double
+		lineageTag: 4336cadd-c35a-463c-9b3d-7e5f544e64b1
+		summarizeBy: none
+		sourceColumn: error
+
+	column abs_error
+		dataType: double
+		lineageTag: 1efdc3b0-79ff-43ec-81d7-7d7ef53f2a0b
+		summarizeBy: none
+		sourceColumn: abs_error
+
+	column 'Group order'
+		dataType: int64
+		isHidden
+		lineageTag: 5f8d321d-145b-43a3-b7a0-cea7a947a3b1
+		summarizeBy: none
+		sourceColumn: Group order
+
+	column 'Point group'
+		dataType: string
+		lineageTag: 71983d77-ab40-4ede-adf2-6a4a7478b2c9
+		summarizeBy: none
+		sourceColumn: Point group
+		sortByColumn: 'Group order'
+
+	column 'Features name'
+		dataType: string
+		lineageTag: ef45dbc4-8959-499b-b524-07bf2643cd0d
+		summarizeBy: none
+		sourceColumn: Features name
+
+	partition 'Test 2 predictions' = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "11_external2_units.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Blanks = Table.ReplaceValue(Promoted, "", null, Replacer.ReplaceValue, Table.ColumnNames(Promoted)),
+				    Typed = Table.TransformColumnTypes(Blanks, {{"features", type text}, {"set", type text}, {"unit", type text}, {"n_rep", Int64.Type}, {"model", type text}, {"model_label", type text}, {"model_class", type text}, {"phi_R", type number}, {"y", type number}, {"pred", type number}, {"error", type number}, {"abs_error", type number}}, "en-US"),
+				    Added1 = Table.AddColumn(Typed, "Group order", each List.PositionOf({"primary", "A_evolved_mutant", "B_temperature", "excluded_strain_mismatch"}, [set]) + 1, Int64.Type),
+				    Added2 = Table.AddColumn(Added1, "Point group", each {"Primary (pre-registered)", "Evolved or mutant strains", "Temperature", "Excluded (strain mismatch)"}{List.PositionOf({"primary", "A_evolved_mutant", "B_temperature", "excluded_strain_mismatch"}, [set])}, type text),
+				    Added3 = Table.AddColumn(Added2, "Features name", each if [features] = "published" then "As published" else "Rescaled to sum to one", type text),
+				    LinePoints = Table.FromRecords(List.Combine(List.Transform({"As published", "Rescaled to sum to one"}, (f) => List.Transform({-4..52}, each [unit = "y = x at " & Number.ToText(_ * 0.05, "0.00", "en-US"), model_label = "y = x line", y = _ * 0.05, pred = _ * 0.05, #"Group order" = 0, #"Point group" = "y = x line", #"Features name" = f])))),
+				    Combined = Table.Combine({Added3, LinePoints}),
+				    Retyped = Table.TransformColumnTypes(Combined, {{"features", type text}, {"set", type text}, {"unit", type text}, {"n_rep", Int64.Type}, {"model", type text}, {"model_label", type text}, {"model_class", type text}, {"phi_R", type number}, {"y", type number}, {"pred", type number}, {"error", type number}, {"abs_error", type number}, {"Group order", Int64.Type}, {"Point group", type text}, {"Features name", type text}}, "en-US")
+				in
+				    Retyped
+

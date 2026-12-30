@@ -1,0 +1,13 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/pagesMetadata/1.0.0/schema.json",
+  "pageOrder": [
+    "p1_observability",
+    "p2_regression_vs_baseline",
+    "p3_transfer",
+    "p4_test1",
+    "p5_test2",
+    "p6_test1_scatter",
+    "p7_test2_scatter"
+  ],
+  "activePageName": "p1_observability"
+}
